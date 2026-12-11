@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;800&family=Noto+Kufi+Arabic:wght@600;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=10">
+<link rel="stylesheet" href="style.css?v=11">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-1QWMDDZC1F"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-1QWMDDZC1F');</script>
 </head>
@@ -26,6 +26,11 @@
     <div class="h-txt">
       <h1><a href="index.html" style="color:inherit">محاسبة على القهوة</a></h1>
       <p>بودكاست عربي مبسط لشرح المحاسبة ومعاييرها — تقديم السيد إبراهيم</p>
+      <div class="listen">
+        <a class="btn sm" href="https://open.spotify.com/show/41HWIZ8Ogdpdv58uLtiSYc" target="_blank" rel="noopener">سبوتيفاي</a>
+        <a class="btn sm" href="https://podcasts.apple.com/podcast/id6845849099" target="_blank" rel="noopener">آبل بودكاست</a>
+        <button class="btn sm js-copyrss" type="button">رابط RSS</button>
+      </div>
       <div class="badges">
         <span class="badge">مجاني بالكامل</span>
         <span class="badge">بلا إعلانات</span>
@@ -302,7 +307,7 @@
     <div class="card-title">اشترك وتابع</div>
     <p class="lead">تقدر تتابع الحلقات من خلال أي تطبيق بودكاست عبر رابط RSS، أو تسمعها من هنا مباشرة.</p>
     <div style="display:flex;gap:8px;flex-wrap:wrap">
-      <button class="btn" id="copyRss">نسخ رابط RSS</button>
+      <button class="btn js-copyrss" id="copyRss" type="button">نسخ رابط RSS</button>
       <button class="btn" id="shareBtn">مشاركة البودكاست</button>
     </div>
     <div class="feed-hint">ده ملف الفيد — تطبيقات البودكاست هي اللي بتقراه. <a href="feed.xml" target="_blank" rel="noopener">عرض الملف</a></div>
@@ -346,29 +351,28 @@ document.querySelectorAll('.copy').forEach(function(b){
     navigator.clipboard.writeText(b.getAttribute('data-v')).then(function(){var t=b.textContent;b.textContent='تم ✓';setTimeout(function(){b.textContent=t;},1200);});
   };
 });
-var rssBtn=document.getElementById('copyRss');
-if(rssBtn)rssBtn.onclick=function(){
-  var u=location.origin+location.pathname.replace(/index\.html$/,'').replace(/episode-[0-9]+\.html$/,'')+'feed.xml';
-  var b=rssBtn, old=b.textContent, back;
-  function toast(){b.textContent='تم نسخ الرابط ✓';clearTimeout(back);back=setTimeout(function(){b.textContent=old;},1800);}
-  function manual(){
-    var h=document.querySelector('.feed-hint');
-    if(h)h.innerHTML='انسخ الرابط يدويًا: <span dir="ltr" style="color:var(--gold);word-break:break-all">'+u+'</span>';
-  }
-  toast();
-  function legacy(){
-    try{
-      var ta=document.createElement('textarea');ta.value=u;ta.setAttribute('readonly','');
-      ta.style.position='fixed';ta.style.top='-1000px';document.body.appendChild(ta);
-      ta.select();ta.setSelectionRange(0,99999);
-      var done=document.execCommand('copy');document.body.removeChild(ta);
-      if(!done)manual();
-    }catch(e){manual();}
-  }
-  if(navigator.clipboard&&navigator.clipboard.writeText){
-    navigator.clipboard.writeText(u).catch(legacy);
-  }else{legacy();}
-};
+Array.prototype.forEach.call(document.querySelectorAll('.js-copyrss'),function(b){
+  b.addEventListener('click',function(){
+    var u=location.origin+location.pathname.replace(/index\.html$/,'').replace(/episode-[0-9]+\.html$/,'')+'feed.xml';
+    var old=b.textContent, back;
+    function toast(){b.textContent='تم نسخ الرابط ✓';clearTimeout(back);back=setTimeout(function(){b.textContent=old;},1800);}
+    function manual(){
+      var h=document.querySelector('.feed-hint');
+      if(h)h.innerHTML='انسخ الرابط يدويًا: <span dir="ltr" style="color:var(--gold);word-break:break-all">'+u+'</span>';
+    }
+    toast();
+    function legacy(){
+      try{
+        var ta=document.createElement('textarea');ta.value=u;ta.setAttribute('readonly','');
+        ta.style.position='fixed';ta.style.top='-1000px';document.body.appendChild(ta);
+        ta.select();ta.setSelectionRange(0,99999);
+        var done=document.execCommand('copy');document.body.removeChild(ta);
+        if(!done)manual();
+      }catch(e){manual();}
+    }
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(u).catch(legacy);}else{legacy();}
+  });
+});
 var sh=document.getElementById('shareBtn');
 if(sh)sh.onclick=function(){
   var d={title:document.title,text:'بودكاست محاسبة على القهوة — السيد إبراهيم',url:location.href};

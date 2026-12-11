@@ -163,3 +163,9 @@ footer.site{text-align:center;color:var(--dim);font-size:12.5px;padding:10px 0 0
 /* ===== v9: سطر ملف الفيد ===== */
 .feed-hint{font-size:12.5px;color:var(--dim);margin-top:10px;line-height:1.9}
 .feed-hint a{color:var(--gold2);text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+
+/* ===== v10: أزرار المنصات في الهيدر ===== */
+.listen{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.listen .btn{padding:8px 15px;font-size:13.5px;border-radius:12px;background:rgba(201,162,39,.10)}
+.listen .btn:first-child{background:linear-gradient(180deg,#C9A227,#A8862A);color:#0B1B33;border-color:#E8C766;font-weight:800}
+@media(max-width:480px){.listen{justify-content:center}}

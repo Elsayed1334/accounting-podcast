@@ -20,9 +20,9 @@ HEAD = """<!DOCTYPE html>
 <meta name="description" content="{desc}">
 <meta property="og:title" content="{ogtitle}">
 <meta property="og:description" content="{desc}">
-<meta property="og:image" content="{site}cover-1400.png?v=2">
+<meta property="og:image" content="{site}cover-1400-v2.png">
 <meta property="og:type" content="website">
-<link rel="icon" href="cover-600.jpg?v=2">
+<link rel="icon" href="cover-600-v2.jpg">
 <link rel="alternate" type="application/rss+xml" title="محاسبة على القهوة — RSS" href="feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -35,7 +35,7 @@ HEAD = """<!DOCTYPE html>
 
 <header class="top">
   <div class="head">
-    <img src="cover-600.jpg?v=2" alt="غلاف محاسبة على القهوة">
+    <img src="cover-600-v2.jpg" alt="غلاف محاسبة على القهوة">
     <div class="h-txt">
       <h1><a href="index.html" style="color:inherit">{podtitle}</a></h1>
       <p>بودكاست عربي مبسط لشرح المحاسبة ومعاييرها — تقديم {author}</p>
@@ -135,7 +135,7 @@ def build_index():
   <div class="card">
     <div class="card-title">أحدث حلقة</div>
     <div class="hero">
-      <img src="cover-600.jpg?v=2" alt="">
+      <img src="cover-600-v2.jpg" alt="">
       <div>
         <h2>{html.escape(latest['title'])}</h2>
         <div class="meta">الحلقة {latest['numAr']} · {latest['durationLabel']} دقيقة · {latest['dateLabel']}</div>
@@ -212,7 +212,7 @@ def build_episode(e, prev, nxt):
   <div class="card">
     <div class="card-title">الحلقة {e['numAr']}</div>
     <div class="hero">
-      <img src="cover-600.jpg?v=2" alt="">
+      <img src="cover-600-v2.jpg" alt="">
       <div>
         <h2>{html.escape(e['title'])}</h2>
         <div class="meta">{e['durationLabel']} دقيقة · {e['dateLabel']}</div>
@@ -263,7 +263,7 @@ def build_feed():
       <itunes:episode>{e['num']}</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
-      <itunes:image href="{SITE}cover-3000.jpg"/>
+      <itunes:image href="{SITE}cover-3000-v2.jpg"/>
     </item>""")
     feed = f"""<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"
@@ -286,13 +286,13 @@ def build_feed():
       <itunes:name>{POD['author']}</itunes:name>
       <itunes:email>{POD['email']}</itunes:email>
     </itunes:owner>
-    <itunes:image href="{SITE}cover-3000.jpg"/>
+    <itunes:image href="{SITE}cover-3000-v2.jpg"/>
     <itunes:category text="Education"/>
     <itunes:category text="Business">
       <itunes:category text="Investing"/>
     </itunes:category>
     <image>
-      <url>{SITE}cover-3000.jpg</url>
+      <url>{SITE}cover-3000-v2.jpg</url>
       <title>{POD['title']}</title>
       <link>{SITE}</link>
     </image>

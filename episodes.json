@@ -182,13 +182,13 @@
    "num": 6,
    "numAr": "٦",
    "title": "IFRS 15 — الإيراد من العقود مع العملاء",
-   "short": "النموذج الخماسي لتسجيل الإيراد، سعر المعاملة والمقابل المتغير، والإيراد مع الوقت.",
+   "short": "النسخة الكاملة: الخطوات الخمس، توقيت الاعتراف، تخصيص سعر المعاملة، والالتزامات المتعددة.",
    "pubDate": "Fri, 11 Dec 2026 06:20:00 +0300",
-   "duration": 318.04,
-   "durationLabel": "٥:١٨",
-   "durationHMS": "00:05:18",
-   "audio": "audio/ep006-ifrs15.mp3",
-   "size": 5089533,
+   "duration": 1454.0,
+   "durationLabel": "٢٤:١٤",
+   "durationHMS": "00:24:14",
+   "audio": "audio/ep006-ifrs15-full.mp3",
+   "size": 17446509,
    "page": "episode-006.html",
    "tags": [
     "IFRS 15",
@@ -208,20 +208,20 @@
    ],
    "date": "2026-12-11",
    "dateLabel": "١١ ديسمبر ٢٠٢٦",
-   "bitrate": "128 kbps mono"
+   "bitrate": "96 kbps mono"
   },
   {
    "id": "ep007-ias19",
    "num": 7,
    "numAr": "٧",
    "title": "IAS 19 — مكافأة نهاية الخدمة ومنافع الموظفين",
-   "short": "إزاي تحسب مكافأة نهاية الخدمة كخطة منافع محددة، ومعدل الخصم، وإعادة القياس.",
+   "short": "النسخة الكاملة: أنواع المنافع، طريقة الوحدة المتوقعة، خصم الخدمة السابقة، ومكافأة نهاية الخدمة.",
    "pubDate": "Fri, 11 Dec 2026 06:30:00 +0300",
-   "duration": 316.68,
-   "durationLabel": "٥:١٦",
-   "durationHMS": "00:05:16",
-   "audio": "audio/ep007-ias19.mp3",
-   "size": 5067799,
+   "duration": 1333.0,
+   "durationLabel": "٢٢:١٣",
+   "durationHMS": "00:22:13",
+   "audio": "audio/ep007-ias19-full.mp3",
+   "size": 16000461,
    "page": "episode-007.html",
    "tags": [
     "IAS 19",
@@ -242,7 +242,7 @@
    ],
    "date": "2026-12-11",
    "dateLabel": "١١ ديسمبر ٢٠٢٦",
-   "bitrate": "128 kbps mono"
+   "bitrate": "96 kbps mono"
   },
   {
    "id": "ep008-ifrs16",

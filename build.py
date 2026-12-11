@@ -22,7 +22,8 @@ HEAD = """<!DOCTYPE html>
 <meta property="og:description" content="{desc}">
 <meta property="og:image" content="{site}cover-1400-v2.png">
 <meta property="og:type" content="website">
-<link rel="icon" href="cover-600-v2.jpg">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=1">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=1">
 <link rel="alternate" type="application/rss+xml" title="محاسبة على القهوة — RSS" href="feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -35,7 +36,7 @@ HEAD = """<!DOCTYPE html>
 
 <header class="top">
   <div class="head">
-    <img src="cover-600-v2.jpg" alt="غلاف محاسبة على القهوة">
+    <img class="site-logo" src="logo-icon-192.png?v=1" alt="محاسبة على القهوة">
     <div class="h-txt">
       <h1><a href="index.html" style="color:inherit">{podtitle}</a></h1>
       <p>بودكاست عربي مبسط لشرح المحاسبة ومعاييرها — تقديم {author}</p>
@@ -139,7 +140,7 @@ def build_index():
   <div class="card">
     <div class="card-title">أحدث حلقة</div>
     <div class="hero">
-      <img src="cover-600-v2.jpg" alt="">
+      <img src="logo-icon-96.png?v=1" alt="">
       <div>
         <h2>{html.escape(latest['title'])}</h2>
         <div class="meta">الحلقة {latest['numAr']} · {latest['durationLabel']} دقيقة · {latest['dateLabel']}</div>

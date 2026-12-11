@@ -69,24 +69,26 @@ document.querySelectorAll('.copy').forEach(function(b){{
 }});
 var rssBtn=document.getElementById('copyRss');
 if(rssBtn)rssBtn.onclick=function(){{
-  var u=location.origin+location.pathname.replace(/index\\.html$/,'').replace(/episode-[0-9]+\.html$/,'')+'feed.xml';
-  var b=rssBtn, old=b.textContent;
-  function ok(){{b.textContent='تم نسخ الرابط ✓';setTimeout(function(){{b.textContent=old;}},1800);}}
-  function fallback(){{
+  var u=location.origin+location.pathname.replace(/index\\.html$/,'').replace(/episode-[0-9]+\\.html$/,'')+'feed.xml';
+  var b=rssBtn, old=b.textContent, back;
+  function toast(){{b.textContent='تم نسخ الرابط ✓';clearTimeout(back);back=setTimeout(function(){{b.textContent=old;}},1800);}}
+  function manual(){{
+    var h=document.querySelector('.feed-hint');
+    if(h)h.innerHTML='انسخ الرابط يدويًا: <span dir="ltr" style="color:var(--gold);word-break:break-all">'+u+'</span>';
+  }}
+  toast();
+  function legacy(){{
     try{{
       var ta=document.createElement('textarea');ta.value=u;ta.setAttribute('readonly','');
       ta.style.position='fixed';ta.style.top='-1000px';document.body.appendChild(ta);
       ta.select();ta.setSelectionRange(0,99999);
       var done=document.execCommand('copy');document.body.removeChild(ta);
-      if(done){{ok();return;}}
-    }}catch(e){{}}
-    b.textContent='انسخ الرابط من هنا';b.style.fontSize='12px';
-    setTimeout(function(){{b.textContent=old;b.style.fontSize='';}},4000);
-    window.prompt('انسخ رابط RSS:',u);
+      if(!done)manual();
+    }}catch(e){{manual();}}
   }}
   if(navigator.clipboard&&navigator.clipboard.writeText){{
-    navigator.clipboard.writeText(u).then(ok).catch(fallback);
-  }}else{{fallback();}}
+    navigator.clipboard.writeText(u).catch(legacy);
+  }}else{{legacy();}}
 }};
 var sh=document.getElementById('shareBtn');
 if(sh)sh.onclick=function(){{

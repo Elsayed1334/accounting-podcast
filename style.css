@@ -137,3 +137,11 @@ footer.site{text-align:center;color:var(--dim);font-size:12.5px;padding:10px 0 0
   .ep-play .btn{width:100%}
   .ep h3{font-size:15.5px;line-height:1.5}
 }
+
+/* ===== v7: سطر واتساب المباشر ===== */
+.wa-line{
+  display:flex;align-items:center;gap:8px;flex-wrap:wrap;
+  border:2px solid var(--line);border-radius:12px;background:rgba(201,162,39,.10);
+  padding:10px 13px;margin:0 0 14px;font-size:14px;font-weight:700;color:var(--gold)
+}
+.wa-line a{font-weight:800}

@@ -54,7 +54,7 @@ HEAD = """<!DOCTYPE html>
 TAIL = """
   <footer class="site">
     <div>محاسبة على القهوة — إعداد وتقديم {author}</div>
-    <div style="margin-top:6px"><a href="services.html">خدمات للمحلات والمشاريع</a> · <a href="feed.xml">RSS</a></div>
+    <div style="margin-top:6px"><a href="https://elsayed1334.github.io/meamar/">معمار MEAMAR — خدمات المواقع والتطبيقات</a> · <a href="feed.xml">RSS</a></div>
     <div class="foot-links">{footlinks}</div>
     <div style="margin-top:6px">عدد الزيارات: <b id="visits" dir="ltr">—</b></div>
   </footer>
@@ -175,7 +175,7 @@ def build_index():
   <div class="card">
     <div class="card-title">محتاج موقع أو تطبيق لمشروعك؟</div>
     <p class="lead">بنعمل مواقع وتطبيقات أندرويد للمحلات والمشاريع — من صفحة بسيطة لحد متجر بحجز ومتابعة. تفاصيل الباقات على صفحة الخدمات.</p>
-    <a class="btn" href="services.html">شوف الخدمات والباقات</a>
+    <a class="btn" href="https://elsayed1334.github.io/meamar/">شوف الخدمات والباقات</a>
   </div>
 """
     body += tail()

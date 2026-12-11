@@ -59,7 +59,7 @@ TAIL = """
   </footer>
 </div>
 
-<script src="player.js?v=2"></script>
+<script src="player.js?v=3"></script>
 <script>
 document.querySelectorAll('.copy').forEach(function(b){{
   b.onclick=function(){{

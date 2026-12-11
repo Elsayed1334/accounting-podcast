@@ -27,7 +27,7 @@ HEAD = """<!DOCTYPE html>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;800&family=Noto+Kufi+Arabic:wght@600;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=6">
+<link rel="stylesheet" href="style.css?v=8">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-1QWMDDZC1F"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-1QWMDDZC1F');</script>
 </head>
@@ -55,6 +55,7 @@ TAIL = """
   <footer class="site">
     <div>محاسبة على القهوة — إعداد وتقديم {author}</div>
     <div style="margin-top:6px"><a href="services.html">خدمات للمحلات والمشاريع</a> · <a href="feed.xml">RSS</a></div>
+    <div class="foot-links">{footlinks}</div>
     <div style="margin-top:6px">عدد الزيارات: <b id="visits" dir="ltr">—</b></div>
   </footer>
 </div>
@@ -89,7 +90,8 @@ def head(title, desc, ep="", ogtitle=None):
                        ep=ep, podtitle=POD["title"], author=POD["author"])
 
 def tail():
-    return TAIL.format(author=POD["author"])
+    import works
+    return TAIL.format(author=POD["author"], footlinks=works.footer_links())
 
 def ep_row(e):
     tags = "".join('<span class="tag">%s</span>' % html.escape(t) for t in e["tags"])

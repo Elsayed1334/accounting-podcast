@@ -145,3 +145,17 @@ footer.site{text-align:center;color:var(--dim);font-size:12.5px;padding:10px 0 0
   padding:10px 13px;margin:0 0 14px;font-size:14px;font-weight:700;color:var(--gold)
 }
 .wa-line a{font-weight:800}
+
+/* ===== v8: قسم الأعمال + لينكات الفوتر ===== */
+.works-grp{color:var(--gold);font-weight:700;font-size:14px;margin:14px 0 8px;display:flex;align-items:center;gap:8px}
+.works-grp::before{content:"";width:14px;height:2px;background:linear-gradient(90deg,#ffd76a,#b87333);border-radius:2px}
+.works-list{display:flex;flex-direction:column;gap:8px}
+.work-item{
+  display:flex;flex-direction:column;gap:2px;text-decoration:none;
+  border:2px solid var(--line2);border-radius:12px;padding:11px 13px;background:rgba(6,25,19,.6);
+}
+.work-item:active,.work-item:hover{border-color:#e3c766;background:rgba(227,199,102,.10)}
+.work-item b{color:#ffd76a;font-size:15px}
+.work-item span{color:var(--dim);font-size:12.5px}
+.foot-links{margin-top:8px;line-height:2;font-size:12px;color:var(--dim)}
+.foot-links a{color:var(--gold2);white-space:nowrap}

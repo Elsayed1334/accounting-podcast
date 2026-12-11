@@ -27,7 +27,7 @@ HEAD = """<!DOCTYPE html>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;800&family=Noto+Kufi+Arabic:wght@600;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=9">
+<link rel="stylesheet" href="style.css?v=10">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-1QWMDDZC1F"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-1QWMDDZC1F');</script>
 </head>
@@ -54,7 +54,7 @@ HEAD = """<!DOCTYPE html>
 TAIL = """
   <footer class="site">
     <div>محاسبة على القهوة — إعداد وتقديم {author}</div>
-    <div style="margin-top:6px"><a href="https://elsayed1334.github.io/meamar/">معمار MEAMAR — خدمات المواقع والتطبيقات</a> · <a href="feed.xml">RSS</a></div>
+    <div style="margin-top:6px"><a href="https://elsayed1334.github.io/meamar/">معمار MEAMAR — خدمات المواقع والتطبيقات</a> · <a href="feed.xml">ملف الفيد (RSS)</a></div>
     <div class="foot-links">{footlinks}</div>
     <div style="margin-top:6px">عدد الزيارات: <b id="visits" dir="ltr">—</b></div>
   </footer>
@@ -69,8 +69,24 @@ document.querySelectorAll('.copy').forEach(function(b){{
 }});
 var rssBtn=document.getElementById('copyRss');
 if(rssBtn)rssBtn.onclick=function(){{
-  var u=location.origin+location.pathname.replace(/index\\.html$/,'')+'feed.xml';
-  navigator.clipboard.writeText(u).then(function(){{var b=rssBtn;var t=b.textContent;b.textContent='تم النسخ ✓';setTimeout(function(){{b.textContent=t;}},1500);}});
+  var u=location.origin+location.pathname.replace(/index\\.html$/,'').replace(/episode-[0-9]+\.html$/,'')+'feed.xml';
+  var b=rssBtn, old=b.textContent;
+  function ok(){{b.textContent='تم نسخ الرابط ✓';setTimeout(function(){{b.textContent=old;}},1800);}}
+  function fallback(){{
+    try{{
+      var ta=document.createElement('textarea');ta.value=u;ta.setAttribute('readonly','');
+      ta.style.position='fixed';ta.style.top='-1000px';document.body.appendChild(ta);
+      ta.select();ta.setSelectionRange(0,99999);
+      var done=document.execCommand('copy');document.body.removeChild(ta);
+      if(done){{ok();return;}}
+    }}catch(e){{}}
+    b.textContent='انسخ الرابط من هنا';b.style.fontSize='12px';
+    setTimeout(function(){{b.textContent=old;b.style.fontSize='';}},4000);
+    window.prompt('انسخ رابط RSS:',u);
+  }}
+  if(navigator.clipboard&&navigator.clipboard.writeText){{
+    navigator.clipboard.writeText(u).then(ok).catch(fallback);
+  }}else{{fallback();}}
 }};
 var sh=document.getElementById('shareBtn');
 if(sh)sh.onclick=function(){{
@@ -149,10 +165,10 @@ def build_index():
     <div class="card-title">اشترك وتابع</div>
     <p class="lead">تقدر تتابع الحلقات من خلال أي تطبيق بودكاست عبر رابط RSS، أو تسمعها من هنا مباشرة.</p>
     <div style="display:flex;gap:8px;flex-wrap:wrap">
-      <a class="btn" href="feed.xml">رابط RSS</a>
       <button class="btn" id="copyRss">نسخ رابط RSS</button>
       <button class="btn" id="shareBtn">مشاركة البودكاست</button>
     </div>
+    <div class="feed-hint">ده ملف الفيد — تطبيقات البودكاست هي اللي بتقراه. <a href="feed.xml" target="_blank" rel="noopener">عرض الملف</a></div>
     <div class="note">للتقديم على Spotify وApple Podcasts يتم استخدام نفس رابط RSS. أول ما تنزل حلقة جديدة بتظهر تلقائيًا في تطبيقات البودكاست.</div>
   </div>
 

@@ -1,19 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"
      xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
-     xmlns:content="http://purl.org/rss/1.0/modules/content/"
      xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>محاسبة على القهوة</title>
     <link>https://elsayed1334.github.io/accounting-podcast/</link>
     <atom:link href="https://elsayed1334.github.io/accounting-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-    <description>بودكاست عربي مبسط لشرح المحاسبة ومعاييرها، على فنجان قهوة: مفاهيم أساسية، معايير IFRS، زكاة وضرائب، وتطبيقات عملية. تقديم السيد إبراهيم.</description>
+    <description>بودكاست عربي مبسط لشرح المحاسبة ومعاييرها، على فنجان قهوة: مفاهيم أساسية، معايير IFRS، قيود وإقفال، زكاة وضرائب، وتطبيقات عملية.</description>
     <language>ar</language>
     <copyright>© 2026 السيد إبراهيم</copyright>
-    <lastBuildDate>Fri, 11 Dec 2026 05:00:00 +0300</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 05:30:00 +0300</lastBuildDate>
     <generator>محاسبة على القهوة</generator>
     <itunes:author>السيد إبراهيم</itunes:author>
-    <itunes:summary>بودكاست عربي مبسط لشرح المحاسبة ومعاييرها، على فنجان قهوة.</itunes:summary>
+    <itunes:summary>بودكاست عربي مبسط لشرح المحاسبة ومعاييرها، على فنجان قهوة: مفاهيم أساسية، معايير IFRS، قيود وإقفال، زكاة وضرائب، وتطبيقات عملية.</itunes:summary>
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>false</itunes:explicit>
     <itunes:owner>
@@ -32,12 +31,59 @@
     </image>
 
     <item>
+      <title>IAS 7 — قائمة التدفقات النقدية</title>
+      <link>https://elsayed1334.github.io/accounting-podcast/episode-004.html</link>
+      <guid isPermaLink="false">macaq-ep004-ias7</guid>
+      <pubDate>Fri, 11 Dec 2026 05:30:00 +0300</pubDate>
+      <description><![CDATA[<p>شرح معيار IAS 7 — قائمة التدفقات النقدية: الأنشطة التشغيلية والاستثمارية والتمويلية، والطريقة المباشرة وغير المباشرة، وتعريف النقد وما في حكمه، وليه النقد أهم من الربح.</p><p>المدة: ٢:٠٠ — تقديم: السيد إبراهيم.</p>]]></description>
+      <enclosure url="https://elsayed1334.github.io/accounting-podcast/audio/ep004-ias7.mp3" length="1446079" type="audio/mpeg"/>
+      <itunes:title>IAS 7 — قائمة التدفقات النقدية</itunes:title>
+      <itunes:author>السيد إبراهيم</itunes:author>
+      <itunes:duration>00:02:00</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>4</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://elsayed1334.github.io/accounting-podcast/cover-1400.png"/>
+    </item>
+    <item>
+      <title>القيود اليومية والإقفال الشهري</title>
+      <link>https://elsayed1334.github.io/accounting-podcast/episode-003.html</link>
+      <guid isPermaLink="false">macaq-ep003-journal-close</guid>
+      <pubDate>Fri, 11 Dec 2026 05:20:00 +0300</pubDate>
+      <description><![CDATA[<p>القيود اليومية والإقفال الشهري: من تسجيل العملية بقيد مزدوج، لترحيل الأرصدة، لتسويات المستحق والمقدم، لحد ميزان المراجعة — وإزاي تقفل الشهر من غير أخطاء.</p><p>المدة: ٢:٣١ — تقديم: السيد إبراهيم.</p>]]></description>
+      <enclosure url="https://elsayed1334.github.io/accounting-podcast/audio/ep003-journal-close.mp3" length="1810330" type="audio/mpeg"/>
+      <itunes:title>القيود اليومية والإقفال الشهري</itunes:title>
+      <itunes:author>السيد إبراهيم</itunes:author>
+      <itunes:duration>00:02:31</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>3</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://elsayed1334.github.io/accounting-podcast/cover-1400.png"/>
+    </item>
+    <item>
+      <title>IAS 2 — المخزون</title>
+      <link>https://elsayed1334.github.io/accounting-podcast/episode-002.html</link>
+      <guid isPermaLink="false">macaq-ep002-ias2</guid>
+      <pubDate>Fri, 11 Dec 2026 05:10:00 +0300</pubDate>
+      <description><![CDATA[<p>شرح معيار IAS 2 — المخزون: إيه اللي يُعتبر مخزون، ومكونات التكلفة، والتكاليف المستبعدة، وطرق القياس (FIFO والمتوسط المرجح)، وصافي القيمة القابلة للتحقق، وإمتى يتحول المخزون لمصروف.</p><p>المدة: ٢:٣١ — تقديم: السيد إبراهيم.</p>]]></description>
+      <enclosure url="https://elsayed1334.github.io/accounting-podcast/audio/ep002-ias2.mp3" length="1816600" type="audio/mpeg"/>
+      <itunes:title>IAS 2 — المخزون</itunes:title>
+      <itunes:author>السيد إبراهيم</itunes:author>
+      <itunes:duration>00:02:31</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>2</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://elsayed1334.github.io/accounting-podcast/cover-1400.png"/>
+    </item>
+    <item>
       <title>IAS 16 — الممتلكات والآلات والمعدات</title>
       <link>https://elsayed1334.github.io/accounting-podcast/episode-001.html</link>
       <guid isPermaLink="false">macaq-ep001-ias16</guid>
       <pubDate>Fri, 11 Dec 2026 05:00:00 +0300</pubDate>
-      <description><![CDATA[<p>شرح مبسط لمعيار IAS 16 — الممتلكات والآلات والمعدات: شروط الاعتراف، مكونات التكلفة (سعر الشراء بعد الخصم التجاري + رسوم الاستيراد + التكاليف المباشرة + تكاليف الإزالة)، والتكاليف اللي ما تُرسملش (التدريب والمصاريف الإدارية وتكاليف الافتتاح)، والقياس اللاحق (نموذج التكلفة أو إعادة التقييم لكامل الفئة)، والإهلاك (يبدأ لما الأصل يبقى متاح للاستخدام، المكونات الهامة تُهلك منفصلة، والأرض لا تُهلك)، ومعالجة زيادة/انخفاض إعادة التقييم، والاستبعاد (الربح أو الخسارة = المتحصلات ناقص القيمة الدفترية)، والأصول المحتفظ بها للبيع تتوقف عن الإهلاك.</p><p>المدة: ٢:٢٨ — تقديم: السيد إبراهيم.</p>]]></description>
-      <content:encoded><![CDATA[<p>شرح مبسط لمعيار IAS 16 — الممتلكات والآلات والمعدات: شروط الاعتراف، مكونات التكلفة، التكاليف اللي ما تُرسملش، القياس اللاحق، الإهلاك، إعادة التقييم، والاستبعاد.</p>]]></content:encoded>
+      <description><![CDATA[<p>شرح مبسط لمعيار IAS 16 — الممتلكات والآلات والمعدات: شروط الاعتراف، مكونات التكلفة، التكاليف اللي ما تُرسملش، القياس اللاحق، الإهلاك، إعادة التقييم، والاستبعاد.</p><p>المدة: ٢:٢٨ — تقديم: السيد إبراهيم.</p>]]></description>
       <enclosure url="https://elsayed1334.github.io/accounting-podcast/audio/ep001-ias16.mp3" length="1773968" type="audio/mpeg"/>
       <itunes:title>IAS 16 — الممتلكات والآلات والمعدات</itunes:title>
       <itunes:author>السيد إبراهيم</itunes:author>

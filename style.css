@@ -105,3 +105,14 @@ footer.site{text-align:center;color:var(--dim);font-size:12.5px;padding:10px 0 0
   .pb{width:36px;height:36px}
   .pb.main{width:44px;height:44px}
 }
+
+/* ===== v4: صفحة الخدمات + نماذج ===== */
+.form{display:flex;flex-direction:column;gap:12px}
+.fld{display:flex;flex-direction:column;gap:6px;font-size:13.5px;color:var(--dim)}
+.fld input,.fld select,.fld textarea{
+  font-family:inherit;font-size:15px;color:var(--txt);background:rgba(4,20,15,.7);
+  border:2px solid var(--line);border-radius:12px;padding:11px 13px;outline:none;width:100%;
+}
+.fld input:focus,.fld select:focus,.fld textarea:focus{border-color:#ffd76a;box-shadow:0 0 0 3px rgba(255,215,106,.15)}
+.fld textarea{resize:vertical;line-height:1.7}
+.ep h3 a{color:#fff}

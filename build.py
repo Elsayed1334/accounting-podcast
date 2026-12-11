@@ -42,7 +42,7 @@ HEAD = """<!DOCTYPE html>
       <div class="badges">
         <span class="badge">مجاني بالكامل</span>
         <span class="badge">بلا إعلانات</span>
-        <span class="badge">حلقات قصيرة</span>
+        <span class="badge">حلقات مركزة</span>
       </div>
     </div>
   </div>

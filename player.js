@@ -34,7 +34,7 @@
     state.audio.addEventListener('timeupdate',onTime);
     state.audio.addEventListener('loadedmetadata',onTime);
     state.audio.addEventListener('ended',function(){setPlayIcon(false);localStorage.removeItem(key(state.cur.id));});
-    state.audio.addEventListener('play',function(){setPlayIcon(true);});
+    state.audio.addEventListener('play',function(){setPlayIcon(true);countPlay();});
     state.audio.addEventListener('pause',function(){setPlayIcon(false);});
 
     document.getElementById('plPlay').onclick=toggle;
@@ -159,3 +159,16 @@
     }).catch(function(){});
   });
 })();
+
+/* ===== عدّاد مرات التشغيل (abacus.jasoncameron.dev) ===== */
+var PLAYS_HIT='https://abacus.jasoncameron.dev/hit/elsayed1334/macaq-play-v1';
+var PLAYS_GET='https://abacus.jasoncameron.dev/get/elsayed1334/macaq-play-v1';
+function showPlays(v){var el=document.getElementById('plays');if(el&&typeof v==='number')el.textContent=v.toLocaleString('en-US');}
+fetch(PLAYS_GET).then(function(r){return r.json();}).then(function(d){if(d&&typeof d.value==='number')showPlays(d.value);}).catch(function(){});
+var lastCountAt=0;
+function countPlay(){
+  var now=Date.now();
+  if(now-lastCountAt<5000)return;
+  lastCountAt=now;
+  fetch(PLAYS_HIT).then(function(r){return r.json();}).then(function(d){if(d&&typeof d.value==='number')showPlays(d.value);}).catch(function(){});
+}

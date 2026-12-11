@@ -164,7 +164,7 @@
 var PLAYS_HIT='https://abacus.jasoncameron.dev/hit/elsayed1334/macaq-play-v1';
 var PLAYS_GET='https://abacus.jasoncameron.dev/get/elsayed1334/macaq-play-v1';
 function showPlays(v){var el=document.getElementById('plays');if(el&&typeof v==='number')el.textContent=v.toLocaleString('en-US');}
-fetch(PLAYS_GET).then(function(r){return r.json();}).then(function(d){if(d&&typeof d.value==='number')showPlays(d.value);}).catch(function(){});
+fetch(PLAYS_GET).then(function(r){return r.json();}).then(function(d){showPlays(d&&typeof d.value==='number'?d.value:0);}).catch(function(){showPlays(0);});
 var lastCountAt=0;
 function countPlay(){
   var now=Date.now();

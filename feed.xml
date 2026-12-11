@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>محاسبة على القهوة</title>
+    <link>https://elsayed1334.github.io/accounting-podcast/</link>
+    <atom:link href="https://elsayed1334.github.io/accounting-podcast/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>بودكاست عربي مبسط لشرح المحاسبة ومعاييرها، على فنجان قهوة: مفاهيم أساسية، معايير IFRS، زكاة وضرائب، وتطبيقات عملية. تقديم السيد إبراهيم.</description>
+    <language>ar</language>
+    <copyright>© 2026 السيد إبراهيم</copyright>
+    <lastBuildDate>Fri, 11 Dec 2026 05:00:00 +0300</lastBuildDate>
+    <generator>محاسبة على القهوة</generator>
+    <itunes:author>السيد إبراهيم</itunes:author>
+    <itunes:summary>بودكاست عربي مبسط لشرح المحاسبة ومعاييرها، على فنجان قهوة.</itunes:summary>
+    <itunes:type>episodic</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:owner>
+      <itunes:name>السيد إبراهيم</itunes:name>
+      <itunes:email>elsayedi870@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://elsayed1334.github.io/accounting-podcast/cover-1400.png"/>
+    <itunes:category text="Education"/>
+    <itunes:category text="Business">
+      <itunes:category text="Investing"/>
+    </itunes:category>
+    <image>
+      <url>https://elsayed1334.github.io/accounting-podcast/cover-1400.png</url>
+      <title>محاسبة على القهوة</title>
+      <link>https://elsayed1334.github.io/accounting-podcast/</link>
+    </image>
+
+    <item>
+      <title>IAS 16 — الممتلكات والآلات والمعدات</title>
+      <link>https://elsayed1334.github.io/accounting-podcast/episode-001.html</link>
+      <guid isPermaLink="false">macaq-ep001-ias16</guid>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 +0300</pubDate>
+      <description><![CDATA[<p>شرح مبسط لمعيار IAS 16 — الممتلكات والآلات والمعدات: شروط الاعتراف، مكونات التكلفة (سعر الشراء بعد الخصم التجاري + رسوم الاستيراد + التكاليف المباشرة + تكاليف الإزالة)، والتكاليف اللي ما تُرسملش (التدريب والمصاريف الإدارية وتكاليف الافتتاح)، والقياس اللاحق (نموذج التكلفة أو إعادة التقييم لكامل الفئة)، والإهلاك (يبدأ لما الأصل يبقى متاح للاستخدام، المكونات الهامة تُهلك منفصلة، والأرض لا تُهلك)، ومعالجة زيادة/انخفاض إعادة التقييم، والاستبعاد (الربح أو الخسارة = المتحصلات ناقص القيمة الدفترية)، والأصول المحتفظ بها للبيع تتوقف عن الإهلاك.</p><p>المدة: ٢:٢٨ — تقديم: السيد إبراهيم.</p>]]></description>
+      <content:encoded><![CDATA[<p>شرح مبسط لمعيار IAS 16 — الممتلكات والآلات والمعدات: شروط الاعتراف، مكونات التكلفة، التكاليف اللي ما تُرسملش، القياس اللاحق، الإهلاك، إعادة التقييم، والاستبعاد.</p>]]></content:encoded>
+      <enclosure url="https://elsayed1334.github.io/accounting-podcast/audio/ep001-ias16.mp3" length="1773968" type="audio/mpeg"/>
+      <itunes:title>IAS 16 — الممتلكات والآلات والمعدات</itunes:title>
+      <itunes:author>السيد إبراهيم</itunes:author>
+      <itunes:duration>00:02:28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>1</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://elsayed1334.github.io/accounting-podcast/cover-1400.png"/>
+    </item>
+  </channel>
+</rss>

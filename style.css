@@ -125,3 +125,15 @@ footer.site{text-align:center;color:var(--dim);font-size:12.5px;padding:10px 0 0
   border:2px solid #ffd76a;box-shadow:0 0 18px rgba(227,199,102,.35)
 }
 .ep .desc.no-clamp{display:block;-webkit-line-clamp:unset;overflow:visible}
+
+/* ===== v6: صفوف الحلقات على الموبايل ===== */
+.ep-body{flex:1;min-width:0}
+.ep-play{flex:0 0 auto;align-self:center}
+.ep .sub{white-space:normal}
+@media(max-width:520px){
+  .ep{flex-wrap:wrap}
+  .ep-body{flex:1 1 calc(100% - 56px)}
+  .ep-play{flex:1 1 100%;order:9;margin-top:4px}
+  .ep-play .btn{width:100%}
+  .ep h3{font-size:15.5px;line-height:1.5}
+}

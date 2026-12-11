@@ -27,7 +27,7 @@ HEAD = """<!DOCTYPE html>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;800&family=Noto+Kufi+Arabic:wght@600;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=5">
+<link rel="stylesheet" href="style.css?v=6">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-1QWMDDZC1F"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-1QWMDDZC1F');</script>
 </head>
@@ -96,13 +96,13 @@ def ep_row(e):
     return f"""
     <div class="ep" data-ep-row="{e['id']}">
       <div class="num">{e['numAr']}</div>
-      <div style="flex:1;min-width:0">
+      <div class="ep-body">
         <h3>{html.escape(e['title'])}</h3>
         <div class="sub">{e['durationLabel']} دقيقة · {e['dateLabel']}</div>
         <p class="desc">{html.escape(e['short'])}</p>
         <div class="tags">{tags}</div>
       </div>
-      <button class="btn sm" data-play="{e['id']}">▶ تشغيل</button>
+      <div class="ep-play"><button class="btn sm" data-play="{e['id']}">▶ تشغيل</button></div>
     </div>"""
 
 # ---------- index ----------

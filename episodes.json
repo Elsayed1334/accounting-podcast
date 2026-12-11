@@ -249,13 +249,13 @@
    "num": 8,
    "numAr": "٨",
    "title": "IFRS 16 — عقود الإيجار",
-   "short": "أصل حق الاستخدام والتزام الإيجار، معدل الخصم، الإعفاءات، وأثر المعيار على النسب.",
+   "short": "النسخة الكاملة: حق الاستخدام، الالتزام بالإيجار، الإعفاءات، والقياس اللاحق بالقيد.",
    "pubDate": "Fri, 11 Dec 2026 06:40:00 +0300",
-   "duration": 350.56,
-   "durationLabel": "٥:٥٠",
-   "durationHMS": "00:05:50",
-   "audio": "audio/ep008-ifrs16.mp3",
-   "size": 5609892,
+   "duration": 1397.52,
+   "durationLabel": "٢٣:١٧",
+   "durationHMS": "00:23:17",
+   "audio": "audio/ep008-ifrs16-full.mp3",
+   "size": 11180781,
    "page": "episode-008.html",
    "tags": [
     "IFRS 16",
@@ -275,7 +275,7 @@
    ],
    "date": "2026-12-11",
    "dateLabel": "١١ ديسمبر ٢٠٢٦",
-   "bitrate": "128 kbps mono"
+   "bitrate": "64 kbps mono"
   },
   {
    "id": "ep009-ifrs9",

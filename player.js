@@ -119,7 +119,7 @@
 
   document.addEventListener('DOMContentLoaded',function(){
     build();
-    fetch('episodes.json?v=10',{cache:'no-cache'}).then(function(r){return r.json();}).then(function(d){
+    fetch('episodes.json?v=11',{cache:'no-cache'}).then(function(r){return r.json();}).then(function(d){
       state.eps=d.episodes||[];
       var want=document.body.getAttribute('data-ep');
       var ep=state.eps.filter(function(e){return e.id===want;})[0]||state.eps[0];

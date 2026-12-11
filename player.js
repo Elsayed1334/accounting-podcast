@@ -16,7 +16,7 @@
     el.id='player';
     el.innerHTML=
       '<div class="pl-top">'+
-        '<img id="plCover" src="cover-600.jpg" alt="">'+
+        '<img id="plCover" src="logo-icon-96.png?v=2" alt="">'+
         '<div class="pl-info"><b id="plTitle">اختر حلقة</b><span id="plSub">محاسبة على القهوة</span></div>'+
         '<div class="pl-btns">'+
           '<button class="pb rate" id="plRate" aria-label="سرعة التشغيل">1x</button>'+

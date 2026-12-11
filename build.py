@@ -66,7 +66,7 @@ TAIL = """
   </footer>
 </div>
 
-<script src="player.js?v=15"></script>
+<script src="player.js?v=16"></script>
 <script>
 document.querySelectorAll('.copy').forEach(function(b){{
   b.onclick=function(){{
@@ -140,7 +140,7 @@ def build_index():
   <div class="card">
     <div class="card-title">أحدث حلقة</div>
     <div class="hero">
-      <img src="logo-icon-96.png?v=2" alt="">
+      <img src="cover-600-v2.jpg" alt="">
       <div>
         <h2>{html.escape(latest['title'])}</h2>
         <div class="meta">الحلقة {latest['numAr']} · {latest['durationLabel']} دقيقة · {latest['dateLabel']}</div>

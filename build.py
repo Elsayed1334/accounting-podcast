@@ -28,7 +28,7 @@ HEAD = """<!DOCTYPE html>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;800&family=Noto+Kufi+Arabic:wght@600;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=13">
+<link rel="stylesheet" href="style.css?v=14">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-1QWMDDZC1F"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-1QWMDDZC1F');</script>
 </head>
@@ -44,6 +44,16 @@ HEAD = """<!DOCTYPE html>
         <a class="btn sm" href="https://open.spotify.com/show/41HWIZ8Ogdpdv58uLtiSYc" target="_blank" rel="noopener">سبوتيفاي</a>
         <a class="btn sm" href="https://podcasts.apple.com/podcast/id6845849099" target="_blank" rel="noopener">آبل بودكاست</a>
         <button class="btn sm js-copyrss" type="button">رابط RSS</button>
+        <details class="rssadd">
+          <summary class="btn sm">أضف للـRSS</summary>
+          <div class="menu" role="menu">
+            <a role="menuitem" href="https://overcast.fm/itunes6845849099" target="_blank" rel="noopener">Overcast</a>
+            <a role="menuitem" href="https://pca.st/itunes/6845849099" target="_blank" rel="noopener">Pocket Casts</a>
+            <a role="menuitem" href="https://podcasts.apple.com/podcast/id6845849099" target="_blank" rel="noopener">Apple Podcasts</a>
+            <a role="menuitem" href="https://open.spotify.com/show/41HWIZ8Ogdpdv58uLtiSYc" target="_blank" rel="noopener">Spotify</a>
+            <button role="menuitem" type="button" class="js-copyrss">انسخ رابط RSS</button>
+          </div>
+        </details>
         <span class="fb-wrap">
           <iframe src="https://www.facebook.com/plugins/share_button.php?href=https%3A%2F%2Felsayed1334.github.io%2Faccounting-podcast%2F&amp;layout=button&amp;size=small&amp;width=100&amp;height=28&amp;locale=ar_AR" width="100" height="28" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" title="مشاركة"></iframe>
         </span>

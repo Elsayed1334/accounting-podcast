@@ -182,8 +182,8 @@ function countPlay(){
       if(document.getElementById('mihna-top'))return;
       var st=document.createElement('style'); st.textContent=CSS; document.head.appendChild(st);
       var w=document.createElement('div');
-      w.id='mihna-top'; w.className='mihna-top'; w.setAttribute('dir','auto');
-      w.innerHTML='<a href="https://t.me/MIHNA870" target="_blank" rel="noopener" aria-label="قناة مهنة على تلجرام"><span class="mt-ic" aria-hidden="true">✈</span><span class="mt-ar">قناة مهنة على تلجرام<span class="mt-sub"> — وظائف محاسبين كل يوم</span></span><span class="mt-en">MIHNA jobs on Telegram<span class="mt-sub"> — new accounting jobs daily</span></span><span class="mt-go mt-ar">انضم ←</span><span class="mt-go mt-en">Join →</span></a>';
+      w.id='mihna-top'; w.className='mihna-top';
+      w.innerHTML='<a href="https://t.me/MIHNA870" target="_blank" rel="noopener" aria-label="قناة مهنة على تلجرام"><span class="mt-ic" aria-hidden="true">✈</span><span class="mt-ar" dir="rtl">قناة مهنة على تلجرام<span class="mt-sub"> — وظائف محاسبين كل يوم</span></span><span class="mt-en" dir="ltr">MIHNA jobs on Telegram<span class="mt-sub"> — new accounting jobs daily</span></span><span class="mt-go mt-ar" dir="rtl">· انضم ←</span><span class="mt-go mt-en" dir="ltr">· Join →</span></a>';
       if(!document.body)return;
       document.body.insertBefore(w,document.body.firstChild);
     }catch(e){}

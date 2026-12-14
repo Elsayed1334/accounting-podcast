@@ -172,3 +172,31 @@ function countPlay(){
   lastCountAt=now;
   fetch(PLAYS_HIT).then(function(r){return r.json();}).then(function(d){if(d&&typeof d.value==='number')showPlays(d.value);}).catch(function(){});
 }
+
+
+/* زر قناة مهنة على تلجرام — أعلى كل صفحة | MIHNA Telegram button */
+(function(){
+  if(window.__mihnaTop)return; window.__mihnaTop=1;
+  function run(){
+    try{
+      if(document.getElementById('mihna-top'))return;
+      var st=document.createElement('style');
+      st.textContent='.mihna-top{display:flex;justify-content:center;padding:6px 10px;box-sizing:border-box;position:relative;z-index:5}'
++'.mihna-top a{display:inline-flex;align-items:center;gap:6px;max-width:100%;padding:5px 11px;border:1px solid rgba(34,158,217,.42);border-radius:999px;background:rgba(34,158,217,.10);color:inherit;text-decoration:none;font:600 12.5px/1.3 system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif}'
++'.mihna-top a:hover{background:rgba(34,158,217,.18)}'
++'.mihna-top .mt-ic{flex:0 0 18px;width:18px;height:18px;border-radius:50%;background:#229ED9;color:#fff;display:inline-flex;align-items:center;justify-content:center;font-size:10px;line-height:1}'
++'.mihna-top .mt-en{display:none}'
++'html[lang="en"] .mihna-top .mt-ar,html[data-lang="en"] .mihna-top .mt-ar{display:none}'
++'html[lang="en"] .mihna-top .mt-en,html[data-lang="en"] .mihna-top .mt-en{display:inline}'
++'.mihna-top .mt-go{color:#229ED9;white-space:nowrap}'
++'@media(max-width:430px){.mihna-top .mt-sub{display:none}.mihna-top{padding:5px 8px}.mihna-top a{font-size:12px;padding:5px 10px}}';
+      document.head.appendChild(st);
+      var w=document.createElement('div');
+      w.id='mihna-top'; w.className='mihna-top'; w.setAttribute('dir','auto');
+      w.innerHTML='<a href="https://t.me/MIHNA870" target="_blank" rel="noopener" aria-label="\u0642\u0646\u0627\u0629 \u0645\u0647\u0646\u0629 \u0639\u0644\u0649 \u062a\u0644\u062c\u0631\u0627\u0645">'+'<span class="mt-ic" aria-hidden="true">\u2708</span>'+'<span class="mt-ar">\u0642\u0646\u0627\u0629 \u0645\u0647\u0646\u0629 \u0639\u0644\u0649 \u062a\u0644\u062c\u0631\u0627\u0645<span class="mt-sub"> \u2014 \u0648\u0638\u0627\u0626\u0641 \u0645\u062d\u0627\u0633\u0628\u064a\u0646 \u0643\u0644 \u064a\u0648\u0645</span></span>'+'<span class="mt-en">MIHNA jobs on Telegram<span class="mt-sub"> \u2014 new accounting jobs daily</span></span>'+'<span class="mt-go mt-ar">\u0627\u0646\u0636\u0645 \u2190</span><span class="mt-go mt-en">Join \u2192</span></a>';
+      if(!document.body)return;
+      document.body.insertBefore(w,document.body.firstChild);
+    }catch(e){}
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run); else run();
+})();

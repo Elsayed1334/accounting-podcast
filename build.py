@@ -47,7 +47,7 @@ HEAD = """<!DOCTYPE html>
         <details class="rssadd">
           <summary class="btn sm">أضف للـRSS</summary>
           <div class="menu" role="menu">
-            <a role="menuitem" href="https://overcast.fm/itunes6845849099" target="_blank" rel="noopener">Overcast</a>
+            <a role="menuitem" href="https://overcast.fm/podcasterinfo?u=https%3A%2F%2Felsayed1334.github.io%2Faccounting-podcast%2Ffeed.xml" target="_blank" rel="noopener">Overcast</a>
             <a role="menuitem" href="https://pca.st/itunes/6845849099" target="_blank" rel="noopener">Pocket Casts</a>
             <a role="menuitem" href="https://podcasts.apple.com/podcast/id6845849099" target="_blank" rel="noopener">Apple Podcasts</a>
             <a role="menuitem" href="https://open.spotify.com/show/41HWIZ8Ogdpdv58uLtiSYc" target="_blank" rel="noopener">Spotify</a>

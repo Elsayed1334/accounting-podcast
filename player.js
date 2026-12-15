@@ -205,8 +205,7 @@ function countPlay(){
         +'<a href="https://elsayed1334.github.io/zomala/" style="'+A+'">SOCPA</a>'
         +'<a href="https://elsayed1334.github.io/itqan-quiz/" style="'+A+'">Quiz</a>'
         +'<a href="https://elsayed1334.github.io/mizan/" style="'+A+'">ميزان</a>'
-        +'<a href="https://elsayed1334.github.io/rafiq/" style="'+A+'">رفيق المحاسب</a>'
-        +'<a href="https://elsayed1334.github.io/hesba/" style="'+A+';background:#0b3b5b;color:#fff;border-color:#0b3b5b">حسبة</a>';
+        +'<a href="https://elsayed1334.github.io/rafiq/" style="'+A+'">رفيق المحاسب</a>';
       document.body.insertBefore(d, document.body.firstChild);
     }catch(e){}
   }

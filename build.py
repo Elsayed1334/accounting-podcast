@@ -120,6 +120,7 @@ fetch('https://abacus.jasoncameron.dev/hit/elsayed1334/accounting-podcast').then
   var v=(d&&(d.value||d.count))||null; var el=document.getElementById('visits'); if(v&&el)el.textContent=v.toLocaleString('en-US');
 }}).catch(function(){{}});
 </script>
+<script src="https://elsayed1334.github.io/ads/ads.js" defer></script>
 </body>
 </html>
 """

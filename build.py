@@ -5,7 +5,7 @@
 """
 import json, html, datetime, io, os
 
-SITE = "https://elsayed1334.github.io/accounting-podcast/"
+SITE = "https://podcast.itqan-ifrs.com/"
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = json.load(open(os.path.join(HERE, "episodes.json"), encoding="utf-8"))
 POD = DATA["podcast"]
@@ -18,6 +18,7 @@ HEAD = """<!DOCTYPE html>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title}</title>
 <meta name="description" content="{desc}">
+<link rel="canonical" href="{canon}">
 <meta property="og:title" content="{ogtitle}">
 <meta property="og:description" content="{desc}">
 <meta property="og:image" content="{site}cover-1400-v2.png">
@@ -123,9 +124,9 @@ fetch('https://abacus.jasoncameron.dev/hit/elsayed1334/accounting-podcast').then
 </html>
 """
 
-def head(title, desc, ep="", ogtitle=None):
+def head(title, desc, ep="", ogtitle=None, canon=None):
     return HEAD.format(title=title, desc=desc, ogtitle=ogtitle or title, site=SITE,
-                       ep=ep, podtitle=POD["title"], author=POD["author"])
+                       canon=canon or SITE, ep=ep, podtitle=POD["title"], author=POD["author"])
 
 def tail():
     import works
@@ -221,7 +222,7 @@ def build_index():
 
 # ---------- episode pages ----------
 def build_episode(e, prev, nxt):
-    body = head(f"الحلقة {e['numAr']}: {e['title']} | {POD['title']}", e["short"], ep=e["id"])
+    body = head(f"الحلقة {e['numAr']}: {e['title']} | {POD['title']}", e["short"], ep=e["id"], canon=SITE + e["page"])
     points = "".join("<li>%s</li>" % p for p in e["points"])
     nav = ""
     if prev:

@@ -63,7 +63,7 @@ HEAD = """<!DOCTYPE html>
       <div class="plays-line">عدد مرات التشغيل: <b id="plays" dir="ltr">—</b></div>
       <div class="badges">
         <span class="badge">مجاني بالكامل</span>
-        <span class="badge">بلا إعلانات</span>
+        <span class="badge">بدون اشتراك</span>
         <span class="badge">حلقات مركزة</span>
       </div>
     </div>
@@ -199,7 +199,7 @@ def build_index():
 
   <div class="card">
     <div class="card-title">دعم البودكاست</div>
-    <p class="lead">البودكاست <b>مجاني</b> بالكامل وسيفضل مجاني، بلا إعلانات ولا اشتراكات. لو حابب تدعم استمراره:</p>
+    <p class="lead">البودكاست <b>مجاني</b> بالكامل وسيفضل مجاني، بدون اشتراكات ولا رسوم. الصفحة فيها إعلان بسيط، ولو حابب تدعم استمراره أكتر:</p>
     <ul class="list-plain">
       <li>شارك الحلقات مع زملائك وأصحابك المهتمين بالمحاسبة.</li>
       <li>ابعت اقتراحاتك لمواضيع الحلقات الجاية.</li>

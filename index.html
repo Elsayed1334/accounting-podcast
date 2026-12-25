@@ -133,9 +133,7 @@ body:has([data-adsx-slot="end-of-main"]) > .adsx-top{display:none!important}
             <button role="menuitem" type="button" class="js-copyrss">انسخ رابط RSS</button>
           </div>
         </details>
-        <span class="fb-wrap">
-          <iframe src="https://www.facebook.com/plugins/share_button.php?href=https%3A%2F%2Fpodcast.itqan-ifrs.com%2F&amp;layout=button&amp;size=small&amp;width=100&amp;height=28&amp;locale=ar_AR" width="100" height="28" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" title="مشاركة"></iframe>
-        </span>
+        <button class="btn sm js-share" type="button" aria-label="مشاركة البودكاست">مشاركة</button>
       </div>
       <div class="plays-line">عدد مرات التشغيل: <b id="plays" dir="ltr">—</b></div>
       <div class="badges">
@@ -165,10 +163,27 @@ body:has([data-adsx-slot="end-of-main"]) > .adsx-top{display:none!important}
     <p class="lead" style="margin-top:14px">مجلس الإدارة قرر يمنح أسهم لعائلة موظف، أو لجهة استشارية بفاتورة أقل من قيمة الأسهم. الشركة ما دفعتش فلوس، فهل فيه مصروف؟ الحلقة بتشرح التفسير الثامن عن نطاق معيار المدفوعات على أساس الأسهم: ليه المعيار بيطبق حتى لو البضائع أو الخدمات مش محددة، وليه الفرق بين المقابل الظاهر والقيمة العادلة دليل على مقابل تاني، وإزاي تقيس وتوزع المصروف على فترة الاستحقاق، بمثالين محلولين بالقيود وعشرة أخطاء شائعة.</p>
   </div>
 
-  <div class="card">
-    <div class="card-title">الحلقات (53)</div>
+  <div class="card" id="yawmiyaCard">
+    <div class="card-title">يومية المحاسب — حلقة كل يوم</div>
+    <p class="lead">كل يوم مشكلة محاسبية من الشغل الحقيقي وحلها في دقايق: قيد غلط، تسوية، أو معالجة معيارية. حلقة جديدة كل يوم.</p>
+    <div id="yawmiyaList" class="y-list">
+      <div class="y-soon">أول حلقة تنزل قريبًا — هتظهر هنا وتشتغل من غير ما تسيب الصفحة.</div>
+    </div>
+    <div style="margin-top:12px"><a class="btn sm" href="yawmiya/">صفحة يومية المحاسب</a></div>
+  </div>
+
+  <div class="card" id="certsCard">
+    <div class="card-title">أقسام الشهادات المهنية</div>
+    <p class="lead">اختار الشهادة تشوف حلقاتها على البودكاست، والقايمة اللي تحت بتتفلتر على طول.</p>
+    <div class="cert-row"><button class="cert-btn" type="button" data-cert="ifrs" aria-pressed="false">IFRS <span class="cnt">52</span></button><button class="cert-btn" type="button" data-cert="socpa" aria-pressed="false">SOCPA <span class="cnt">0</span></button><button class="cert-btn" type="button" data-cert="cia" aria-pressed="false">CIA <span class="cnt">0</span></button><button class="cert-btn" type="button" data-cert="cma" aria-pressed="false">CMA <span class="cnt">0</span></button><button class="cert-btn" type="button" data-cert="cpa" aria-pressed="false">CPA <span class="cnt">0</span></button><button class="cert-btn on" type="button" data-cert="all" aria-pressed="true">الكل</button></div>
+    <div id="certNote" hidden></div>
+    <div class="cert-sites">مواقع الشهادات: <a href="https://itqan-ifrs.com/" target="_blank" rel="noopener">IFRS</a> · <a href="https://zomala.itqan-ifrs.com/" target="_blank" rel="noopener">SOCPA</a> · <a href="https://cia.itqan-ifrs.com/" target="_blank" rel="noopener">CIA</a> · <a href="https://cma.itqan-ifrs.com/" target="_blank" rel="noopener">CMA</a> · <a href="https://cpa.itqan-ifrs.com/" target="_blank" rel="noopener">CPA</a></div>
+  </div>
+
+  <div class="card" id="epsCard">
+    <div class="card-title"><span id="epsTitle">الحلقات (53)</span></div>
     
-    <div class="ep" data-ep-row="ep053-ifric8">
+    <div class="ep" data-ep-row="ep053-ifric8" data-cert="ifrs">
       <div class="num">٥٣</div>
       <div class="ep-body">
         <h3>IFRIC 8 | منحة الأسهم اللي مفيش مقابل واضح: إمتى تبقى مصروف</h3>
@@ -178,7 +193,7 @@ body:has([data-adsx-slot="end-of-main"]) > .adsx-top{display:none!important}
       </div>
       <div class="ep-play"><button class="btn sm" data-play="ep053-ifric8">▶ تشغيل</button></div>
     </div>
-    <div class="ep" data-ep-row="ep052-ifric7">
+    <div class="ep" data-ep-row="ep052-ifric7" data-cert="ifrs">
       <div class="num">٥٢</div>
       <div class="ep-body">
         <h3>IFRIC 7 | التضخم الجامح: من فين تبدأ إعادة العرض والضريبة المؤجلة</h3>
@@ -188,7 +203,7 @@ body:has([data-adsx-slot="end-of-main"]) > .adsx-top{display:none!important}
       </div>
       <div class="ep-play"><button class="btn sm" data-play="ep052-ifric7">▶ تشغيل</button></div>
     </div>
-    <div class="ep" data-ep-row="ep051-ifric6">
+    <div class="ep" data-ep-row="ep051-ifric6" data-cert="ifrs">
       <div class="num">٥١</div>
       <div class="ep-body">
         <h3>IFRIC 6 | نفايات الأجهزة الإلكترونية: الالتزام بيبدأ من المشاركة في السوق</h3>
@@ -198,7 +213,7 @@ body:has([data-adsx-slot="end-of-main"]) > .adsx-top{display:none!important}
       </div>
       <div class="ep-play"><button class="btn sm" data-play="ep051-ifric6">▶ تشغيل</button></div>
     </div>
-    <div class="ep" data-ep-row="ep050-ifric5">
+    <div class="ep" data-ep-row="ep050-ifric5" data-cert="ifrs">
       <div class="num">٥٠</div>
       <div class="ep-body">
         <h3>IFRIC 5 | صناديق إزالة المنشآت: الالتزام يفضل، والصندوق تعويض</h3>
@@ -208,7 +223,7 @@ body:has([data-adsx-slot="end-of-main"]) > .adsx-top{display:none!important}
       </div>
       <div class="ep-play"><button class="btn sm" data-play="ep050-ifric5">▶ تشغيل</button></div>
     </div>
-    <div class="ep" data-ep-row="ep049-ifric2">
+    <div class="ep" data-ep-row="ep049-ifric2" data-cert="ifrs">
       <div class="num">٤٩</div>
       <div class="ep-body">
         <h3>IFRIC 2 | حصص الأعضاء في الكيانات التعاونية: ملكية ولا التزام؟</h3>
@@ -218,7 +233,7 @@ body:has([data-adsx-slot="end-of-main"]) > .adsx-top{display:none!important}
       </div>
       <div class="ep-play"><button class="btn sm" data-play="ep049-ifric2">▶ تشغيل</button></div>
     </div>
-    <div class="ep" data-ep-row="ep048-ifric1">
+    <div class="ep" data-ep-row="ep048-ifric1" data-cert="ifrs">
       <div class="num">٤٨</div>
       <div class="ep-body">
         <h3>IFRIC 1 | التزامات الفك والترميم: لما التقدير يتغير، الفرق يروح فين؟</h3>
@@ -228,7 +243,7 @@ body:has([data-adsx-slot="end-of-main"]) > .adsx-top{display:none!important}
       </div>
       <div class="ep-play"><button class="btn sm" data-play="ep048-ifric1">▶ تشغيل</button></div>
     </div>
-    <div class="ep" data-ep-row="ep047-ias26">
+    <div class="ep" data-ep-row="ep047-ias26" data-cert="ifrs">
       <div class="num">٤٧</div>
       <div class="ep-body">
         <h3>IAS 26 | تقارير التقاعد: قوائم صندوق المعاشات مش قوائم الشركة</h3>
@@ -238,7 +253,7 @@ body:has([data-adsx-slot="end-of-main"]) > .adsx-top{display:none!important}
       </div>
       <div class="ep-play"><button class="btn sm" data-play="ep047-ias26">▶ تشغيل</button></div>
     </div>
-    <div class="ep" data-ep-row="ep046-ifrs14">
+    <div class="ep" data-ep-row="ep046-ifrs14" data-cert="ifrs">
       <div class="num">٤٦</div>
       <div class="ep-body">
         <h3>IFRS 14 | الحسابات التنظيمية المؤجلة: لما التعريفة توزّع أثر التكلفة</h3>
@@ -248,7 +263,7 @@ body:has([data-adsx-slot="end-of-main"]) > .adsx-top{display:none!important}
       </div>
       <div class="ep-play"><button class="btn sm" data-play="ep046-ifrs14">▶ تشغيل</button></div>
     </div>
-    <div class="ep" data-ep-row="ep045-ifrs17">
+    <div class="ep" data-ep-row="ep045-ifrs17" data-cert="ifrs">
       <div class="num">٤٥</div>
       <div class="ep-body">
         <h3>IFRS 17 | عقود التأمين: من القسط لإيراد الخدمة</h3>
@@ -258,7 +273,7 @@ body:has([data-adsx-slot="end-of-main"]) > .adsx-top{display:none!important}
       </div>
       <div class="ep-play"><button class="btn sm" data-play="ep045-ifrs17">▶ تشغيل</button></div>
     </div>
-    <div class="ep" data-ep-row="ep044-ifrs2">
+    <div class="ep" data-ep-row="ep044-ifrs2" data-cert="ifrs">
       <div class="num">٤٤</div>
       <div class="ep-body">
         <h3>IFRS 2 — المدفوعات على أساس الأسهم: من المنحة لآخر قيد</h3>
@@ -268,7 +283,7 @@ body:has([data-adsx-slot="end-of-main"]) > .adsx-top{display:none!important}
       </div>
       <div class="ep-play"><button class="btn sm" data-play="ep044-ifrs2">▶ تشغيل</button></div>
     </div>
-    <div class="ep" data-ep-row="ep043-ias36">
+    <div class="ep" data-ep-row="ep043-ias36" data-cert="ifrs">
       <div class="num">٤٣</div>
       <div class="ep-body">
         <h3>IAS 36 — انخفاض قيمة الأصول: القيمة القابلة للاسترداد واختبار الشهرة</h3>
@@ -278,7 +293,7 @@ body:has([data-adsx-slot="end-of-main"]) > .adsx-top{display:none!important}
       </div>
       <div class="ep-play"><button class="btn sm" data-play="ep043-ias36">▶ تشغيل</button></div>
     </div>
-    <div class="ep" data-ep-row="ep042-ias37">
+    <div class="ep" data-ep-row="ep042-ias37" data-cert="ifrs">
       <div class="num">٤٢</div>
       <div class="ep-body">
         <h3>IAS 37 — المخصصات والالتزامات المحتملة والأصول المحتملة</h3>
@@ -288,7 +303,7 @@ body:has([data-adsx-slot="end-of-main"]) > .adsx-top{display:none!important}
       </div>
       <div class="ep-play"><button class="btn sm" data-play="ep042-ias37">▶ تشغيل</button></div>
     </div>
-    <div class="ep" data-ep-row="ep041-ifrs9">
+    <div class="ep" data-ep-row="ep041-ifrs9" data-cert="ifrs">
       <div class="num">٤١</div>
       <div class="ep-body">
         <h3>IFRS 9 — الأدوات المالية من التصنيف لخسائر الائتمان المتوقعة</h3>
@@ -298,7 +313,7 @@ body:has([data-adsx-slot="end-of-main"]) > .adsx-top{display:none!important}
       </div>
       <div class="ep-play"><button class="btn sm" data-play="ep041-ifrs9">▶ تشغيل</button></div>
     </div>
-    <div class="ep" data-ep-row="ep040-ias16">
+    <div class="ep" data-ep-row="ep040-ias16" data-cert="ifrs">
       <div class="num">٤٠</div>
       <div class="ep-body">
         <h3>IAS 16 — الأصول الثابتة من الشراء لآخر قيد إخراج</h3>
@@ -308,7 +323,7 @@ body:has([data-adsx-slot="end-of-main"]) > .adsx-top{display:none!important}
       </div>
       <div class="ep-play"><button class="btn sm" data-play="ep040-ias16">▶ تشغيل</button></div>
     </div>
-    <div class="ep" data-ep-row="ep039-ifrs16">
+    <div class="ep" data-ep-row="ep039-ifrs16" data-cert="ifrs">
       <div class="num">٣٩</div>
       <div class="ep-body">
         <h3>IFRS 16 — معيار الإيجارات من أول عقد لآخر قيد</h3>
@@ -318,7 +333,7 @@ body:has([data-adsx-slot="end-of-main"]) > .adsx-top{display:none!important}
       </div>
       <div class="ep-play"><button class="btn sm" data-play="ep039-ifrs16">▶ تشغيل</button></div>
     </div>
-    <div class="ep" data-ep-row="ep038-ifrs15">
+    <div class="ep" data-ep-row="ep038-ifrs15" data-cert="ifrs">
       <div class="num">٣٨</div>
       <div class="ep-body">
         <h3>IFRS 15 — الإيراد من العقود مع العملاء</h3>
@@ -328,7 +343,7 @@ body:has([data-adsx-slot="end-of-main"]) > .adsx-top{display:none!important}
       </div>
       <div class="ep-play"><button class="btn sm" data-play="ep038-ifrs15">▶ تشغيل</button></div>
     </div>
-    <div class="ep" data-ep-row="ep037-ifrs6">
+    <div class="ep" data-ep-row="ep037-ifrs6" data-cert="ifrs">
       <div class="num">٣٧</div>
       <div class="ep-body">
         <h3>IFRS 6 — استكشاف وتقييم الموارد المعدنية</h3>
@@ -338,7 +353,7 @@ body:has([data-adsx-slot="end-of-main"]) > .adsx-top{display:none!important}
       </div>
       <div class="ep-play"><button class="btn sm" data-play="ep037-ifrs6">▶ تشغيل</button></div>
     </div>
-    <div class="ep" data-ep-row="ep036-ias29">
+    <div class="ep" data-ep-row="ep036-ias29" data-cert="ifrs">
       <div class="num">٣٦</div>
       <div class="ep-body">
         <h3>IAS 29 — التضخم: لما الأرقام تفقد معناها</h3>
@@ -348,7 +363,7 @@ body:has([data-adsx-slot="end-of-main"]) > .adsx-top{display:none!important}
       </div>
       <div class="ep-play"><button class="btn sm" data-play="ep036-ias29">▶ تشغيل</button></div>
     </div>
-    <div class="ep" data-ep-row="ep035-ifrs1">
+    <div class="ep" data-ep-row="ep035-ifrs1" data-cert="ifrs">
       <div class="num">٣٥</div>
       <div class="ep-body">
         <h3>IFRS 1 — التطبيق الأول للمعايير الدولية</h3>
@@ -358,7 +373,7 @@ body:has([data-adsx-slot="end-of-main"]) > .adsx-top{display:none!important}
       </div>
       <div class="ep-play"><button class="btn sm" data-play="ep035-ifrs1">▶ تشغيل</button></div>
     </div>
-    <div class="ep" data-ep-row="ep034-ias27">
+    <div class="ep" data-ep-row="ep034-ias27" data-cert="ifrs">
       <div class="num">٣٤</div>
       <div class="ep-body">
         <h3>IAS 27 — القوائم المالية المنفصلة: الشركة الأم لوحدها</h3>
@@ -368,7 +383,7 @@ body:has([data-adsx-slot="end-of-main"]) > .adsx-top{display:none!important}
       </div>
       <div class="ep-play"><button class="btn sm" data-play="ep034-ias27">▶ تشغيل</button></div>
     </div>
-    <div class="ep" data-ep-row="ep033-ifrs12">
+    <div class="ep" data-ep-row="ep033-ifrs12" data-cert="ifrs">
       <div class="num">٣٣</div>
       <div class="ep-body">
         <h3>IFRS 12 — الإفصاح عن المصالح في الكيانات الأخرى</h3>
@@ -378,7 +393,7 @@ body:has([data-adsx-slot="end-of-main"]) > .adsx-top{display:none!important}
       </div>
       <div class="ep-play"><button class="btn sm" data-play="ep033-ifrs12">▶ تشغيل</button></div>
     </div>
-    <div class="ep" data-ep-row="ep032-ias28">
+    <div class="ep" data-ep-row="ep032-ias28" data-cert="ifrs">
       <div class="num">٣٢</div>
       <div class="ep-body">
         <h3>IAS 28 — الشركات الزميلة: تأثير مؤثر من غير سيطرة</h3>
@@ -388,7 +403,7 @@ body:has([data-adsx-slot="end-of-main"]) > .adsx-top{display:none!important}
       </div>
       <div class="ep-play"><button class="btn sm" data-play="ep032-ias28">▶ تشغيل</button></div>
     </div>
-    <div class="ep" data-ep-row="ep031-ifrs10">
+    <div class="ep" data-ep-row="ep031-ifrs10" data-cert="ifrs">
       <div class="num">٣١</div>
       <div class="ep-body">
         <h3>IFRS 10 — القوائم المجمعة: مين بيتحكم فعلاً؟</h3>
@@ -398,7 +413,7 @@ body:has([data-adsx-slot="end-of-main"]) > .adsx-top{display:none!important}
       </div>
       <div class="ep-play"><button class="btn sm" data-play="ep031-ifrs10">▶ تشغيل</button></div>
     </div>
-    <div class="ep" data-ep-row="ep030-ias41">
+    <div class="ep" data-ep-row="ep030-ias41" data-cert="ifrs">
       <div class="num">٣٠</div>
       <div class="ep-body">
         <h3>IAS 41 — الزراعة: أرباح من النمو مش من البيع</h3>
@@ -408,7 +423,7 @@ body:has([data-adsx-slot="end-of-main"]) > .adsx-top{display:none!important}
       </div>
       <div class="ep-play"><button class="btn sm" data-play="ep030-ias41">▶ تشغيل</button></div>
     </div>
-    <div class="ep" data-ep-row="ep029-ifrs7">
+    <div class="ep" data-ep-row="ep029-ifrs7" data-cert="ifrs">
       <div class="num">٢٩</div>
       <div class="ep-body">
         <h3>IFRS 7 — الأدوات المالية: الإفصاح اللي بيقول لك المخاطر فين</h3>
@@ -418,7 +433,7 @@ body:has([data-adsx-slot="end-of-main"]) > .adsx-top{display:none!important}
       </div>
       <div class="ep-play"><button class="btn sm" data-play="ep029-ifrs7">▶ تشغيل</button></div>
     </div>
-    <div class="ep" data-ep-row="ep028-ifrs11">
+    <div class="ep" data-ep-row="ep028-ifrs11" data-cert="ifrs">
       <div class="num">٢٨</div>
       <div class="ep-body">
         <h3>IFRS 11 — الترتيبات المشتركة: عملية مشتركة ولا مشروع مشترك؟</h3>
@@ -428,7 +443,7 @@ body:has([data-adsx-slot="end-of-main"]) > .adsx-top{display:none!important}
       </div>
       <div class="ep-play"><button class="btn sm" data-play="ep028-ifrs11">▶ تشغيل</button></div>
     </div>
-    <div class="ep" data-ep-row="ep027-ias32">
+    <div class="ep" data-ep-row="ep027-ias32" data-cert="ifrs">
       <div class="num">٢٧</div>
       <div class="ep-body">
         <h3>IAS 32 — الأدوات المالية: العرض بين الالتزام وحقوق الملكية</h3>
@@ -438,7 +453,7 @@ body:has([data-adsx-slot="end-of-main"]) > .adsx-top{display:none!important}
       </div>
       <div class="ep-play"><button class="btn sm" data-play="ep027-ias32">▶ تشغيل</button></div>
     </div>
-    <div class="ep" data-ep-row="ep026-ias34">
+    <div class="ep" data-ep-row="ep026-ias34" data-cert="ifrs">
       <div class="num">٢٦</div>
       <div class="ep-body">
         <h3>IAS 34 — التقارير المالية المرحلية: قوائم مختصرة وقياس تقديري</h3>
@@ -448,7 +463,7 @@ body:has([data-adsx-slot="end-of-main"]) > .adsx-top{display:none!important}
       </div>
       <div class="ep-play"><button class="btn sm" data-play="ep026-ias34">▶ تشغيل</button></div>
     </div>
-    <div class="ep" data-ep-row="ep025-ias20">
+    <div class="ep" data-ep-row="ep025-ias20" data-cert="ifrs">
       <div class="num">٢٥</div>
       <div class="ep-body">
         <h3>IAS 20 — المنح الحكومية: الاعتراف والقياس والاسترداد</h3>
@@ -458,7 +473,7 @@ body:has([data-adsx-slot="end-of-main"]) > .adsx-top{display:none!important}
       </div>
       <div class="ep-play"><button class="btn sm" data-play="ep025-ias20">▶ تشغيل</button></div>
     </div>
-    <div class="ep" data-ep-row="ep024-ias40">
+    <div class="ep" data-ep-row="ep024-ias40" data-cert="ifrs">
       <div class="num">٢٤</div>
       <div class="ep-body">
         <h3>IAS 40 — العقارات الاستثمارية: القيمة العادلة مقابل التكلفة</h3>
@@ -468,7 +483,7 @@ body:has([data-adsx-slot="end-of-main"]) > .adsx-top{display:none!important}
       </div>
       <div class="ep-play"><button class="btn sm" data-play="ep024-ias40">▶ تشغيل</button></div>
     </div>
-    <div class="ep" data-ep-row="ep023-ias33">
+    <div class="ep" data-ep-row="ep023-ias33" data-cert="ifrs">
       <div class="num">٢٣</div>
       <div class="ep-body">
         <h3>IAS 33 — ربحية السهم: الأساسي والمخفّض</h3>
@@ -478,7 +493,7 @@ body:has([data-adsx-slot="end-of-main"]) > .adsx-top{display:none!important}
       </div>
       <div class="ep-play"><button class="btn sm" data-play="ep023-ias33">▶ تشغيل</button></div>
     </div>
-    <div class="ep" data-ep-row="ep022-ias23">
+    <div class="ep" data-ep-row="ep022-ias23" data-cert="ifrs">
       <div class="num">٢٢</div>
       <div class="ep-body">
         <h3>IAS 23 — تكاليف الاقتراض: إمتى تُرسمل وإمتى تُصرف</h3>
@@ -488,7 +503,7 @@ body:has([data-adsx-slot="end-of-main"]) > .adsx-top{display:none!important}
       </div>
       <div class="ep-play"><button class="btn sm" data-play="ep022-ias23">▶ تشغيل</button></div>
     </div>
-    <div class="ep" data-ep-row="ep021-ifrs8">
+    <div class="ep" data-ep-row="ep021-ifrs8" data-cert="ifrs">
       <div class="num">٢١</div>
       <div class="ep-body">
         <h3>IFRS 8 — القطاعات التشغيلية: إزاي الشركة تحكي قصتها بالأرقام</h3>
@@ -498,7 +513,7 @@ body:has([data-adsx-slot="end-of-main"]) > .adsx-top{display:none!important}
       </div>
       <div class="ep-play"><button class="btn sm" data-play="ep021-ifrs8">▶ تشغيل</button></div>
     </div>
-    <div class="ep" data-ep-row="ep020-ias24">
+    <div class="ep" data-ep-row="ep020-ias24" data-cert="ifrs">
       <div class="num">٢٠</div>
       <div class="ep-body">
         <h3>IAS 24 — الأطراف ذات العلاقة: الإفصاح اللي بيحمي القارئ</h3>
@@ -508,7 +523,7 @@ body:has([data-adsx-slot="end-of-main"]) > .adsx-top{display:none!important}
       </div>
       <div class="ep-play"><button class="btn sm" data-play="ep020-ias24">▶ تشغيل</button></div>
     </div>
-    <div class="ep" data-ep-row="ep019-ias10">
+    <div class="ep" data-ep-row="ep019-ias10" data-cert="ifrs">
       <div class="num">١٩</div>
       <div class="ep-body">
         <h3>IAS 10 — الأحداث بعد نهاية فترة التقرير</h3>
@@ -518,7 +533,7 @@ body:has([data-adsx-slot="end-of-main"]) > .adsx-top{display:none!important}
       </div>
       <div class="ep-play"><button class="btn sm" data-play="ep019-ias10">▶ تشغيل</button></div>
     </div>
-    <div class="ep" data-ep-row="ep018-ifrs5">
+    <div class="ep" data-ep-row="ep018-ifrs5" data-cert="ifrs">
       <div class="num">١٨</div>
       <div class="ep-body">
         <h3>IFRS 5 — الأصول المحتفظ بها للبيع والعمليات المتوقفة</h3>
@@ -528,7 +543,7 @@ body:has([data-adsx-slot="end-of-main"]) > .adsx-top{display:none!important}
       </div>
       <div class="ep-play"><button class="btn sm" data-play="ep018-ifrs5">▶ تشغيل</button></div>
     </div>
-    <div class="ep" data-ep-row="ep017-ias8">
+    <div class="ep" data-ep-row="ep017-ias8" data-cert="ifrs">
       <div class="num">١٧</div>
       <div class="ep-body">
         <h3>IAS 8 — السياسات المحاسبية وتغير التقديرات وتصحيح الأخطاء</h3>
@@ -538,7 +553,7 @@ body:has([data-adsx-slot="end-of-main"]) > .adsx-top{display:none!important}
       </div>
       <div class="ep-play"><button class="btn sm" data-play="ep017-ias8">▶ تشغيل</button></div>
     </div>
-    <div class="ep" data-ep-row="ep016-ifrs3">
+    <div class="ep" data-ep-row="ep016-ifrs3" data-cert="ifrs">
       <div class="num">١٦</div>
       <div class="ep-body">
         <h3>IFRS 3 — منشآت الأعمال: الشهرة والحصص غير المسيطرة</h3>
@@ -548,7 +563,7 @@ body:has([data-adsx-slot="end-of-main"]) > .adsx-top{display:none!important}
       </div>
       <div class="ep-play"><button class="btn sm" data-play="ep016-ifrs3">▶ تشغيل</button></div>
     </div>
-    <div class="ep" data-ep-row="ep015-ifrs13">
+    <div class="ep" data-ep-row="ep015-ifrs13" data-cert="ifrs">
       <div class="num">١٥</div>
       <div class="ep-body">
         <h3>IFRS 13 — قياس القيمة العادلة: مدخلات المستوى ١ و٢ و٣</h3>
@@ -558,7 +573,7 @@ body:has([data-adsx-slot="end-of-main"]) > .adsx-top{display:none!important}
       </div>
       <div class="ep-play"><button class="btn sm" data-play="ep015-ifrs13">▶ تشغيل</button></div>
     </div>
-    <div class="ep" data-ep-row="ep014-ias38">
+    <div class="ep" data-ep-row="ep014-ias38" data-cert="ifrs">
       <div class="num">١٤</div>
       <div class="ep-body">
         <h3>IAS 38 — الأصول غير الملموسة: الشهرة الداخلية والتطوير والاستهلاك</h3>
@@ -568,7 +583,7 @@ body:has([data-adsx-slot="end-of-main"]) > .adsx-top{display:none!important}
       </div>
       <div class="ep-play"><button class="btn sm" data-play="ep014-ias38">▶ تشغيل</button></div>
     </div>
-    <div class="ep" data-ep-row="ep013-ias21">
+    <div class="ep" data-ep-row="ep013-ias21" data-cert="ifrs">
       <div class="num">١٣</div>
       <div class="ep-body">
         <h3>IAS 21 — فروق العملة: العملة الوظيفية وترجمة قوائم الفروع</h3>
@@ -578,7 +593,7 @@ body:has([data-adsx-slot="end-of-main"]) > .adsx-top{display:none!important}
       </div>
       <div class="ep-play"><button class="btn sm" data-play="ep013-ias21">▶ تشغيل</button></div>
     </div>
-    <div class="ep" data-ep-row="ep012-ias12">
+    <div class="ep" data-ep-row="ep012-ias12" data-cert="ifrs">
       <div class="num">١٢</div>
       <div class="ep-body">
         <h3>IAS 12 — ضرائب الدخل: الضريبة المؤجلة من الأول للآخر</h3>
@@ -588,7 +603,7 @@ body:has([data-adsx-slot="end-of-main"]) > .adsx-top{display:none!important}
       </div>
       <div class="ep-play"><button class="btn sm" data-play="ep012-ias12">▶ تشغيل</button></div>
     </div>
-    <div class="ep" data-ep-row="ep011-ias37">
+    <div class="ep" data-ep-row="ep011-ias37" data-cert="ifrs">
       <div class="num">١١</div>
       <div class="ep-body">
         <h3>IAS 37 — المخصصات والالتزامات المحتملة: إمتى تعترف وإمتى تفصح بس</h3>
@@ -598,7 +613,7 @@ body:has([data-adsx-slot="end-of-main"]) > .adsx-top{display:none!important}
       </div>
       <div class="ep-play"><button class="btn sm" data-play="ep011-ias37">▶ تشغيل</button></div>
     </div>
-    <div class="ep" data-ep-row="ep010-ias36">
+    <div class="ep" data-ep-row="ep010-ias36" data-cert="ifrs">
       <div class="num">١٠</div>
       <div class="ep-body">
         <h3>IAS 36 — اضمحلال قيمة الأصول: المؤشرات، القيمة الاستخدامية، وحدات توليد النقد، والشهرة</h3>
@@ -608,7 +623,7 @@ body:has([data-adsx-slot="end-of-main"]) > .adsx-top{display:none!important}
       </div>
       <div class="ep-play"><button class="btn sm" data-play="ep010-ias36">▶ تشغيل</button></div>
     </div>
-    <div class="ep" data-ep-row="ep009-ifrs9">
+    <div class="ep" data-ep-row="ep009-ifrs9" data-cert="ifrs">
       <div class="num">٩</div>
       <div class="ep-body">
         <h3>IFRS 9 — الأدوات المالية: التصنيف والقياس، خسائر الائتمان المتوقعة، والتحوط</h3>
@@ -618,7 +633,7 @@ body:has([data-adsx-slot="end-of-main"]) > .adsx-top{display:none!important}
       </div>
       <div class="ep-play"><button class="btn sm" data-play="ep009-ifrs9">▶ تشغيل</button></div>
     </div>
-    <div class="ep" data-ep-row="ep008-ifrs16">
+    <div class="ep" data-ep-row="ep008-ifrs16" data-cert="ifrs">
       <div class="num">٨</div>
       <div class="ep-body">
         <h3>IFRS 16 — عقود الإيجار</h3>
@@ -628,7 +643,7 @@ body:has([data-adsx-slot="end-of-main"]) > .adsx-top{display:none!important}
       </div>
       <div class="ep-play"><button class="btn sm" data-play="ep008-ifrs16">▶ تشغيل</button></div>
     </div>
-    <div class="ep" data-ep-row="ep007-ias19">
+    <div class="ep" data-ep-row="ep007-ias19" data-cert="ifrs">
       <div class="num">٧</div>
       <div class="ep-body">
         <h3>IAS 19 — مكافأة نهاية الخدمة ومنافع الموظفين</h3>
@@ -638,7 +653,7 @@ body:has([data-adsx-slot="end-of-main"]) > .adsx-top{display:none!important}
       </div>
       <div class="ep-play"><button class="btn sm" data-play="ep007-ias19">▶ تشغيل</button></div>
     </div>
-    <div class="ep" data-ep-row="ep006-ifrs15">
+    <div class="ep" data-ep-row="ep006-ifrs15" data-cert="ifrs">
       <div class="num">٦</div>
       <div class="ep-body">
         <h3>IFRS 15 — الإيراد من العقود مع العملاء</h3>
@@ -648,7 +663,7 @@ body:has([data-adsx-slot="end-of-main"]) > .adsx-top{display:none!important}
       </div>
       <div class="ep-play"><button class="btn sm" data-play="ep006-ifrs15">▶ تشغيل</button></div>
     </div>
-    <div class="ep" data-ep-row="ep005-ias1">
+    <div class="ep" data-ep-row="ep005-ias1" data-cert="ifrs">
       <div class="num">٥</div>
       <div class="ep-body">
         <h3>IAS 1 — عرض القوائم المالية</h3>
@@ -658,7 +673,7 @@ body:has([data-adsx-slot="end-of-main"]) > .adsx-top{display:none!important}
       </div>
       <div class="ep-play"><button class="btn sm" data-play="ep005-ias1">▶ تشغيل</button></div>
     </div>
-    <div class="ep" data-ep-row="ep004-ias7">
+    <div class="ep" data-ep-row="ep004-ias7" data-cert="ifrs">
       <div class="num">٤</div>
       <div class="ep-body">
         <h3>IAS 7 — قائمة التدفقات النقدية</h3>
@@ -668,7 +683,7 @@ body:has([data-adsx-slot="end-of-main"]) > .adsx-top{display:none!important}
       </div>
       <div class="ep-play"><button class="btn sm" data-play="ep004-ias7">▶ تشغيل</button></div>
     </div>
-    <div class="ep" data-ep-row="ep003-journal-close">
+    <div class="ep" data-ep-row="ep003-journal-close" data-cert="">
       <div class="num">٣</div>
       <div class="ep-body">
         <h3>القيود اليومية والإقفال الشهري</h3>
@@ -678,7 +693,7 @@ body:has([data-adsx-slot="end-of-main"]) > .adsx-top{display:none!important}
       </div>
       <div class="ep-play"><button class="btn sm" data-play="ep003-journal-close">▶ تشغيل</button></div>
     </div>
-    <div class="ep" data-ep-row="ep002-ias2">
+    <div class="ep" data-ep-row="ep002-ias2" data-cert="ifrs">
       <div class="num">٢</div>
       <div class="ep-body">
         <h3>IAS 2 — المخزون</h3>
@@ -688,7 +703,7 @@ body:has([data-adsx-slot="end-of-main"]) > .adsx-top{display:none!important}
       </div>
       <div class="ep-play"><button class="btn sm" data-play="ep002-ias2">▶ تشغيل</button></div>
     </div>
-    <div class="ep" data-ep-row="ep001-ias16">
+    <div class="ep" data-ep-row="ep001-ias16" data-cert="ifrs">
       <div class="num">١</div>
       <div class="ep-body">
         <h3>IAS 16 — الممتلكات والآلات والمعدات</h3>
@@ -699,6 +714,7 @@ body:has([data-adsx-slot="end-of-main"]) > .adsx-top{display:none!important}
       <div class="ep-play"><button class="btn sm" data-play="ep001-ias16">▶ تشغيل</button></div>
     </div>
   </div>
+<script>window.CERT_INFO={"ifrs": {"label": "IFRS", "siteLabel": "إتقان IFRS", "url": "https://itqan-ifrs.com/", "count": 52, "daily": {"title": "IFRS اليومي — IAS 2 المخزون: الأقل بين التكلفة وصافي القيمة القابلة للتحقق", "audio": "/daily/audio/ifrs-01.mp3", "page": "daily/ifrs-01.html", "duration": "4:32"}}, "socpa": {"label": "SOCPA", "siteLabel": "إتقان SOCPA", "url": "https://zomala.itqan-ifrs.com/", "count": 0, "daily": {"title": "SOCPA اليومي — الاستحقاق مقابل الأساس النقدي", "audio": "/daily/audio/socpa-01.mp3", "page": "daily/socpa-01.html", "duration": "4:16"}}, "cia": {"label": "CIA", "siteLabel": "إتقان CIA", "url": "https://cia.itqan-ifrs.com/", "count": 0, "daily": {"title": "CIA اليومي — مثلث الاحتيال: الضغط والفرصة والتبرير", "audio": "/daily/audio/cia-01.mp3", "page": "daily/cia-01.html", "duration": "4:07"}}, "cma": {"label": "CMA", "siteLabel": "إتقان CMA", "url": "https://cma.itqan-ifrs.com/", "count": 0, "daily": {"title": "CMA اليومي — الموازنة المرنة: ليه الموازنة الثابتة بتكدب لما الحجم يتغير", "audio": "/daily/audio/cma-01.mp3", "page": "daily/cma-01.html", "duration": "4:19"}}, "cpa": {"label": "CPA", "siteLabel": "إتقان CPA", "url": "https://cpa.itqan-ifrs.com/", "count": 0, "daily": {"title": "CPA اليومي — الاعتراف بالإيراد في خمس خطوات", "audio": "/daily/audio/cpa-01.mp3", "page": "daily/cpa-01.html", "duration": "4:02"}}};</script>
 
   <div class="card">
     <div class="card-title">عن البودكاست</div>
@@ -742,6 +758,7 @@ body:has([data-adsx-slot="end-of-main"]) > .adsx-top{display:none!important}
     <p class="lead">بنعمل مواقع وتطبيقات أندرويد للمحلات والمشاريع — من صفحة بسيطة لحد متجر بحجز ومتابعة. تفاصيل الباقات على صفحة الخدمات.</p>
     <a class="btn" href="https://meamar.itqan-ifrs.com/">شوف الخدمات والباقات</a>
   </div>
+
 </div>
 <script src="player.js?v=20"></script>
 <script>
@@ -780,6 +797,77 @@ if(sh)sh.onclick=function(){
 fetch('https://abacus.jasoncameron.dev/hit/elsayed1334/accounting-podcast').then(function(r){return r.json();}).then(function(d){
   var v=(d&&(d.value||d.count))||null; var el=document.getElementById('visits'); if(v&&el)el.textContent=v.toLocaleString('en-US');
 }).catch(function(){});
+</script>
+<script>
+/* مشاركة + أقسام الشهادات + يومية المحاسب */
+(function(){
+  Array.prototype.forEach.call(document.querySelectorAll('.js-share'),function(b){
+    b.addEventListener('click',function(){
+      var d={title:document.title,text:'بودكاست محاسبة على القهوة — السيد إبراهيم',url:location.href};
+      if(navigator.share){navigator.share(d).catch(function(){});return;}
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(location.href).then(function(){
+          var o=b.textContent;b.textContent='تم نسخ الرابط ✓';setTimeout(function(){b.textContent=o;},1600);
+        }).catch(function(){});
+      }
+    });
+  });
+  var rows=[].slice.call(document.querySelectorAll('.ep[data-ep-row]'));
+  var titleEl=document.getElementById('epsTitle');
+  var baseTitle=titleEl?titleEl.textContent:'';
+  var note=document.getElementById('certNote');
+  var btns=[].slice.call(document.querySelectorAll('.cert-btn'));
+  var INFO=window.CERT_INFO||{};
+  function apply(k){
+    var n=0;
+    rows.forEach(function(r){
+      var list=(r.getAttribute('data-cert')||'').split(/\s+/);
+      var ok=(k==='all')||list.indexOf(k)>-1;
+      r.style.display=ok?'':'none';
+      if(ok)n++;
+    });
+    btns.forEach(function(b){
+      var on=b.getAttribute('data-cert')===k;
+      b.setAttribute('aria-pressed',on?'true':'false');
+      if(on){b.classList.add('on');}else{b.classList.remove('on');}
+    });
+    if(titleEl){titleEl.textContent=(k==='all')?baseTitle:('حلقات '+k.toUpperCase()+' ('+n+')');}
+    if(note){
+      var info=INFO[k];
+      if(k!=='all'&&info&&n===0&&info.daily){
+        note.innerHTML='<div class="cert-note"><b>'+info.label+':</b> لسه مفيش حلقات '+info.label+' على البودكاست. حلقة اليوم من «'+info.siteLabel+'»:<br>'+
+          '<a href="'+info.daily.page+'">'+info.daily.title+'</a>'+
+          '<div class="cert-audio"><audio controls preload="none" src="'+info.daily.audio+'"></audio></div>'+
+          '<a class="btn sm" href="'+info.url+'" target="_blank" rel="noopener">موقع '+info.siteLabel+'</a></div>';
+        note.hidden=false;
+      } else { note.innerHTML=''; note.hidden=true; }
+    }
+    var card=document.getElementById('epsCard');
+    if(card){
+      var empty=(k!=='all'&&n===0);
+      card.style.display=empty?'none':'';
+      var target=empty?document.getElementById('certsCard'):card;
+      if(k!=='all'&&target&&target.scrollIntoView){target.scrollIntoView({behavior:'smooth',block:'start'});}
+    }
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){apply(b.getAttribute('data-cert'));});});
+
+  var box=document.getElementById('yawmiyaList');
+  if(box){
+    function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c];});}
+    function fix(u){u=String(u||'');if(!u){return '';}if(/^https?:/i.test(u)){return u;}return '/'+u.replace(/^\.?\//,'');}
+    fetch('yawmiya.json',{cache:'no-store'}).then(function(r){return r.ok?r.json():null;}).then(function(d){
+      var eps=d&&(Array.isArray(d)?d:(d.episodes||[]));
+      if(!eps||!eps.length){return;}
+      eps=eps.slice().sort(function(a,b){return String(b.date||'').localeCompare(String(a.date||''));});
+      box.innerHTML=eps.slice(0,6).map(function(e){
+        return '<div class="y-ep"><div class="y-h"><b>'+esc(e.title)+'</b><span class="y-m">'+esc(e.date||'')+(e.duration?' · '+esc(e.duration):'')+'</span></div>'+
+          '<audio controls preload="none" src="'+esc(fix(e.audio))+'"></audio>'+
+          (e.page?'<a class="y-l" href="'+esc(fix(e.page))+'">تفاصيل الحلقة</a>':'')+'</div>';
+      }).join('');
+    }).catch(function(){});
+  }
+})();
 </script>
 <!--itqan-net-footer--><nav class="itqan-net" aria-label="مواقع شبكة إتقان" style="margin:28px 0 0;padding:16px 12px;border-top:1px solid rgba(128,128,128,.35);display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:center;align-items:center;font-size:13px;line-height:1.9;text-align:center"><a href="https://sites.itqan-ifrs.com/" style="display:inline-block;width:50%;box-sizing:border-box;padding:10px 12px;border:1px solid rgba(128,128,128,.35);border-radius:10px;color:inherit;text-decoration:none;font-weight:700;text-align:center">مواقع شبكة إتقان</a></nav>
 <script src="https://elsayed1334.github.io/ads/ads.js" defer></script>

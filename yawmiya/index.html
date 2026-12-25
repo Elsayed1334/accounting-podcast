@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>يومية المحاسب — حلقة كل يوم | محاسبة على القهوة</title>
+<meta name="description" content="يومية المحاسب: كل يوم مشكلة محاسبية من الشغل الحقيقي وحلها في دقايق — قيد، تسوية، أو معالجة معيارية. حلقة جديدة كل يوم.">
+<link rel="canonical" href="https://podcast.itqan-ifrs.com/yawmiya/">
+<meta property="og:title" content="يومية المحاسب — حلقة كل يوم">
+<meta property="og:description" content="كل يوم مشكلة محاسبية من الشغل الحقيقي وحلها في دقايق.">
+<meta property="og:image" content="https://podcast.itqan-ifrs.com/cover-1400-v2.png">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png?v=2">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png?v=2">
+<style>
+:root{--bg:#0B1B33;--card:#12263F;--line:#C9A227;--line2:#A8862A;--gold:#E8C766;--gold2:#C9A227;--txt:#F2F6FB;--dim:#C3CFE0}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{background:radial-gradient(1200px 600px at 50% -10%,#16304F 0%,var(--bg) 60%) no-repeat,var(--bg);color:var(--txt);font-family:"Tajawal","Noto Kufi Arabic","Segoe UI",Tahoma,sans-serif;line-height:1.8;padding-bottom:40px}
+a{color:var(--gold);text-decoration:none}
+.wrap{max-width:820px;margin:0 auto;padding:18px 16px 40px}
+header.top{background:linear-gradient(160deg,#132A4A,#0B1B33 70%);border-bottom:2px solid var(--line);box-shadow:0 0 0 1px rgba(227,199,102,.25),0 8px 30px rgba(0,0,0,.45)}
+.head{max-width:820px;margin:0 auto;padding:18px 16px;display:flex;gap:14px;align-items:center}
+.head img{width:64px;height:64px;border-radius:14px;border:2px solid var(--line);flex:0 0 auto}
+.head h1{margin:0;font-size:22px;color:var(--gold)}
+.head p{margin:2px 0 0;color:var(--dim);font-size:13px}
+.card{background:var(--card);border:2px solid var(--line2);border-radius:16px;padding:16px;margin:14px 0;box-shadow:0 6px 22px rgba(0,0,0,.25)}
+.card-title{color:var(--gold);font-weight:700;font-size:17px;margin:0 0 10px;display:flex;align-items:center;gap:8px}
+.card-title::before{content:"";width:6px;height:18px;border-radius:3px;background:linear-gradient(180deg,var(--gold),var(--line2))}
+.lead{color:var(--dim);margin:0 0 10px;font-size:15px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:8px 16px;border-radius:10px;border:1.5px solid var(--line2);background:rgba(255,255,255,.04);color:var(--gold);font:inherit;font-size:14px;font-weight:700;cursor:pointer}
+.btn.solid{background:linear-gradient(180deg,#C9A227,#A8862A);color:#0B1B33;border-color:#E8C766}
+.list{display:flex;flex-direction:column;gap:10px}
+.ep{border:1.5px solid var(--line2);border-radius:12px;padding:12px;background:rgba(255,255,255,.03)}
+.ep b{display:block;font-size:15px;color:var(--gold2);margin-bottom:2px}
+.ep .m{font-size:12.5px;color:var(--dim);margin-bottom:8px}
+.ep audio{width:100%;height:38px}
+.ep .d{font-size:13.5px;color:var(--dim);margin:8px 0 0}
+.ep .more{display:inline-block;margin-top:8px;font-size:12.5px}
+.soon{border:1.5px dashed var(--line2);border-radius:12px;padding:16px;text-align:center;color:var(--dim);font-size:14px}
+.steps{margin:0;padding:0 18px 0 0;color:var(--dim);font-size:14px}
+.steps li{margin:6px 0}
+.foot{color:var(--dim);font-size:12.5px;text-align:center;margin-top:22px}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="head">
+    <img src="../logo-icon-192.png?v=2" alt="محاسبة على القهوة">
+    <div>
+      <h1>يومية المحاسب</h1>
+      <p>حلقة كل يوم: مشكلة محاسبية من الشغل وحلها في دقايق</p>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="card">
+    <div class="card-title">الحلقات</div>
+    <p class="lead">كل حلقة مشكلة واحدة من الشغل الحقيقي: قيد غلط، تسوية، أو معالجة معيارية. بتنزل كل يوم، وبتسمعها من هنا على طول.</p>
+    <div class="list" id="list">
+      <div class="soon" id="soon">أول حلقة تنزل قريبًا — هتظهر هنا بالصوت من غير ما تسيب الصفحة.</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">عن السلسلة</div>
+    <ul class="steps">
+      <li>مشكلة واحدة كل يوم، من واقع شغل المحاسب مش من الكتب.</li>
+      <li>الحل في دقايق: القيد، والتسوية، وأثرها على القوائم.</li>
+      <li>مفيدة لو بتشتغل في الحسابات أو بتذاكر لشهادة مهنية.</li>
+      <li>سلسلة من بودكاست «محاسبة على القهوة» — تقديم السيد إبراهيم.</li>
+    </ul>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:14px">
+      <a class="btn solid" href="../index.html">كل حلقات البودكاست</a>
+      <a class="btn" id="feedLink" href="feed.xml" hidden>فيد يومية المحاسب</a>
+    </div>
+  </div>
+
+  <div class="foot">محاسبة على القهوة · <a href="../index.html">الرئيسية</a></div>
+</div>
+
+<script>
+(function(){
+  var list=document.getElementById('list');
+  function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c];});}
+  function fix(u){u=String(u||'');if(!u){return '';}if(/^https?:/i.test(u)){return u;}return '../'+u.replace(/^\.?\//,'');}
+  fetch('../yawmiya.json',{cache:'no-store'}).then(function(r){return r.ok?r.json():null;}).then(function(d){
+    var eps=d&&(Array.isArray(d)?d:(d.episodes||[]));
+    if(!eps||!eps.length){return;}
+    eps=eps.slice().sort(function(a,b){return String(b.date||'').localeCompare(String(a.date||''));});
+    list.innerHTML=eps.map(function(e){
+      return '<div class="ep"><b>'+esc(e.title)+'</b>'+
+        '<div class="m">'+esc(e.date||'')+(e.duration?' · '+esc(e.duration):'')+(e.series?' · '+esc(e.series):'')+'</div>'+
+        '<audio controls preload="none" src="'+esc(fix(e.audio))+'"></audio>'+
+        (e.description?'<p class="d">'+esc(e.description)+'</p>':'')+
+        (e.page?'<a class="more" href="'+esc(fix(e.page))+'">تفاصيل الحلقة</a>':'')+'</div>';
+    }).join('');
+    fetch('feed.xml',{method:'HEAD'}).then(function(r){
+      if(r.ok){var f=document.getElementById('feedLink');if(f)f.hidden=false;}
+    }).catch(function(){});
+  }).catch(function(){});
+})();
+</script>
+</body>
+</html>

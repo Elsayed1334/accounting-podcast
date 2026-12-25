@@ -1,101 +1,120 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""مولّد «يومية المحاسب»: yawmiya.json + yawmiya-feed.xml + صفحات yawmiya-NNN.html
-البيانات في yawmiya.json بجذر المستودع، والوكيل التاني بيسحب منه القسم."""
-import json, html, os
+"""يبني فيد «يومية المحاسب» من yawmiya.json.
+
+الاستخدام: python3 build_yawmiya.py
+
+yawmiya.json في جذر المستودع (نفس مسار episodes.json)، وشكله:
+[{"id":"y-001","title":"...","description":"...","series":"يومية المحاسب",
+  "audio":"yawmiya/audio/y-001.mp3","page":"yawmiya/y-001.html",
+  "date":"2026-12-27","duration":"5:12"}, ...]
+أو {"episodes":[...]} بنفس الحقول.
+
+لو الملف لسه مش موجود أو فاضي: السكربت بيقول كده وبس، ومبيكتبش فيد فاضي.
+"""
+import json, os, html, datetime, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = "https://podcast.itqan-ifrs.com/"
-FEED = SITE + "yawmiya-feed.xml"
+FEED_LINK = SITE + "yawmiya/"
 DATA_PATH = os.path.join(HERE, "yawmiya.json")
-D = json.load(open(DATA_PATH, encoding="utf-8"))
-EPS = D["episodes"]
+OUT = os.path.join(HERE, "yawmiya", "feed.xml")
+TITLE = "يومية المحاسب"
+DESC = "كل يوم مشكلة محاسبية من الشغل الحقيقي وحلها في دقايق — قيد، تسوية، أو معالجة معيارية."
+AUTHOR = "السيد إبراهيم"
 
-def esc(s): return html.escape(s, quote=True)
 
-def page(e):
-    return f"""<!DOCTYPE html>
-<html lang="ar" dir="rtl"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{esc(e['title'])} | يومية المحاسب</title>
-<meta name="description" content="{esc(e['description'])}">
-<link rel="canonical" href="{SITE}{e['page']}">
-<link rel="alternate" type="application/rss+xml" title="يومية المحاسب" href="yawmiya-feed.xml">
-<link rel="stylesheet" href="style.css?v=14">
-</head><body>
-<main style="max-width:760px;margin:0 auto;padding:24px 16px;font-family:Tajawal,system-ui,sans-serif;line-height:1.9">
-<p><a href="yawmiya.html">يومية المحاسب</a> · <a href="https://podcast.itqan-ifrs.com/">محاسبة على القهوة</a></p>
-<h1 style="font-size:1.5rem">{esc(e['title'])}</h1>
-<p style="color:#666">{esc(e['dateLabel'])} · {esc(e['durationLabel'])} دقيقة</p>
-<audio controls preload="metadata" style="width:100%" src="{e['audio']}"></audio>
-<div style="white-space:pre-line">{esc(e['description'])}</div>
-</main></body></html>
-"""
+def load():
+    if not os.path.exists(DATA_PATH):
+        return []
+    try:
+        d = json.load(open(DATA_PATH, encoding="utf-8"))
+    except Exception as e:
+        print("yawmiya.json مش مقروء:", e)
+        return []
+    eps = d if isinstance(d, list) else d.get("episodes", [])
+    return [e for e in eps if e.get("audio") and e.get("title")]
 
-def feed():
+
+def pub_date(e):
+    raw = (e.get("date") or "").strip()
+    for fmt in ("%Y-%m-%d", "%Y-%m-%dT%H:%M:%S"):
+        try:
+            dt = datetime.datetime.strptime(raw[:len("2026-12-27T00:00:00")], fmt)
+            return dt.strftime("%a, %d %b %Y 06:00:00 +0300")
+        except Exception:
+            pass
+    return datetime.datetime.now().strftime("%a, %d %b %Y 06:00:00 +0300")
+
+
+def size_of(audio):
+    p = os.path.join(HERE, audio.lstrip("/"))
+    try:
+        return os.path.getsize(p)
+    except Exception:
+        return 0
+
+
+def build():
+    eps = load()
+    if not eps:
+        print("لا حلقات في yawmiya.json — مفيش فيد اتكتب.")
+        return 1
+    eps = sorted(eps, key=lambda e: str(e.get("date", "")))
     items = []
-    for e in sorted(EPS, key=lambda x: x["pubDate"], reverse=True):
-        items.append(f"""    <item>
-      <title>{esc(e['title'])}</title>
-      <description>{esc(e['description'])}</description>
-      <link>{SITE}{e['page']}</link>
-      <guid isPermaLink="false">{e['id']}</guid>
-      <pubDate>{e['pubDate']}</pubDate>
-      <enclosure url="{SITE}{e['audio']}" length="{e['size']}" type="audio/mpeg"/>
-      <itunes:duration>{e['durationHMS']}</itunes:duration>
-    </item>""")
-    last = max((e["pubDate"] for e in EPS), default="Thu, 01 Jan 2026 08:00:00 +0300")
-    return f"""<?xml version="1.0" encoding="UTF-8"?>
+    for e in reversed(eps):
+        audio = e["audio"] if e["audio"].startswith("http") else SITE + e["audio"].lstrip("/")
+        page = e.get("page") or ""
+        link = SITE + page.lstrip("/") if page else FEED_LINK
+        dur = (e.get("duration") or "").strip()
+        dur_tag = ""
+        if dur.count(":") == 1:
+            m, s = dur.split(":")
+            dur_tag = "<itunes:duration>%d:%02d</itunes:duration>" % (int(m), int(s))
+        items.append("""    <item>
+      <title>{title}</title>
+      <description>{desc}</description>
+      <link>{link}</link>
+      <guid isPermaLink="false">{gid}</guid>
+      <pubDate>{pub}</pubDate>
+      {dur}
+      <enclosure url="{audio}" length="{size}" type="audio/mpeg"/>
+      <itunes:author>{author}</itunes:author>
+    </item>""".format(
+            title=html.escape(e["title"]),
+            desc=html.escape(e.get("description") or e["title"]),
+            link=link, gid=html.escape(str(e.get("id") or e["title"])),
+            pub=pub_date(e), dur=dur_tag, audio=audio, size=size_of(e["audio"]),
+            author=html.escape(AUTHOR)))
+
+    feed = """<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>يومية المحاسب</title>
-    <link>{SITE}yawmiya.html</link>
-    <atom:link href="{FEED}" rel="self" type="application/rss+xml"/>
-    <description>مشكلة محاسبية واقعية كل يوم، وحلها خطوة بخطوة: فواتير، ضريبة، مخزون، رواتب، تسويات، وأخطاء قيود.</description>
+    <title>{title}</title>
+    <link>{link}</link>
     <language>ar</language>
-    <itunes:author>السيد إبراهيم</itunes:author>
-    <itunes:image href="{SITE}cover-1400-v2.png"/>
-    <itunes:category text="Education"/>
-    <itunes:explicit>false</itunes:explicit>
-    <lastBuildDate>{last}</lastBuildDate>
-{chr(10).join(items)}
+    <description>{desc}</description>
+    <atom:link href="{feedurl}" rel="self" type="application/rss+xml"/>
+    <itunes:author>{author}</itunes:author>
+    <itunes:owner><itunes:name>{author}</itunes:name></itunes:owner>
+    <itunes:explicit>no</itunes:explicit>
+    <itunes:image href="{site}cover-3000-v2.jpg"/>
+    <image>
+      <url>{site}cover-3000-v2.jpg</url>
+      <title>{title}</title>
+      <link>{link}</link>
+    </image>
+{items}
   </channel>
 </rss>
-"""
+""".format(title=html.escape(TITLE), link=FEED_LINK, desc=html.escape(DESC),
+           feedurl=SITE + "yawmiya/feed.xml", author=html.escape(AUTHOR),
+           site=SITE, items="".join(items))
+    os.makedirs(os.path.dirname(OUT), exist_ok=True)
+    open(OUT, "w", encoding="utf-8").write(feed)
+    print("اتكتب:", OUT, "-", len(eps), "حلقة")
+    return 0
 
-def index():
-    rows = []
-    for e in sorted(EPS, key=lambda x: x["pubDate"], reverse=True):
-        rows.append(f"""    <li style="margin:14px 0">
-      <a href="{e['page']}" style="font-weight:700">{esc(e['title'])}</a>
-      <div style="color:#666;font-size:.9rem">{esc(e['dateLabel'])} · {esc(e['durationLabel'])} دقيقة</div>
-      <audio controls preload="none" style="width:100%;margin-top:6px" src="{e['audio']}"></audio>
-    </li>""")
-    return f"""<!DOCTYPE html>
-<html lang="ar" dir="rtl"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>يومية المحاسب</title>
-<meta name="description" content="مشكلة محاسبية واقعية كل يوم، وحلها خطوة بخطوة.">
-<link rel="canonical" href="{SITE}yawmiya.html">
-<link rel="alternate" type="application/rss+xml" title="يومية المحاسب" href="yawmiya-feed.xml">
-<link rel="stylesheet" href="style.css?v=14">
-</head><body>
-<main style="max-width:760px;margin:0 auto;padding:24px 16px;font-family:Tajawal,system-ui,sans-serif;line-height:1.9">
-<h1 style="font-size:1.6rem">يومية المحاسب</h1>
-<p>مشكلة محاسبية واقعية كل يوم، وحلها خطوة بخطوة.</p>
-<p><a href="yawmiya-feed.xml">فيد RSS</a> · <a href="https://podcast.itqan-ifrs.com/">محاسبة على القهوة</a> · <a href="https://podcast.itqan-ifrs.com/daily/">إتقان اليومي</a></p>
-<ul style="list-style:none;padding:0">
-{chr(10).join(rows)}
-</ul>
-</main></body></html>
-"""
-
-def main():
-    open(os.path.join(HERE, "yawmiya-feed.xml"), "w", encoding="utf-8").write(feed())
-    open(os.path.join(HERE, "yawmiya.html"), "w", encoding="utf-8").write(index())
-    for e in EPS:
-        open(os.path.join(HERE, e["page"]), "w", encoding="utf-8").write(page(e))
-    print("yawmiya built:", len(EPS), "episodes")
 
 if __name__ == "__main__":
-    main()
+    sys.exit(build())

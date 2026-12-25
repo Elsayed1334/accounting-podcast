@@ -43,9 +43,7 @@
             <button role="menuitem" type="button" class="js-copyrss">انسخ رابط RSS</button>
           </div>
         </details>
-        <span class="fb-wrap">
-          <iframe src="https://www.facebook.com/plugins/share_button.php?href=https%3A%2F%2Fpodcast.itqan-ifrs.com%2F&amp;layout=button&amp;size=small&amp;width=100&amp;height=28&amp;locale=ar_AR" width="100" height="28" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" title="مشاركة"></iframe>
-        </span>
+        <button class="btn sm js-share" type="button" aria-label="مشاركة البودكاست">مشاركة</button>
       </div>
       <div class="plays-line">عدد مرات التشغيل: <b id="plays" dir="ltr">—</b></div>
       <div class="badges">
@@ -89,6 +87,7 @@
       <a class="btn" href="episode-007.html">→ الحلقة السابقة</a><a class="btn" href="episode-009.html">الحلقة التالية ←</a>
     </div>
   </div>
+
 </div>
 <script src="player.js?v=20"></script>
 <script>
@@ -127,6 +126,77 @@ if(sh)sh.onclick=function(){
 fetch('https://abacus.jasoncameron.dev/hit/elsayed1334/accounting-podcast').then(function(r){return r.json();}).then(function(d){
   var v=(d&&(d.value||d.count))||null; var el=document.getElementById('visits'); if(v&&el)el.textContent=v.toLocaleString('en-US');
 }).catch(function(){});
+</script>
+<script>
+/* مشاركة + أقسام الشهادات + يومية المحاسب */
+(function(){
+  Array.prototype.forEach.call(document.querySelectorAll('.js-share'),function(b){
+    b.addEventListener('click',function(){
+      var d={title:document.title,text:'بودكاست محاسبة على القهوة — السيد إبراهيم',url:location.href};
+      if(navigator.share){navigator.share(d).catch(function(){});return;}
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(location.href).then(function(){
+          var o=b.textContent;b.textContent='تم نسخ الرابط ✓';setTimeout(function(){b.textContent=o;},1600);
+        }).catch(function(){});
+      }
+    });
+  });
+  var rows=[].slice.call(document.querySelectorAll('.ep[data-ep-row]'));
+  var titleEl=document.getElementById('epsTitle');
+  var baseTitle=titleEl?titleEl.textContent:'';
+  var note=document.getElementById('certNote');
+  var btns=[].slice.call(document.querySelectorAll('.cert-btn'));
+  var INFO=window.CERT_INFO||{};
+  function apply(k){
+    var n=0;
+    rows.forEach(function(r){
+      var list=(r.getAttribute('data-cert')||'').split(/\s+/);
+      var ok=(k==='all')||list.indexOf(k)>-1;
+      r.style.display=ok?'':'none';
+      if(ok)n++;
+    });
+    btns.forEach(function(b){
+      var on=b.getAttribute('data-cert')===k;
+      b.setAttribute('aria-pressed',on?'true':'false');
+      if(on){b.classList.add('on');}else{b.classList.remove('on');}
+    });
+    if(titleEl){titleEl.textContent=(k==='all')?baseTitle:('حلقات '+k.toUpperCase()+' ('+n+')');}
+    if(note){
+      var info=INFO[k];
+      if(k!=='all'&&info&&n===0&&info.daily){
+        note.innerHTML='<div class="cert-note"><b>'+info.label+':</b> لسه مفيش حلقات '+info.label+' على البودكاست. حلقة اليوم من «'+info.siteLabel+'»:<br>'+
+          '<a href="'+info.daily.page+'">'+info.daily.title+'</a>'+
+          '<div class="cert-audio"><audio controls preload="none" src="'+info.daily.audio+'"></audio></div>'+
+          '<a class="btn sm" href="'+info.url+'" target="_blank" rel="noopener">موقع '+info.siteLabel+'</a></div>';
+        note.hidden=false;
+      } else { note.innerHTML=''; note.hidden=true; }
+    }
+    var card=document.getElementById('epsCard');
+    if(card){
+      var empty=(k!=='all'&&n===0);
+      card.style.display=empty?'none':'';
+      var target=empty?document.getElementById('certsCard'):card;
+      if(k!=='all'&&target&&target.scrollIntoView){target.scrollIntoView({behavior:'smooth',block:'start'});}
+    }
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){apply(b.getAttribute('data-cert'));});});
+
+  var box=document.getElementById('yawmiyaList');
+  if(box){
+    function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c];});}
+    function fix(u){u=String(u||'');if(!u){return '';}if(/^https?:/i.test(u)){return u;}return '/'+u.replace(/^\.?\//,'');}
+    fetch('yawmiya.json',{cache:'no-store'}).then(function(r){return r.ok?r.json():null;}).then(function(d){
+      var eps=d&&(Array.isArray(d)?d:(d.episodes||[]));
+      if(!eps||!eps.length){return;}
+      eps=eps.slice().sort(function(a,b){return String(b.date||'').localeCompare(String(a.date||''));});
+      box.innerHTML=eps.slice(0,6).map(function(e){
+        return '<div class="y-ep"><div class="y-h"><b>'+esc(e.title)+'</b><span class="y-m">'+esc(e.date||'')+(e.duration?' · '+esc(e.duration):'')+'</span></div>'+
+          '<audio controls preload="none" src="'+esc(fix(e.audio))+'"></audio>'+
+          (e.page?'<a class="y-l" href="'+esc(fix(e.page))+'">تفاصيل الحلقة</a>':'')+'</div>';
+      }).join('');
+    }).catch(function(){});
+  }
+})();
 </script>
 <!--itqan-net-footer--><nav class="itqan-net" aria-label="مواقع شبكة إتقان" style="margin:28px 0 0;padding:16px 12px;border-top:1px solid rgba(128,128,128,.35);display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:center;align-items:center;font-size:13px;line-height:1.9;text-align:center"><a href="https://sites.itqan-ifrs.com/" style="display:inline-block;width:50%;box-sizing:border-box;padding:10px 12px;border:1px solid rgba(128,128,128,.35);border-radius:10px;color:inherit;text-decoration:none;font-weight:700;text-align:center">مواقع شبكة إتقان</a></nav>
 <script src="https://elsayed1334.github.io/ads/ads.js" defer></script>

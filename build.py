@@ -12,6 +12,52 @@ DATA = json.load(open(os.path.join(HERE, "episodes.json"), encoding="utf-8"))
 POD = DATA["podcast"]
 EPS = DATA["episodes"]
 
+# ---------- أقسام الشهادات المهنية ----------
+# الترتيب المعتمد: IFRS · SOCPA · CIA · CMA · CPA
+CERTS = [
+    ("ifrs", "IFRS", "إتقان IFRS", "https://itqan-ifrs.com/"),
+    ("socpa", "SOCPA", "إتقان SOCPA", "https://zomala.itqan-ifrs.com/"),
+    ("cia", "CIA", "إتقان CIA", "https://cia.itqan-ifrs.com/"),
+    ("cma", "CMA", "إتقان CMA", "https://cma.itqan-ifrs.com/"),
+    ("cpa", "CPA", "إتقان CPA", "https://cpa.itqan-ifrs.com/"),
+]
+
+
+def certs_of(e):
+    hay = (e["title"] + " " + " ".join(e["tags"])).lower()
+    out = []
+    if "ias " in hay or "ifrs" in hay or "ifric" in hay:
+        out.append("ifrs")
+    if "socpa" in hay:
+        out.append("socpa")
+    if "cia" in hay or "التدقيق الداخلي" in hay or "المراجعة الداخلية" in hay:
+        out.append("cia")
+    if "cma" in hay or "محاسبة إدارية" in hay or "موازنة" in hay or "الموازنات" in hay or "التكاليف" in hay:
+        out.append("cma")
+    if "cpa" in hay:
+        out.append("cpa")
+    return out
+
+
+def cert_counts():
+    c = {k: 0 for k, _, _, _ in CERTS}
+    for e in EPS:
+        for k in certs_of(e):
+            c[k] += 1
+    return c
+
+
+def daily_by_cert():
+    p = os.path.join(HERE, "daily_episodes.json")
+    out = {}
+    try:
+        d = json.load(open(p, encoding="utf-8"))
+    except Exception:
+        return out
+    for e in d.get("episodes", []):
+        out.setdefault(e["cert"], e)
+    return out
+
 HEAD = """<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
@@ -57,9 +103,7 @@ HEAD = """<!DOCTYPE html>
             <button role="menuitem" type="button" class="js-copyrss">انسخ رابط RSS</button>
           </div>
         </details>
-        <span class="fb-wrap">
-          <iframe src="https://www.facebook.com/plugins/share_button.php?href=https%3A%2F%2Fpodcast.itqan-ifrs.com%2F&amp;layout=button&amp;size=small&amp;width=100&amp;height=28&amp;locale=ar_AR" width="100" height="28" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" title="مشاركة"></iframe>
-        </span>
+        <button class="btn sm js-share" type="button" aria-label="مشاركة البودكاست">مشاركة</button>
       </div>
       <div class="plays-line">عدد مرات التشغيل: <b id="plays" dir="ltr">—</b></div>
       <div class="badges">
@@ -75,14 +119,8 @@ HEAD = """<!DOCTYPE html>
 """
 
 TAIL = """
-  <footer class="site">
-    <div>محاسبة على القهوة — إعداد وتقديم {author}</div>
-    <div style="margin-top:6px"><a href="https://meamar.itqan-ifrs.com/">معمار MEAMAR — خدمات المواقع والتطبيقات</a> · <a href="feed.xml">ملف الفيد (RSS)</a></div>
-    <div class="foot-links">{footlinks}</div>
-    <div style="margin-top:6px">عدد الزيارات: <b id="visits" dir="ltr">—</b></div>
-  </footer>
 </div>
-<script src="player.js?v=19"></script>
+<script src="player.js?v=20"></script>
 <script>
 document.querySelectorAll('.copy').forEach(function(b){{
   b.onclick=function(){{
@@ -120,7 +158,7 @@ fetch('https://abacus.jasoncameron.dev/hit/elsayed1334/accounting-podcast').then
   var v=(d&&(d.value||d.count))||null; var el=document.getElementById('visits'); if(v&&el)el.textContent=v.toLocaleString('en-US');
 }}).catch(function(){{}});
 </script>
-<!--itqan-net-footer--><nav class="itqan-net" aria-label="مواقع شبكة إتقان" style="margin:28px 0 0;padding:16px 12px;border-top:1px solid rgba(128,128,128,.35);display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:center;align-items:center;font-size:13px;line-height:1.9;text-align:center"><b style="font-weight:700">شبكة إتقان:</b> <a href="https://itqan-ifrs.com/" style="color:inherit;text-decoration:none;border-bottom:1px dotted rgba(128,128,128,.6)">إتقان IFRS</a> <a href="https://zomala.itqan-ifrs.com/" style="color:inherit;text-decoration:none;border-bottom:1px dotted rgba(128,128,128,.6)">إتقان SOCPA</a> <a href="https://eqtbas.itqan-ifrs.com/" style="color:inherit;text-decoration:none;border-bottom:1px dotted rgba(128,128,128,.6)">اقتباس</a> <a href="https://dafatir.itqan-ifrs.com/" style="color:inherit;text-decoration:none;border-bottom:1px dotted rgba(128,128,128,.6)">دفاتر — قيود ومحاسبة</a> <a href="https://athkar.itqan-ifrs.com/" style="color:inherit;text-decoration:none;border-bottom:1px dotted rgba(128,128,128,.6)">أذكار</a> <a href="https://network.itqan-ifrs.com/" style="color:inherit;text-decoration:none;border-bottom:1px dotted rgba(128,128,128,.6)">كل مواقع الشبكة</a></nav>
+<!--itqan-net-footer--><nav class="itqan-net" aria-label="مواقع شبكة إتقان" style="margin:28px 0 0;padding:16px 12px;border-top:1px solid rgba(128,128,128,.35);display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:center;align-items:center;font-size:13px;line-height:1.9;text-align:center"><a href="https://sites.itqan-ifrs.com/" style="display:inline-block;width:50%;box-sizing:border-box;padding:10px 12px;border:1px solid rgba(128,128,128,.35);border-radius:10px;color:inherit;text-decoration:none;font-weight:700;text-align:center">مواقع شبكة إتقان</a></nav>
 <script src="https://elsayed1334.github.io/ads/ads.js" defer></script>
 </body>
 </html>
@@ -130,14 +168,90 @@ def head(title, desc, ep="", ogtitle=None, canon=None):
     return HEAD.format(title=title, desc=desc, ogtitle=ogtitle or title, site=SITE,
                        canon=canon or SITE, ep=ep, podtitle=POD["title"], author=POD["author"])
 
+EXTRA_JS = """<script>
+/* مشاركة + أقسام الشهادات + يومية المحاسب */
+(function(){
+  Array.prototype.forEach.call(document.querySelectorAll('.js-share'),function(b){
+    b.addEventListener('click',function(){
+      var d={title:document.title,text:'بودكاست محاسبة على القهوة — @@AUTHOR@@',url:location.href};
+      if(navigator.share){navigator.share(d).catch(function(){});return;}
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(location.href).then(function(){
+          var o=b.textContent;b.textContent='تم نسخ الرابط ✓';setTimeout(function(){b.textContent=o;},1600);
+        }).catch(function(){});
+      }
+    });
+  });
+  var rows=[].slice.call(document.querySelectorAll('.ep[data-ep-row]'));
+  var titleEl=document.getElementById('epsTitle');
+  var baseTitle=titleEl?titleEl.textContent:'';
+  var note=document.getElementById('certNote');
+  var btns=[].slice.call(document.querySelectorAll('.cert-btn'));
+  var INFO=window.CERT_INFO||{};
+  function apply(k){
+    var n=0;
+    rows.forEach(function(r){
+      var list=(r.getAttribute('data-cert')||'').split(/\\s+/);
+      var ok=(k==='all')||list.indexOf(k)>-1;
+      r.style.display=ok?'':'none';
+      if(ok)n++;
+    });
+    btns.forEach(function(b){
+      var on=b.getAttribute('data-cert')===k;
+      b.setAttribute('aria-pressed',on?'true':'false');
+      if(on){b.classList.add('on');}else{b.classList.remove('on');}
+    });
+    if(titleEl){titleEl.textContent=(k==='all')?baseTitle:('حلقات '+k.toUpperCase()+' ('+n+')');}
+    if(note){
+      var info=INFO[k];
+      if(k!=='all'&&info&&n===0&&info.daily){
+        note.innerHTML='<div class="cert-note"><b>'+info.label+':</b> لسه مفيش حلقات '+info.label+' على البودكاست. حلقة اليوم من «'+info.siteLabel+'»:<br>'+
+          '<a href="'+info.daily.page+'">'+info.daily.title+'</a>'+
+          '<div class="cert-audio"><audio controls preload="none" src="'+info.daily.audio+'"></audio></div>'+
+          '<a class="btn sm" href="'+info.url+'" target="_blank" rel="noopener">موقع '+info.siteLabel+'</a></div>';
+        note.hidden=false;
+      } else { note.innerHTML=''; note.hidden=true; }
+    }
+    var card=document.getElementById('epsCard');
+    if(card){
+      var empty=(k!=='all'&&n===0);
+      card.style.display=empty?'none':'';
+      var target=empty?document.getElementById('certsCard'):card;
+      if(k!=='all'&&target&&target.scrollIntoView){target.scrollIntoView({behavior:'smooth',block:'start'});}
+    }
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){apply(b.getAttribute('data-cert'));});});
+
+  var box=document.getElementById('yawmiyaList');
+  if(box){
+    function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c];});}
+    function fix(u){u=String(u||'');if(!u){return '';}if(/^https?:/i.test(u)){return u;}return '/'+u.replace(/^\\.?\\//,'');}
+    fetch('yawmiya.json',{cache:'no-store'}).then(function(r){return r.ok?r.json():null;}).then(function(d){
+      var eps=d&&(Array.isArray(d)?d:(d.episodes||[]));
+      if(!eps||!eps.length){return;}
+      eps=eps.slice().sort(function(a,b){return String(b.date||'').localeCompare(String(a.date||''));});
+      box.innerHTML=eps.slice(0,6).map(function(e){
+        return '<div class="y-ep"><div class="y-h"><b>'+esc(e.title)+'</b><span class="y-m">'+esc(e.date||'')+(e.duration?' · '+esc(e.duration):'')+'</span></div>'+
+          '<audio controls preload="none" src="'+esc(fix(e.audio))+'"></audio>'+
+          (e.page?'<a class="y-l" href="'+esc(fix(e.page))+'">تفاصيل الحلقة</a>':'')+'</div>';
+      }).join('');
+    }).catch(function(){});
+  }
+})();
+</script>"""
+
+
 def tail():
     import works
-    return TAIL.format(author=POD["author"], footlinks=works.footer_links())
+    out = TAIL.format(author=POD["author"], footlinks=works.footer_links())
+    extra = EXTRA_JS.replace("@@AUTHOR@@", POD["author"])
+    return out.replace("<!--itqan-net-footer-->", extra + "\n<!--itqan-net-footer-->", 1)
 
 def ep_row(e):
     tags = "".join('<span class="tag">%s</span>' % html.escape(t) for t in e["tags"])
+    certs = " ".join(certs_of(e))
     return f"""
-    <div class="ep" data-ep-row="{e['id']}">
+    <div class="ep" data-ep-row="{e['id']}" data-cert="{certs}">
       <div class="num">{e['numAr']}</div>
       <div class="ep-body">
         <h3>{html.escape(e['title'])}</h3>
@@ -152,6 +266,19 @@ def ep_row(e):
 def build_index():
     latest = EPS[-1]
     rows = "".join(ep_row(e) for e in reversed(EPS))
+    cc = cert_counts()
+    dd = daily_by_cert()
+    cert_btns = "".join(
+        f'<button class="cert-btn" type="button" data-cert="{k}" aria-pressed="false">{lbl} <span class="cnt">{cc[k]}</span></button>'
+        for k, lbl, _s, _u in CERTS)
+    info = {}
+    for k, lbl, site_label, url in CERTS:
+        d = dd.get(k)
+        info[k] = {"label": lbl, "siteLabel": site_label, "url": url, "count": cc[k],
+                   "daily": ({"title": d["title"], "audio": "/" + d["audio"].lstrip("/"),
+                              "page": "daily/" + d["page"], "duration": d["durationLabel"]}
+                             if d else None)}
+    cert_info = json.dumps(info, ensure_ascii=False)
     body = head("محاسبة على القهوة — بودكاست محاسبة بالعربي",
                 POD["description"], ep=latest["id"])
     body = body.replace("<head>\n", "<head>\n" + INLINE_CSS + "\n", 1)
@@ -172,10 +299,28 @@ def build_index():
     <p class="lead" style="margin-top:14px">{html.escape(latest['short'])}</p>
   </div>
 
-  <div class="card">
-    <div class="card-title">الحلقات ({len(EPS)})</div>
+  <div class="card" id="yawmiyaCard">
+    <div class="card-title">يومية المحاسب — حلقة كل يوم</div>
+    <p class="lead">كل يوم مشكلة محاسبية من الشغل الحقيقي وحلها في دقايق: قيد غلط، تسوية، أو معالجة معيارية. حلقة جديدة كل يوم.</p>
+    <div id="yawmiyaList" class="y-list">
+      <div class="y-soon">أول حلقة تنزل قريبًا — هتظهر هنا وتشتغل من غير ما تسيب الصفحة.</div>
+    </div>
+    <div style="margin-top:12px"><a class="btn sm" href="yawmiya/">صفحة يومية المحاسب</a></div>
+  </div>
+
+  <div class="card" id="certsCard">
+    <div class="card-title">أقسام الشهادات المهنية</div>
+    <p class="lead">اختار الشهادة تشوف حلقاتها على البودكاست، والقايمة اللي تحت بتتفلتر على طول.</p>
+    <div class="cert-row">{cert_btns}<button class="cert-btn on" type="button" data-cert="all" aria-pressed="true">الكل</button></div>
+    <div id="certNote" hidden></div>
+    <div class="cert-sites">مواقع الشهادات: <a href="https://itqan-ifrs.com/" target="_blank" rel="noopener">IFRS</a> · <a href="https://zomala.itqan-ifrs.com/" target="_blank" rel="noopener">SOCPA</a> · <a href="https://cia.itqan-ifrs.com/" target="_blank" rel="noopener">CIA</a> · <a href="https://cma.itqan-ifrs.com/" target="_blank" rel="noopener">CMA</a> · <a href="https://cpa.itqan-ifrs.com/" target="_blank" rel="noopener">CPA</a></div>
+  </div>
+
+  <div class="card" id="epsCard">
+    <div class="card-title"><span id="epsTitle">الحلقات ({len(EPS)})</span></div>
     {rows}
   </div>
+<script>window.CERT_INFO={cert_info};</script>
 
   <div class="card">
     <div class="card-title">عن البودكاست</div>

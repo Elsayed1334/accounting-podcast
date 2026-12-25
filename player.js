@@ -1,6 +1,6 @@
 /* محاسبة على القهوة — مشغل ثابت مشترك */
 (function(){
-  var SITE='https://elsayed1334.github.io/accounting-podcast/';
+  var SITE='https://podcast.itqan-ifrs.com/';
   var state={eps:[],cur:null,audio:null};
 
   function fmt(s){
@@ -202,10 +202,10 @@ function countPlay(){
       d.style.cssText='display:flex;align-items:center;overflow-x:auto;white-space:nowrap;padding:6px 10px;font:600 11.5px/1.7 system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;background:#eef4f8;border-bottom:1px solid #dbe4ee';
       d.innerHTML='<b style="color:#0b3b5b;font-weight:700;margin:0 7px 0 2px;flex:0 0 auto">شبكة إتقان</b>'
         +'<a href="https://itqan-ifrs.com/" style="'+A+'">IFRS</a>'
-        +'<a href="https://elsayed1334.github.io/zomala/" style="'+A+'">SOCPA</a>'
-        +'<a href="https://elsayed1334.github.io/itqan-quiz/" style="'+A+'">Quiz</a>'
-        +'<a href="https://elsayed1334.github.io/mizan/" style="'+A+'">ميزان</a>'
-        +'<a href="https://elsayed1334.github.io/rafiq/" style="'+A+'">رفيق المحاسب</a>';
+        +'<a href="https://zomala.itqan-ifrs.com/" style="'+A+'">SOCPA</a>'
+        +'<a href="https://quiz.itqan-ifrs.com/" style="'+A+'">Quiz</a>'
+        +'<a href="https://mizan.itqan-ifrs.com/" style="'+A+'">ميزان</a>'
+        +'<a href="https://rafiq.itqan-ifrs.com/" style="'+A+'">رفيق المحاسب</a>';
       document.body.insertBefore(d, document.body.firstChild);
     }catch(e){}
   }

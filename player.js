@@ -198,6 +198,7 @@ function countPlay(){
       if(document.getElementById('netstrip'))return;
       var A='text-decoration:none;color:#0b3b5b;background:#fff;border:1px solid #cfdde7;border-radius:999px;padding:3px 9px;margin:0 3px;flex:0 0 auto';
       var d=document.createElement('div');
+      if(!document.getElementById('xnetcss')){var st=document.createElement('style');st.id='xnetcss';st.textContent="@media (max-width:640px){#netstrip{flex-wrap:wrap!important;white-space:normal!important;overflow-x:visible!important;justify-content:center!important;row-gap:5px!important;padding-top:7px!important;padding-bottom:9px!important}#netstrip>*{white-space:normal!important}}";document.head.appendChild(st);}
       d.id='netstrip'; d.dir='rtl';
       d.style.cssText='display:flex;align-items:center;overflow-x:auto;white-space:nowrap;padding:6px 10px;font:600 11.5px/1.7 system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;background:#eef4f8;border-bottom:1px solid #dbe4ee';
       d.innerHTML='<a href="https://network.itqan-ifrs.com/" style="color:#0b3b5b;font-weight:700;margin:0 7px 0 2px;flex:0 0 auto;text-decoration:none">شبكة إتقان</a>'

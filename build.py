@@ -6,6 +6,7 @@
 import json, html, datetime, io, os
 
 SITE = "https://podcast.itqan-ifrs.com/"
+INLINE_CSS = '<style id="inline-css-base">\n/* شبكة إتقان — أساس الاستجابة للموبايل (ملف واحد لكل المواقع)\n   سطر واحد في كل موقع. لو حصلت مشكلة في موقع: امسح السطر من عنده بس.\n   لا يغيّر ألوان ولا خطوط الهوية — بس أحجام القراءة، أهداف اللمس، ومنع التمرير الأفقي. */\n\nhtml { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }\n\n@media (max-width: 640px) {\n  /* 1) منع التمرير الأفقي */\n  html, body { max-width: 100%; overflow-x: hidden; }\n  body * { min-width: 0; }\n  img, video, iframe, embed, object, svg, canvas { max-width: 100% !important; height: auto; }\n  pre, code { max-width: 100%; overflow-x: auto; }\n\n  /* 2) الجداول: سكرول داخلي بدل ما تفيض الصفحة */\n  table { display: block; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }\n  .tbl, .table-wrap, .table-responsive { max-width: 100%; overflow-x: auto; }\n\n  /* 3) حد أدنى للخط: 12px للتفاصيل والشرائح، 15px للمتن */\n  p, li, dd, dt, td, th, blockquote, label, figcaption { font-size: max(15px, 1em) !important; }\n  small, time, cite, figcaption,\n  .small, .meta, .sub, .subtitle, .note, .hint, .date, .time, .tag, .tags, .chip, .chips,\n  .badge, .badges, .pill, .pills, .lvl, .label, .eyebrow, .crumb, .breadcrumb, .foot, footer,\n  .muted, .src, .source, .count, .stat, .stats,\n  [class*="badge"], [class*="tag"], [class*="chip"], [class*="pill"], [class*="meta"], [class*="sub-"],\n  [class*="author"], [class*="freq"], [class*="sat"], [class*="cover"], [class*="mark"], [class*="bcard"],\n  [class*="card-"], .b, .b * {\n    font-size: max(12px, 1em) !important;\n  }\n\n  /* 4) أهداف اللمس 44px */\n  a, button, [role="button"], input, select, textarea,\n  .btn, .btn-sm, .btn-mini, .mini, .icon-btn, .iconbtn, .tab, .chip, .pill, .toggle, .lang, .lang-btn {\n    min-height: 44px !important;\n    min-width: 44px !important;\n  }\n  /* روابط النص جوه الفقرات والقوائم مش أزرار: الارتفاع بس */\n  a:not([class]):not([role]), p a, li a, td a, .txt a, .desc a, .card p a { min-width: 0 !important; }\n\n  /* 5) الهيدرات والأشرطة: تلفّ ولا تفيض */\n  header, .header, .topbar, .top-bar, .site-header, .mihna-top, .hero, .toolbar, nav {\n    max-width: 100%;\n    overflow-x: auto;\n    flex-wrap: wrap;\n  }\n  header > *, .header > *, .topbar > *, .site-header > * { max-width: 100%; }\n\n  /* 6) جولة ٢: حملة النص الصغير المتبقي (عناصر inline بدون كلاس + كلاسات المواقع) */\n  span, b, i, em, strong, small, cite, time, sup, sub, mark, abbr, code, kbd, s, u, q, dfn {\n    font-size: max(12px, 1em) !important;\n  }\n  .tsub, .nen, .lbl, .tpl, .tgroup, .plat, .cur, .brand-sub, .en, .ar, .origlbl,\n  .cnum, .lb, .empty, .themebtn, .langbtn, .no, .offi, .freq, .satname {\n    font-size: max(12px, 1em) !important;\n  }\n\n  /* 7) جولة ٢: أهداف اللمس — الحشو مش تكبير الخط */\n  a, button, [role="button"] { display: inline-flex; align-items: center; justify-content: center; }\n  a:not([class]), a.open, button.langbtn, button.tpl, button.btn, .themebtn {\n    min-height: 44px !important;\n    min-width: 44px !important;\n    padding-block: 8px;\n    padding-inline: 6px;\n  }\n  /* روابط النص جوه المتن: مساحة اللمس من السطر نفسه، مش بلوك ٤٤px */\n  p a, li a, td a, dd a, .prose a, .desc a, .txt a, .card p a, .hero p a {\n    min-height: 0 !important;\n    min-width: 0 !important;\n    padding-block: 0;\n    display: inline;\n  }\n}\n\n/* ===== إعلانات (نسخة نهائية 18 ديسمبر): مقاس الشبكة زي ما هو، متمركز، بدون قص ===== */\nhtml body .adsx,html body .adsx-slot,html body [data-adsx-slot],html body [class*="ad-slot"],html body [class*="adslot"]{\n  display:block!important;width:auto!important;max-width:100%!important;\n  height:auto!important;min-height:0!important;max-height:none!important;\n  margin:14px auto!important;padding:0!important;overflow:visible!important;\n  border-radius:14px;box-shadow:0 6px 18px rgba(15,42,29,.10);background:transparent;text-align:center;\n}\nhtml body .adsx iframe,html body .adsx-slot iframe,html body [data-adsx-slot] iframe,html body [class*="ad-slot"] iframe,html body [class*="adslot"] iframe{\n  max-width:100%!important;border:0!important;border-radius:12px!important;display:block!important;margin:0 auto!important;\n}\nhtml body .adsx img,html body .adsx-slot img,html body [data-adsx-slot] img{max-width:100%!important;height:auto!important;display:block!important;margin:0 auto!important;border-radius:12px!important}\nhtml body .adsx:empty,html body .adsx-slot:empty,html body [data-adsx-slot]:empty{display:none!important}\nbody:has([data-adsx-slot="end-of-main"]) > .adsx[data-adsx-slot="before-main"],\nbody:has([data-adsx-slot="end-of-main"]) > .adsx-top{display:none!important}\n#app:has(> .adsx-top),.app:has(> .adsx-top){display:flex!important;flex-direction:column!important}\n#app > .adsx-top,.app > .adsx-top,#app > .adsx[data-adsx-slot="before-main"],.app > .adsx[data-adsx-slot="before-main"]{order:9!important}\n</style>'
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = json.load(open(os.path.join(HERE, "episodes.json"), encoding="utf-8"))
 POD = DATA["podcast"]
@@ -49,7 +50,7 @@ HEAD = """<!DOCTYPE html>
         <details class="rssadd">
           <summary class="btn sm">أضف للـRSS</summary>
           <div class="menu" role="menu">
-            <a role="menuitem" href="https://overcast.fm/podcasterinfo?u=https%3A%2F%2Felsayed1334.github.io%2Faccounting-podcast%2Ffeed.xml" target="_blank" rel="noopener">Overcast</a>
+            <a role="menuitem" href="https://overcast.fm/podcasterinfo?u=https%3A%2F%2Fpodcast.itqan-ifrs.com%2Ffeed.xml" target="_blank" rel="noopener">Overcast</a>
             <a role="menuitem" href="https://pca.st/itunes/6845849099" target="_blank" rel="noopener">Pocket Casts</a>
             <a role="menuitem" href="https://podcasts.apple.com/podcast/id6845849099" target="_blank" rel="noopener">Apple Podcasts</a>
             <a role="menuitem" href="https://open.spotify.com/show/41HWIZ8Ogdpdv58uLtiSYc" target="_blank" rel="noopener">Spotify</a>
@@ -57,7 +58,7 @@ HEAD = """<!DOCTYPE html>
           </div>
         </details>
         <span class="fb-wrap">
-          <iframe src="https://www.facebook.com/plugins/share_button.php?href=https%3A%2F%2Felsayed1334.github.io%2Faccounting-podcast%2F&amp;layout=button&amp;size=small&amp;width=100&amp;height=28&amp;locale=ar_AR" width="100" height="28" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" title="مشاركة"></iframe>
+          <iframe src="https://www.facebook.com/plugins/share_button.php?href=https%3A%2F%2Fpodcast.itqan-ifrs.com%2F&amp;layout=button&amp;size=small&amp;width=100&amp;height=28&amp;locale=ar_AR" width="100" height="28" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" title="مشاركة"></iframe>
         </span>
       </div>
       <div class="plays-line">عدد مرات التشغيل: <b id="plays" dir="ltr">—</b></div>
@@ -76,7 +77,7 @@ HEAD = """<!DOCTYPE html>
 TAIL = """
   <footer class="site">
     <div>محاسبة على القهوة — إعداد وتقديم {author}</div>
-    <div style="margin-top:6px"><a href="https://elsayed1334.github.io/meamar/">معمار MEAMAR — خدمات المواقع والتطبيقات</a> · <a href="feed.xml">ملف الفيد (RSS)</a></div>
+    <div style="margin-top:6px"><a href="https://meamar.itqan-ifrs.com/">معمار MEAMAR — خدمات المواقع والتطبيقات</a> · <a href="feed.xml">ملف الفيد (RSS)</a></div>
     <div class="foot-links">{footlinks}</div>
     <div style="margin-top:6px">عدد الزيارات: <b id="visits" dir="ltr">—</b></div>
   </footer>
@@ -153,7 +154,7 @@ def build_index():
     rows = "".join(ep_row(e) for e in reversed(EPS))
     body = head("محاسبة على القهوة — بودكاست محاسبة بالعربي",
                 POD["description"], ep=latest["id"])
-    body = body.replace("<head>\n", '<head>\n<link rel="stylesheet" href="https://elsayed1334.github.io/base.css?v=5">\n', 1)
+    body = body.replace("<head>\n", "<head>\n" + INLINE_CSS + "\n", 1)
     body += f"""
   <div class="card">
     <div class="card-title">أحدث حلقة</div>
@@ -216,7 +217,7 @@ def build_index():
   <div class="card">
     <div class="card-title">محتاج موقع أو تطبيق لمشروعك؟</div>
     <p class="lead">بنعمل مواقع وتطبيقات أندرويد للمحلات والمشاريع — من صفحة بسيطة لحد متجر بحجز ومتابعة. تفاصيل الباقات على صفحة الخدمات.</p>
-    <a class="btn" href="https://elsayed1334.github.io/meamar/">شوف الخدمات والباقات</a>
+    <a class="btn" href="https://meamar.itqan-ifrs.com/">شوف الخدمات والباقات</a>
   </div>
 """
     body += tail()

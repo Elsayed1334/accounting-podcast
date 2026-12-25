@@ -5,7 +5,7 @@ WORKS = [
     ("محاسبة ومالية", [
         ("إتقان IFRS", "https://itqan-ifrs.com/", "تطبيق دراسة معايير IFRS بالعربي والإنجليزي"),
         ("إتقان SOCPA", "https://zomala.itqan-ifrs.com/", "دليل مذاكرة اختبار زمالة الهيئة بالعربي"),
-        ("ميزان", "https://elsayed1334.github.io/mizan/", "اختبارات محاسبية ببنك أسئلة وتصحيح فوري"),
+        ("ميزان", "https://mizan.itqan-ifrs.com/", "اختبارات محاسبية ببنك أسئلة وتصحيح فوري"),
         ("رفيق المحاسب", "https://rafiq.itqan-ifrs.com/", "أدلة وحاسبات مالية وقوائم من ميزان المراجعة"),
         ("داشبورد المحاسب", "https://dashboard.itqan-ifrs.com/", "ارفع ميزان مراجعة أو قيود وطلع داشبورد فوري"),
         ("حسابات", "https://sanad.itqan-ifrs.com/", "برنامج محاسبي عربي (PWA)"),
@@ -14,22 +14,22 @@ WORKS = [
     ]),
     ("قرآن وأذكار", [
         ("نور الله", "https://nour.itqan-ifrs.com/", "قرآن بالتفسير الميسر ومواقيت الصلاة والأذكار"),
-        ("زاد الذاكرين", "https://elsayed1334.github.io/athkar/", "أذكار وأدعية يومية بالصوت"),
+        ("زاد الذاكرين", "https://athkar.itqan-ifrs.com/", "أذكار وأدعية يومية بالصوت"),
         ("حكاية نبي", "https://anbiya.itqan-ifrs.com/", "قصص الأنبياء للأطفال"),
     ]),
     ("أطفال وألعاب", [
-        ("أبجديات", "https://elsayed1334.github.io/abjadiyat/", "تعليم الحروف والأرقام بالصوت واللعب"),
+        ("أبجديات", "https://abjadiyat.itqan-ifrs.com/", "تعليم الحروف والأرقام بالصوت واللعب"),
         ("جاوب لو تقدر", "https://jawab.itqan-ifrs.com/", "لعبة ألغاز عربية"),
-        ("هتستغرب", "https://elsayed1334.github.io/htstgrb/", "معلومات مفاجئة وألغاز"),
+        ("هتستغرب", "https://htstgrb.itqan-ifrs.com/", "معلومات مفاجئة وألغاز"),
         ("تحدي الحروف", "https://kalima.itqan-ifrs.com/", "لعبة وصل الكلمة"),
         ("تاج الأناقة", "https://taj.itqan-ifrs.com/", "مصمم فساتين السهرة قطعة قطعة"),
-        ("ليالي أم كلثوم", "https://elsayed1334.github.io/umm-kulthum/", "أغانيها وحفلاتها وراديو ٢٤ ساعة"),
+        ("ليالي أم كلثوم", "https://omkalthoum.itqan-ifrs.com/", "أغانيها وحفلاتها وراديو ٢٤ ساعة"),
     ]),
     ("مواقع وتطبيقات", [
         ("المشعان للأقمشة", "https://almashaan.itqan-ifrs.com/", "موقع محل أقمشة"),
         ("بيوتي سنتر", "https://beauty.itqan-ifrs.com/", "موقع وحجز مواعيد"),
-        ("منبه دواء", "https://elsayed1334.github.io/dawa/", "تنبيه مواعيد الدواء"),
-        ("Nova TV", "https://elsayed1334.github.io/nova-tv/", "قنوات مباشرة مجانية ورسمية"),
+        ("منبه دواء", "https://dawa.itqan-ifrs.com/", "تنبيه مواعيد الدواء"),
+        ("Nova TV", "https://nova.itqan-ifrs.com/", "قنوات مباشرة مجانية ورسمية"),
         ("3D Office", "https://office3d.itqan-ifrs.com/", "مشهد مكتب ثلاثي الأبعاد توضيحي"),
     ]),
 ]

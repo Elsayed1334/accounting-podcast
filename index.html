@@ -861,7 +861,7 @@ fetch('https://abacus.jasoncameron.dev/hit/elsayed1334/accounting-podcast').then
       if(!eps||!eps.length){return;}
       eps=eps.slice().sort(function(a,b){return String(b.date||'').localeCompare(String(a.date||''));});
       box.innerHTML=eps.slice(0,6).map(function(e){
-        return '<div class="y-ep"><div class="y-h"><b>'+esc(e.title)+'</b><span class="y-m">'+esc(e.date||'')+(e.duration?' · '+esc(e.duration):'')+'</span></div>'+
+        return '<div class="y-ep"><div class="y-h"><b>'+esc(e.title)+'</b><span class="y-m">'+esc(e.dateLabel||e.date||'')+((e.durationLabel||e.duration)?' · '+esc(e.durationLabel||e.duration):'')+'</span></div>'+
           '<audio controls preload="none" src="'+esc(fix(e.audio))+'"></audio>'+
           (e.page?'<a class="y-l" href="'+esc(fix(e.page))+'">تفاصيل الحلقة</a>':'')+'</div>';
       }).join('');

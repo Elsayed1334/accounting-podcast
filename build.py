@@ -231,7 +231,7 @@ EXTRA_JS = """<script>
       if(!eps||!eps.length){return;}
       eps=eps.slice().sort(function(a,b){return String(b.date||'').localeCompare(String(a.date||''));});
       box.innerHTML=eps.slice(0,6).map(function(e){
-        return '<div class="y-ep"><div class="y-h"><b>'+esc(e.title)+'</b><span class="y-m">'+esc(e.date||'')+(e.duration?' · '+esc(e.duration):'')+'</span></div>'+
+        return '<div class="y-ep"><div class="y-h"><b>'+esc(e.title)+'</b><span class="y-m">'+esc(e.dateLabel||e.date||'')+((e.durationLabel||e.duration)?' · '+esc(e.durationLabel||e.duration):'')+'</span></div>'+
           '<audio controls preload="none" src="'+esc(fix(e.audio))+'"></audio>'+
           (e.page?'<a class="y-l" href="'+esc(fix(e.page))+'">تفاصيل الحلقة</a>':'')+'</div>';
       }).join('');
@@ -371,6 +371,7 @@ def build_index():
 # ---------- episode pages ----------
 def build_episode(e, prev, nxt):
     body = head(f"الحلقة {e['numAr']}: {e['title']} | {POD['title']}", e["short"], ep=e["id"], canon=SITE + e["page"])
+    body = body.replace("<head>\n", "<head>\n" + INLINE_CSS + "\n", 1)
     points = "".join("<li>%s</li>" % p for p in e["points"])
     nav = ""
     if prev:

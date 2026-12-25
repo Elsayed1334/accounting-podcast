@@ -73,7 +73,7 @@ header.top{background:linear-gradient(160deg,#132A4A,#0B1B33 70%);border-bottom:
     </ul>
     <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:14px">
       <a class="btn solid" href="../index.html">كل حلقات البودكاست</a>
-      <a class="btn" id="feedLink" href="feed.xml" hidden>فيد يومية المحاسب</a>
+      <a class="btn" id="feedLink" href="../yawmiya-feed.xml" hidden>فيد يومية المحاسب</a>
     </div>
   </div>
 
@@ -91,12 +91,12 @@ header.top{background:linear-gradient(160deg,#132A4A,#0B1B33 70%);border-bottom:
     eps=eps.slice().sort(function(a,b){return String(b.date||'').localeCompare(String(a.date||''));});
     list.innerHTML=eps.map(function(e){
       return '<div class="ep"><b>'+esc(e.title)+'</b>'+
-        '<div class="m">'+esc(e.date||'')+(e.duration?' · '+esc(e.duration):'')+(e.series?' · '+esc(e.series):'')+'</div>'+
+        '<div class="m">'+esc(e.dateLabel||e.date||'')+((e.durationLabel||e.duration)?' · '+esc(e.durationLabel||e.duration):'')+(e.series?' · '+esc(e.series):'')+'</div>'+
         '<audio controls preload="none" src="'+esc(fix(e.audio))+'"></audio>'+
         (e.description?'<p class="d">'+esc(e.description)+'</p>':'')+
         (e.page?'<a class="more" href="'+esc(fix(e.page))+'">تفاصيل الحلقة</a>':'')+'</div>';
     }).join('');
-    fetch('feed.xml',{method:'HEAD'}).then(function(r){
+    fetch('../yawmiya-feed.xml',{method:'HEAD'}).then(function(r){
       if(r.ok){var f=document.getElementById('feedLink');if(f)f.hidden=false;}
     }).catch(function(){});
   }).catch(function(){});

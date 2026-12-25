@@ -200,7 +200,7 @@ function countPlay(){
       var d=document.createElement('div');
       d.id='netstrip'; d.dir='rtl';
       d.style.cssText='display:flex;align-items:center;overflow-x:auto;white-space:nowrap;padding:6px 10px;font:600 11.5px/1.7 system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;background:#eef4f8;border-bottom:1px solid #dbe4ee';
-      d.innerHTML='<b style="color:#0b3b5b;font-weight:700;margin:0 7px 0 2px;flex:0 0 auto">شبكة إتقان</b>'
+      d.innerHTML='<a href="https://network.itqan-ifrs.com/" style="color:#0b3b5b;font-weight:700;margin:0 7px 0 2px;flex:0 0 auto;text-decoration:none">شبكة إتقان</a>'
         +'<a href="https://itqan-ifrs.com/" style="'+A+'">IFRS</a>'
         +'<a href="https://zomala.itqan-ifrs.com/" style="'+A+'">SOCPA</a>'
         +'<a href="https://quiz.itqan-ifrs.com/" style="'+A+'">Quiz</a>'

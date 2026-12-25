@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>يومية المحاسب</title>
+    <link>https://podcast.itqan-ifrs.com/yawmiya.html</link>
+    <atom:link href="https://podcast.itqan-ifrs.com/yawmiya-feed.xml" rel="self" type="application/rss+xml"/>
+    <description>مشكلة محاسبية واقعية كل يوم، وحلها خطوة بخطوة: فواتير، ضريبة، مخزون، رواتب، تسويات، وأخطاء قيود.</description>
+    <language>ar</language>
+    <itunes:author>السيد إبراهيم</itunes:author>
+    <itunes:image href="https://podcast.itqan-ifrs.com/cover-1400-v2.png"/>
+    <itunes:category text="Education"/>
+    <itunes:explicit>false</itunes:explicit>
+    <lastBuildDate>Thu, 01 Jan 2026 08:00:00 +0300</lastBuildDate>
+
+  </channel>
+</rss>

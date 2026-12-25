@@ -283,6 +283,15 @@ def build_index():
                 POD["description"], ep=latest["id"])
     body = body.replace("<head>\n", "<head>\n" + INLINE_CSS + "\n", 1)
     body += f"""
+  <div class="card" id="yawmiyaCard">
+    <div class="card-title">يومية المحاسب — حلقة كل يوم</div>
+    <p class="lead">كل يوم مشكلة محاسبية من الشغل الحقيقي وحلها في دقايق: قيد غلط، تسوية، أو معالجة معيارية. حلقة جديدة كل يوم.</p>
+    <div id="yawmiyaList" class="y-list">
+      <div class="y-soon">أول حلقة تنزل قريبًا — هتظهر هنا وتشتغل من غير ما تسيب الصفحة.</div>
+    </div>
+    <div style="margin-top:12px"><a class="btn sm" href="yawmiya/">صفحة يومية المحاسب</a></div>
+  </div>
+
   <div class="card">
     <div class="card-title">أحدث حلقة</div>
     <div class="hero">
@@ -297,15 +306,6 @@ def build_index():
       </div>
     </div>
     <p class="lead" style="margin-top:14px">{html.escape(latest['short'])}</p>
-  </div>
-
-  <div class="card" id="yawmiyaCard">
-    <div class="card-title">يومية المحاسب — حلقة كل يوم</div>
-    <p class="lead">كل يوم مشكلة محاسبية من الشغل الحقيقي وحلها في دقايق: قيد غلط، تسوية، أو معالجة معيارية. حلقة جديدة كل يوم.</p>
-    <div id="yawmiyaList" class="y-list">
-      <div class="y-soon">أول حلقة تنزل قريبًا — هتظهر هنا وتشتغل من غير ما تسيب الصفحة.</div>
-    </div>
-    <div style="margin-top:12px"><a class="btn sm" href="yawmiya/">صفحة يومية المحاسب</a></div>
   </div>
 
   <div class="card" id="certsCard">

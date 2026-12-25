@@ -203,9 +203,10 @@ function countPlay(){
       d.innerHTML='<a href="https://network.itqan-ifrs.com/" style="color:#0b3b5b;font-weight:700;margin:0 7px 0 2px;flex:0 0 auto;text-decoration:none">شبكة إتقان</a>'
         +'<a href="https://itqan-ifrs.com/" style="'+A+'">IFRS</a>'
         +'<a href="https://zomala.itqan-ifrs.com/" style="'+A+'">SOCPA</a>'
-        +'<a href="https://quiz.itqan-ifrs.com/" style="'+A+'">Quiz</a>'
-        +'<a href="https://mizan.itqan-ifrs.com/" style="'+A+'">ميزان</a>'
-        +'<a href="https://rafiq.itqan-ifrs.com/" style="'+A+'">رفيق المحاسب</a>';
+        +'<a href="https://cia.itqan-ifrs.com/" style="'+A+'">CIA</a>'
+        +'<a href="https://cma.itqan-ifrs.com/" style="'+A+'">CMA</a>'
+        +'<a href="https://cpa.itqan-ifrs.com/" style="'+A+'">CPA</a>'
+        +'<a href="https://quiz.itqan-ifrs.com/" style="'+A+'">Quiz</a>';
       document.body.insertBefore(d, document.body.firstChild);
     }catch(e){}
   }

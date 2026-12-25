@@ -120,7 +120,7 @@ HEAD = """<!DOCTYPE html>
 
 TAIL = """
 </div>
-<script src="player.js?v=20"></script>
+<script src="player.js?v=21"></script>
 <script>
 document.querySelectorAll('.copy').forEach(function(b){{
   b.onclick=function(){{

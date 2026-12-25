@@ -1,6 +1,6 @@
 /* محاسبة على القهوة — مشغل ثابت مشترك */
 (function(){
-  var SITE='https://elsayed1334.github.io/accounting-podcast/';
+  var SITE='https://podcast.itqan-ifrs.com/';
   var state={eps:[],cur:null,audio:null};
 
   function fmt(s){

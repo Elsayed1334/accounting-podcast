@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>إتقان اليومي — الشهادات</title>
+    <link>https://podcast.itqan-ifrs.com/daily/</link>
+    <atom:link href="https://podcast.itqan-ifrs.com/daily/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>حلقة قصيرة كل يوم لكل شهادة: CMA و CIA و CPA و IFRS و SOCPA. فكرة واحدة في الحلقة، من محتوى مواقع إتقان.</description>
+    <language>ar</language>
+    <itunes:author>السيد إبراهيم</itunes:author>
+    <itunes:owner><itunes:name>إتقان</itunes:name><itunes:email>info@itqan-ifrs.com</itunes:email></itunes:owner>
+    <itunes:image href="https://podcast.itqan-ifrs.com/cover-1400-v2.png"/>
+    <itunes:category text="Education"/>
+    <itunes:explicit>false</itunes:explicit>
+    <lastBuildDate>Fri, 25 Dec 2026 16:00:00 +0300</lastBuildDate>
+    <item>
+      <title>SOCPA اليومي — الاستحقاق مقابل الأساس النقدي</title>
+      <description>نفس الدفعة، ومعالجة مختلفة تماماً. الحلقة بتشرح الفرق بين أساس الاستحقاق والأساس النقدي، بأمثلة على البيع بالأجل والمصروف المستحق والمقدم.</description>
+      <link>https://podcast.itqan-ifrs.com/daily/socpa-01.html</link>
+      <guid isPermaLink="false">itqan-daily-socpa-01</guid>
+      <pubDate>Fri, 25 Dec 2026 16:00:00 +0300</pubDate>
+      <enclosure url="https://podcast.itqan-ifrs.com/daily/daily/audio/socpa-01.mp3" length="3068966" type="audio/mpeg"/>
+      <itunes:duration>00:04:16</itunes:duration>
+      <category>إتقان SOCPA</category>
+    </item>
+    <item>
+      <title>IFRS اليومي — IAS 2 المخزون: الأقل بين التكلفة وصافي القيمة القابلة للتحقق</title>
+      <description>إمتى تخفض قيمة المخزون وإمتى ترجع الخفض؟ الحلقة بتشرح مكونات التكلفة، وصافي القيمة القابلة للتحقق، بمثال رقمي كامل وحدود عكس الخفض.</description>
+      <link>https://podcast.itqan-ifrs.com/daily/ifrs-01.html</link>
+      <guid isPermaLink="false">itqan-daily-ifrs-01</guid>
+      <pubDate>Fri, 25 Dec 2026 14:00:00 +0300</pubDate>
+      <enclosure url="https://podcast.itqan-ifrs.com/daily/daily/audio/ifrs-01.mp3" length="3262376" type="audio/mpeg"/>
+      <itunes:duration>00:04:32</itunes:duration>
+      <category>إتقان IFRS</category>
+    </item>
+    <item>
+      <title>CPA اليومي — الاعتراف بالإيراد في خمس خطوات</title>
+      <description>الإيراد مش بيتسجل وقت القبض ولا وقت التوقيع. الحلقة بتشرح الخطوات الخمس للاعتراف بالإيراد، مع مثال رقمي لتوزيع السعر على التزامات الأداء.</description>
+      <link>https://podcast.itqan-ifrs.com/daily/cpa-01.html</link>
+      <guid isPermaLink="false">itqan-daily-cpa-01</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0300</pubDate>
+      <enclosure url="https://podcast.itqan-ifrs.com/daily/daily/audio/cpa-01.mp3" length="2899692" type="audio/mpeg"/>
+      <itunes:duration>00:04:02</itunes:duration>
+      <category>إتقان CPA</category>
+    </item>
+    <item>
+      <title>CIA اليومي — مثلث الاحتيال: الضغط والفرصة والتبرير</title>
+      <description>الاحتيال مش بيحصل في فراغ. الحلقة بتشرح العناصر التلاتة لمثلث الاحتيال، وليه الرقابة الداخلية بتشتغل على الفرصة تحديداً، ودور الشك المهني والتصعيد.</description>
+      <link>https://podcast.itqan-ifrs.com/daily/cia-01.html</link>
+      <guid isPermaLink="false">itqan-daily-cia-01</guid>
+      <pubDate>Fri, 25 Dec 2026 10:00:00 +0300</pubDate>
+      <enclosure url="https://podcast.itqan-ifrs.com/daily/daily/audio/cia-01.mp3" length="2962386" type="audio/mpeg"/>
+      <itunes:duration>00:04:07</itunes:duration>
+      <category>إتقان CIA</category>
+    </item>
+    <item>
+      <title>CMA اليومي — الموازنة المرنة: ليه الموازنة الثابتة بتكدب لما الحجم يتغير</title>
+      <description>ليه الفرق بين الفعلي والموازنة مش دايماً سوء إدارة؟ الحلقة بتفصل فرق الحجم عن فرق الأداء باستخدام الموازنة المرنة، بمثال رقمي كامل.</description>
+      <link>https://podcast.itqan-ifrs.com/daily/cma-01.html</link>
+      <guid isPermaLink="false">itqan-daily-cma-01</guid>
+      <pubDate>Fri, 25 Dec 2026 08:00:00 +0300</pubDate>
+      <enclosure url="https://podcast.itqan-ifrs.com/daily/daily/audio/cma-01.mp3" length="3109717" type="audio/mpeg"/>
+      <itunes:duration>00:04:19</itunes:duration>
+      <category>إتقان CMA</category>
+    </item>
+  </channel>
+</rss>

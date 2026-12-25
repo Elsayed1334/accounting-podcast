@@ -10,7 +10,72 @@
     <itunes:image href="https://podcast.itqan-ifrs.com/cover-1400-v2.png"/>
     <itunes:category text="Education"/>
     <itunes:explicit>false</itunes:explicit>
-    <lastBuildDate>Thu, 01 Jan 2026 08:00:00 +0300</lastBuildDate>
-
+    <lastBuildDate>Sat, 26 Dec 2026 18:00:00 +0300</lastBuildDate>
+    <item>
+      <title>يومية المحاسب — فاتورة مسجلة مرتين في الإقفال</title>
+      <description>المشكلة: فاتورة مشتريات اتسجلت مرتين، فالمخزون والموردين والضريبة كلهم اتأثروا.
+الحل في خطوات: اكتشاف التكرار بعلامات واضحة، تحديد الأثر على التلات بنود، التصحيح حسب مكان البضاعة، تصحيح الضريبة بشكل منفصل، والوقاية بحقل فريد ونقطة دخول واحدة.
+الخلاصة: أثر التكرار مش على بند واحد، والتصحيح بيعتمد على مكان البضاعة، والوقاية أقوى من التصحيح.</description>
+      <link>https://podcast.itqan-ifrs.com/yawmiya-007.html</link>
+      <guid isPermaLink="false">dy-007</guid>
+      <pubDate>Sat, 26 Dec 2026 18:00:00 +0300</pubDate>
+      <enclosure url="https://podcast.itqan-ifrs.com/audio/yawmiya-007.mp3" length="4817859" type="audio/mpeg"/>
+      <itunes:duration>00:05:01</itunes:duration>
+    </item>
+    <item>
+      <title>يومية المحاسب — عميل خصم تعجيل سداد: إيراد ولا مصروف؟</title>
+      <description>المشكلة: عميل سدد قبل الميعاد وخصم خصم تعجيل، فحساب العميل بقى فيه فرق مش مفسر.
+الحل في خطوات: نص واضح للخصم في شروط البيع، تسجيل الإيراد بالصافي لو الخصم متوقع، القيد وقت التحصيل، معالجة الخصم الزيادة كذمة مش كخصم، والمطابقة الشهرية.
+الخلاصة: خصم تعجيل السداد تخفيض إيراد مش مصروف، والقيد بيتعمل وقت التحصيل، والسياسة المكتوبة بتمنع الفروق.</description>
+      <link>https://podcast.itqan-ifrs.com/yawmiya-006.html</link>
+      <guid isPermaLink="false">dy-006</guid>
+      <pubDate>Sat, 26 Dec 2026 16:00:00 +0300</pubDate>
+      <enclosure url="https://podcast.itqan-ifrs.com/audio/yawmiya-006.mp3" length="4843355" type="audio/mpeg"/>
+      <itunes:duration>00:05:03</itunes:duration>
+    </item>
+    <item>
+      <title>يومية المحاسب — مصروف مقدم اتحمل مرتين: تصحيح بمية وعشرين ألف</title>
+      <description>المشكلة: تأمين سنة اتحمل كمصروف وقت الدفع، وبعدها اتحمل شهرياً، فالربح قل بمبلغ مش حقيقي.
+الحل في خطوات: اكتشاف الفرق من رصيد الحساب، مراجعة العقود، المعالجة الصح من الأول، التصحيح بقيد واضح حسب الفترة والأهمية النسبية، ومعادلة الرقابة الشهرية.
+الخلاصة: المصروف المقدم أصل، والتحميل الشهري بينقل جزء للمصروف، والمعادلة بين الرصيد والعقود هي الرقابة.</description>
+      <link>https://podcast.itqan-ifrs.com/yawmiya-005.html</link>
+      <guid isPermaLink="false">dy-005</guid>
+      <pubDate>Sat, 26 Dec 2026 14:00:00 +0300</pubDate>
+      <enclosure url="https://podcast.itqan-ifrs.com/audio/yawmiya-005.mp3" length="4891420" type="audio/mpeg"/>
+      <itunes:duration>00:05:06</itunes:duration>
+    </item>
+    <item>
+      <title>يومية المحاسب — الجرد أقل من الدفاتر: البضاعة راحت فين؟</title>
+      <description>المشكلة: الجرد الفعلي للمخزون أقل من رصيد الدفاتر بستين وحدة، والمدير بيسأل عن السبب.
+الحل في خطوات: التأكد من سلامة الرقمين، مراجعة الحركات الأربعة اللي بتعمل أغلب الفروق، تصنيف الفرق لتلات أنواع (كمية، تكلفة، تصنيف)، والمعالجة بقيد لكل نوع.
+الخلاصة: الفرق غير المبرر بيتسجل خسارة وبيتفصح عنه، مش بيتخبى في حساب تسوية، والرقابة على الصرف هي الحل الجذري.</description>
+      <link>https://podcast.itqan-ifrs.com/yawmiya-003.html</link>
+      <guid isPermaLink="false">dy-003</guid>
+      <pubDate>Sat, 26 Dec 2026 12:00:00 +0300</pubDate>
+      <enclosure url="https://podcast.itqan-ifrs.com/audio/yawmiya-003.mp3" length="5068635" type="audio/mpeg"/>
+      <itunes:duration>00:05:17</itunes:duration>
+    </item>
+    <item>
+      <title>يومية المحاسب — فاتورة مشتريات ناقصة بيانات والبضاعة اتستلمت</title>
+      <description>المشكلة: فاتورة مشتريات ناقصة بيانات، والمورد بيقول التصحيح هيجي بعدين، والبضاعة اتستلمت واتخزنت فعلاً.
+الحل في خطوات: فصل حقيقة وجود البضاعة عن اكتمال المستند، تسجيل استحقاق مؤقت على حساب موردون غير مفوترين، نقل المبلغ لحساب المورد عند وصول الفاتورة المصححة، وتأجيل خصم الضريبة لحد ما المستند يبقى سليم.
+الخلاصة: البضاعة تتسجل باستحقاق مؤقت، والفاتورة المصححة بتنقل المبلغ، والضريبة بعد المستند السليم، والرصيد الوسيط بيتفتح ويتقفل كل شهر.</description>
+      <link>https://podcast.itqan-ifrs.com/yawmiya-002.html</link>
+      <guid isPermaLink="false">dy-002</guid>
+      <pubDate>Sat, 26 Dec 2026 10:00:00 +0300</pubDate>
+      <enclosure url="https://podcast.itqan-ifrs.com/audio/yawmiya-002.mp3" length="4870940" type="audio/mpeg"/>
+      <itunes:duration>00:05:04</itunes:duration>
+    </item>
+    <item>
+      <title>يومية المحاسب — كشف المورد مش مطابق: الفرق جه منين؟</title>
+      <description>المشكلة: رصيد المورد في الدفاتر أعلى من كشفه بعشرة آلاف ريال، والإدارة عايزة تفسير قبل الإقفال.
+الحل في خطوات: تصنيف الفرق بين فرق توقيت وفرق حقيقي، الرجوع للمستندات، البحث في الأسباب الخمسة (خصم نقدي، مصاريف نقل، مرتجع، فرق عملة، سداد مزدوج) مع القيد الصح لكل سبب، ثم قواعد الوقاية.
+الخلاصة: الفرق مش اتهام، هو سؤال. صنّف، راجع المستندات، صحّح بقيد واضح، واربط كل حركة بمستند وطابق كل شهر.</description>
+      <link>https://podcast.itqan-ifrs.com/yawmiya-001.html</link>
+      <guid isPermaLink="false">dy-001</guid>
+      <pubDate>Sat, 26 Dec 2026 08:00:00 +0300</pubDate>
+      <enclosure url="https://podcast.itqan-ifrs.com/audio/yawmiya-001.mp3" length="4999671" type="audio/mpeg"/>
+      <itunes:duration>00:05:12</itunes:duration>
+    </item>
   </channel>
 </rss>

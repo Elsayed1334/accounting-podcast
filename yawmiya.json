@@ -11,9 +11,9 @@
    "date": "2026-12-27",
    "dateLabel": "٢٧ ديسمبر ٢٠٢٦",
    "pubDate": "Sun, 27 Dec 2026 06:00:00 +0300",
-   "duration": "5:14",
+   "duration": "٥:١٤",
    "durationHMS": "00:05:14",
-   "durationLabel": "5:14",
+   "durationLabel": "٥:١٤",
    "size": 3764498,
    "voice": "Algieba"
   },
@@ -27,9 +27,9 @@
    "date": "2026-12-26",
    "dateLabel": "٢٦ ديسمبر ٢٠٢٦",
    "pubDate": "Sat, 26 Dec 2026 18:00:00 +0300",
-   "duration": "5:01",
+   "duration": "٥:٠١",
    "durationHMS": "00:05:01",
-   "durationLabel": "5:01",
+   "durationLabel": "٥:٠١",
    "size": 4817859,
    "durationSeconds": 301.04
   },
@@ -43,9 +43,9 @@
    "date": "2026-12-26",
    "dateLabel": "٢٦ ديسمبر ٢٠٢٦",
    "pubDate": "Sat, 26 Dec 2026 16:00:00 +0300",
-   "duration": "5:03",
+   "duration": "٥:٠٣",
    "durationHMS": "00:05:03",
-   "durationLabel": "5:03",
+   "durationLabel": "٥:٠٣",
    "size": 4843355,
    "durationSeconds": 302.64
   },
@@ -59,9 +59,9 @@
    "date": "2026-12-26",
    "dateLabel": "٢٦ ديسمبر ٢٠٢٦",
    "pubDate": "Sat, 26 Dec 2026 14:00:00 +0300",
-   "duration": "5:06",
+   "duration": "٥:٠٦",
    "durationHMS": "00:05:06",
-   "durationLabel": "5:06",
+   "durationLabel": "٥:٠٦",
    "size": 4891420,
    "durationSeconds": 305.64
   },
@@ -74,10 +74,11 @@
    "page": "yawmiya/yawmiya-004.html",
    "date": "2026-12-26",
    "dateLabel": "٢٦ ديسمبر ٢٠٢٦",
-   "duration": "5:35",
+   "duration": "٥:٣٥",
    "durationHMS": "00:05:35",
    "durationSeconds": 335.16,
-   "size": 5363714
+   "size": 5363714,
+   "durationLabel": "٥:٣٥"
   },
   {
    "id": "dy-003",
@@ -89,9 +90,9 @@
    "date": "2026-12-26",
    "dateLabel": "٢٦ ديسمبر ٢٠٢٦",
    "pubDate": "Sat, 26 Dec 2026 12:00:00 +0300",
-   "duration": "5:17",
+   "duration": "٥:١٧",
    "durationHMS": "00:05:17",
-   "durationLabel": "5:17",
+   "durationLabel": "٥:١٧",
    "size": 5068635,
    "durationSeconds": 316.72
   },
@@ -105,9 +106,9 @@
    "date": "2026-12-26",
    "dateLabel": "٢٦ ديسمبر ٢٠٢٦",
    "pubDate": "Sat, 26 Dec 2026 10:00:00 +0300",
-   "duration": "5:04",
+   "duration": "٥:٠٤",
    "durationHMS": "00:05:04",
-   "durationLabel": "5:04",
+   "durationLabel": "٥:٠٤",
    "size": 4870940,
    "durationSeconds": 304.36
   },
@@ -121,9 +122,9 @@
    "date": "2026-12-26",
    "dateLabel": "٢٦ ديسمبر ٢٠٢٦",
    "pubDate": "Sat, 26 Dec 2026 08:00:00 +0300",
-   "duration": "5:12",
+   "duration": "٥:١٢",
    "durationHMS": "00:05:12",
-   "durationLabel": "5:12",
+   "durationLabel": "٥:١٢",
    "size": 4999671,
    "durationSeconds": 312.4
   }

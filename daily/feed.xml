@@ -11,7 +11,57 @@
     <itunes:image href="https://podcast.itqan-ifrs.com/cover-1400-v2.png"/>
     <itunes:category text="Education"/>
     <itunes:explicit>false</itunes:explicit>
-    <lastBuildDate>Fri, 25 Dec 2026 16:00:00 +0300</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 16:00:00 +0300</lastBuildDate>
+    <item>
+      <title>SOCPA اليومي — الوعاء الزكوي: مش صافي الربح</title>
+      <description>الوعاء الزكوي بيتحسب من أصول وخصوم محددة، والحول والأنظمة بيحددوا الالتزام، والفرق بين الزكاة والضريبة جوهري، والتوثيق هو اللي يحمي الإقرار.</description>
+      <link>https://podcast.itqan-ifrs.com/daily/socpa-02.html</link>
+      <guid isPermaLink="false">itqan-daily-socpa-02</guid>
+      <pubDate>Sat, 26 Dec 2026 16:00:00 +0300</pubDate>
+      <enclosure url="https://podcast.itqan-ifrs.com/daily/daily/audio/socpa-02.mp3" length="3345390" type="audio/mpeg"/>
+      <itunes:duration>00:04:39</itunes:duration>
+      <category>إتقان SOCPA</category>
+    </item>
+    <item>
+      <title>IFRS اليومي — IAS 7 قائمة التدفقات النقدية: التصنيف هو الحكاية</title>
+      <description>التصنيف بين تشغيلي واستثماري وتمويلي هو جوهر القائمة، والربح مش النقدية، والتصنيف الغلط بيحسّن الصورة بشكل مضلل.</description>
+      <link>https://podcast.itqan-ifrs.com/daily/ifrs-02.html</link>
+      <guid isPermaLink="false">itqan-daily-ifrs-02</guid>
+      <pubDate>Sat, 26 Dec 2026 14:00:00 +0300</pubDate>
+      <enclosure url="https://podcast.itqan-ifrs.com/daily/daily/audio/ifrs-02.mp3" length="3462000" type="audio/mpeg"/>
+      <itunes:duration>00:04:48</itunes:duration>
+      <category>إتقان IFRS</category>
+    </item>
+    <item>
+      <title>CPA اليومي — التأكيدات واتجاه الاختبار: الوجود مقابل الاكتمال</title>
+      <description>التأكيدات هي أسئلة المراجعة، والاختبار من الدفاتر للخارج يثبت الوجود، ومن الخارج للدفاتر يثبت الاكتمال، وقوة الإجراء بتتدرج.</description>
+      <link>https://podcast.itqan-ifrs.com/daily/cpa-02.html</link>
+      <guid isPermaLink="false">itqan-daily-cpa-02</guid>
+      <pubDate>Sat, 26 Dec 2026 12:00:00 +0300</pubDate>
+      <enclosure url="https://podcast.itqan-ifrs.com/daily/daily/audio/cpa-02.mp3" length="3431907" type="audio/mpeg"/>
+      <itunes:duration>00:04:46</itunes:duration>
+      <category>إتقان CPA</category>
+    </item>
+    <item>
+      <title>CIA اليومي — تقييم المخاطر: الاحتمال والأثر ومصفوفة القرار</title>
+      <description>ترتيب المخاطر بالاحتمال والأثر، والموازنة بين الأهمية والقابلية للاختبار، والتركيز على المخاطر المتبقية، وتحديث المصفوفة وتوثيق كل تقدير بسببه.</description>
+      <link>https://podcast.itqan-ifrs.com/daily/cia-02.html</link>
+      <guid isPermaLink="false">itqan-daily-cia-02</guid>
+      <pubDate>Sat, 26 Dec 2026 10:00:00 +0300</pubDate>
+      <enclosure url="https://podcast.itqan-ifrs.com/daily/daily/audio/cia-02.mp3" length="3356361" type="audio/mpeg"/>
+      <itunes:duration>00:04:40</itunes:duration>
+      <category>إتقان CIA</category>
+    </item>
+    <item>
+      <title>CMA اليومي — تحليل التعادل: الرقم اللي محدش بيحسبه صح</title>
+      <description>نقطة التعادل بتحسب بالتكلفة الثابتة على هامش المساهمة للوحدة، وهامش الأمان بيقيس المسافة بينك وبين الخسارة، وهامش المساهمة هو أداة القرار مش صافي الربح.</description>
+      <link>https://podcast.itqan-ifrs.com/daily/cma-02.html</link>
+      <guid isPermaLink="false">itqan-daily-cma-02</guid>
+      <pubDate>Sat, 26 Dec 2026 08:00:00 +0300</pubDate>
+      <enclosure url="https://podcast.itqan-ifrs.com/daily/daily/audio/cma-02.mp3" length="3271411" type="audio/mpeg"/>
+      <itunes:duration>00:04:33</itunes:duration>
+      <category>إتقان CMA</category>
+    </item>
     <item>
       <title>SOCPA اليومي — الاستحقاق مقابل الأساس النقدي</title>
       <description>نفس الدفعة، ومعالجة مختلفة تماماً. الحلقة بتشرح الفرق بين أساس الاستحقاق والأساس النقدي، بأمثلة على البيع بالأجل والمصروف المستحق والمقدم.</description>

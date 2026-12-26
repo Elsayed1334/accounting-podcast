@@ -11,7 +11,17 @@
     <itunes:image href="https://podcast.itqan-ifrs.com/cover-1400-v2.png"/>
     <itunes:category text="Education"/>
     <itunes:explicit>false</itunes:explicit>
-    <lastBuildDate>Sat, 26 Dec 2026 16:00:00 +0300</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 06:00:00 +0300</lastBuildDate>
+    <item>
+      <title>CFA اليومي — المدة والتحدب: الرقم اللي بيقولك السعر هينزل كام</title>
+      <description>لو العائد ارتفع واحد بالمئة، السعر ينزل كام؟ الحلقة بتفكك المدة من أول معناها: مكولي والمعدلة ومدة المحفظة، والمعادلة اللي بتقدّر تغير السعر، وليه التحدب بيصحح التقدير، والمحركات التلاتة، ومقارنة عملية بين سند بكوبون وسند بدون كوبون، وقيمة النقطة الأساسية، وسبعة أخطاء شائعة.</description>
+      <link>https://podcast.itqan-ifrs.com/daily/cfa-01.html</link>
+      <guid isPermaLink="false">itqan-daily-cfa-01</guid>
+      <pubDate>Sun, 27 Dec 2026 06:00:00 +0300</pubDate>
+      <enclosure url="https://podcast.itqan-ifrs.com/daily/daily/audio/cfa-01.mp3" length="10821948" type="audio/mpeg"/>
+      <itunes:duration>00:15:02</itunes:duration>
+      <category>إتقان CFA</category>
+    </item>
     <item>
       <title>SOCPA اليومي — الوعاء الزكوي: مش صافي الربح</title>
       <description>الوعاء الزكوي بيتحسب من أصول وخصوم محددة، والحول والأنظمة بيحددوا الالتزام، والفرق بين الزكاة والضريبة جوهري، والتوثيق هو اللي يحمي الإقرار.</description>

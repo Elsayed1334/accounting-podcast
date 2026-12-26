@@ -55,7 +55,7 @@ def feed():
     <title>إتقان اليومي — الشهادات</title>
     <link>{SITE}</link>
     <atom:link href="{SITE}feed.xml" rel="self" type="application/rss+xml"/>
-    <description>حلقة قصيرة كل يوم لكل شهادة: CMA و CIA و CPA و IFRS و SOCPA. فكرة واحدة في الحلقة، من محتوى مواقع إتقان.</description>
+    <description>حلقة قصيرة كل يوم لكل شهادة: IFRS و SOCPA و CMA و CIA و CPA و CFA و FMVA. فكرة واحدة في الحلقة، من محتوى مواقع إتقان.</description>
     <language>ar</language>
     <itunes:author>السيد إبراهيم</itunes:author>
     <itunes:owner><itunes:name>إتقان</itunes:name><itunes:email>info@itqan-ifrs.com</itunes:email></itunes:owner>
@@ -80,7 +80,7 @@ def index():
 <html lang="ar" dir="rtl"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>إتقان اليومي — الشهادات</title>
-<meta name="description" content="حلقة قصيرة كل يوم لكل شهادة: CMA و CIA و CPA و IFRS و SOCPA.">
+<meta name="description" content="حلقة قصيرة كل يوم لكل شهادة: IFRS و SOCPA و CMA و CIA و CPA و CFA و FMVA.">
 <link rel="canonical" href="{SITE}">
 <link rel="alternate" type="application/rss+xml" title="إتقان اليومي — الشهادات" href="feed.xml">
 <link rel="stylesheet" href="../style.css?v=14">

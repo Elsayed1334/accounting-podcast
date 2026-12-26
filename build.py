@@ -17,9 +17,11 @@ EPS = DATA["episodes"]
 CERTS = [
     ("ifrs", "IFRS", "إتقان IFRS", "https://itqan-ifrs.com/"),
     ("socpa", "SOCPA", "إتقان SOCPA", "https://zomala.itqan-ifrs.com/"),
-    ("cia", "CIA", "إتقان CIA", "https://cia.itqan-ifrs.com/"),
     ("cma", "CMA", "إتقان CMA", "https://cma.itqan-ifrs.com/"),
+    ("cia", "CIA", "إتقان CIA", "https://cia.itqan-ifrs.com/"),
     ("cpa", "CPA", "إتقان CPA", "https://cpa.itqan-ifrs.com/"),
+    ("cfa", "CFA", "إتقان CFA", "https://cfa.itqan-ifrs.com/"),
+    ("fmva", "FMVA", "إتقان FMVA", "https://cfa.itqan-ifrs.com/"),
 ]
 
 
@@ -36,6 +38,10 @@ def certs_of(e):
         out.append("cma")
     if "cpa" in hay:
         out.append("cpa")
+    if "cfa" in hay or "المحلل المالي" in hay:
+        out.append("cfa")
+    if "fmva" in hay or "النمذجة المالية" in hay or "نمذجة" in hay:
+        out.append("fmva")
     return out
 
 
@@ -222,6 +228,10 @@ EXTRA_JS = """<script>
             '<div class="cert-audio"><audio controls preload="none" src="'+e.audio+'"></audio></div></div>';
         }).join('');
         note.innerHTML='<div class="cert-note">'+head+body+
+          '<a class="btn sm" href="'+info.url+'" target="_blank" rel="noopener">موقع '+info.siteLabel+'</a></div>';
+        note.hidden=false;
+      } else if(k!=='all'&&info){
+        note.innerHTML='<div class="cert-note"><b>'+info.label+':</b> أول حلقة من «'+info.siteLabel+'» هتنزل قريب على البودكاست، وحلقة كل يوم بعد كده.<br>'+
           '<a class="btn sm" href="'+info.url+'" target="_blank" rel="noopener">موقع '+info.siteLabel+'</a></div>';
         note.hidden=false;
       } else { note.innerHTML=''; note.hidden=true; }

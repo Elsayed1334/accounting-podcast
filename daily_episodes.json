@@ -19,6 +19,14 @@
   "socpa": {
    "label": "إتقان SOCPA",
    "site": "https://zomala.itqan-ifrs.com/"
+  },
+  "cfa": {
+   "label": "إتقان CFA",
+   "site": "https://cfa.itqan-ifrs.com/"
+  },
+  "fmva": {
+   "label": "إتقان FMVA",
+   "site": "https://cfa.itqan-ifrs.com/"
   }
  },
  "episodes": [

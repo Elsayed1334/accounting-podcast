@@ -265,6 +265,10 @@ fetch('https://abacus.jasoncameron.dev/hit/elsayed1334/accounting-podcast').then
         note.innerHTML='<div class="cert-note">'+head+body+
           '<a class="btn sm" href="'+info.url+'" target="_blank" rel="noopener">موقع '+info.siteLabel+'</a></div>';
         note.hidden=false;
+      } else if(k!=='all'&&info){
+        note.innerHTML='<div class="cert-note"><b>'+info.label+':</b> أول حلقة من «'+info.siteLabel+'» هتنزل قريب على البودكاست، وحلقة كل يوم بعد كده.<br>'+
+          '<a class="btn sm" href="'+info.url+'" target="_blank" rel="noopener">موقع '+info.siteLabel+'</a></div>';
+        note.hidden=false;
       } else { note.innerHTML=''; note.hidden=true; }
     }
     var card=document.getElementById('epsCard');

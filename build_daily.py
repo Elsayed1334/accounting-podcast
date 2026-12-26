@@ -11,6 +11,10 @@ CERTS = DATA["certs"]
 
 def esc(s): return html.escape(s, quote=True)
 
+def rel(e):
+    a = e["audio"]
+    return a[len("daily/"):] if a.startswith("daily/") else a
+
 def page(e):
     return f"""<!DOCTYPE html>
 <html lang="ar" dir="rtl"><head><meta charset="utf-8">
@@ -25,7 +29,7 @@ def page(e):
 <p><a href="index.html">إتقان اليومي — الشهادات</a> · <a href="{CERTS[e['cert']]['site']}">موقع {esc(CERTS[e['cert']]['label'])}</a></p>
 <h1 style="font-size:1.5rem">{esc(e['title'])}</h1>
 <p style="color:#666">{esc(e['dateLabel'])} · {esc(e['durationLabel'])} دقيقة</p>
-<audio controls preload="metadata" style="width:100%" src="{e['audio']}"></audio>
+<audio controls preload="metadata" style="width:100%" src="{rel(e)}"></audio>
 <p>{esc(e['description'])}</p>
 <p style="color:#666;font-size:.9rem">كلمات مفتاحية: {esc(e['keywords'])}</p>
 </main></body></html>
@@ -70,7 +74,7 @@ def index():
         rows.append(f"""    <li style="margin:14px 0">
       <a href="{e['page']}" style="font-weight:700">{esc(e['title'])}</a>
       <div style="color:#666;font-size:.9rem">{esc(e['dateLabel'])} · {esc(e['durationLabel'])} دقيقة · {esc(CERTS[e['cert']]['label'])}</div>
-      <audio controls preload="none" style="width:100%;margin-top:6px" src="{e['audio']}"></audio>
+      <audio controls preload="none" style="width:100%;margin-top:6px" src="{rel(e)}"></audio>
     </li>""")
     return f"""<!DOCTYPE html>
 <html lang="ar" dir="rtl"><head><meta charset="utf-8">

@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<style id="inline-css-base">
+/* شبكة إتقان — أساس الاستجابة للموبايل (ملف واحد لكل المواقع)
+   سطر واحد في كل موقع. لو حصلت مشكلة في موقع: امسح السطر من عنده بس.
+   لا يغيّر ألوان ولا خطوط الهوية — بس أحجام القراءة، أهداف اللمس، ومنع التمرير الأفقي. */
+
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+
+@media (max-width: 640px) {
+  /* 1) منع التمرير الأفقي */
+  html, body { max-width: 100%; overflow-x: hidden; }
+  body * { min-width: 0; }
+  img, video, iframe, embed, object, svg, canvas { max-width: 100% !important; height: auto; }
+  pre, code { max-width: 100%; overflow-x: auto; }
+
+  /* 2) الجداول: سكرول داخلي بدل ما تفيض الصفحة */
+  table { display: block; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .tbl, .table-wrap, .table-responsive { max-width: 100%; overflow-x: auto; }
+
+  /* 3) حد أدنى للخط: 12px للتفاصيل والشرائح، 15px للمتن */
+  p, li, dd, dt, td, th, blockquote, label, figcaption { font-size: max(15px, 1em) !important; }
+  small, time, cite, figcaption,
+  .small, .meta, .sub, .subtitle, .note, .hint, .date, .time, .tag, .tags, .chip, .chips,
+  .badge, .badges, .pill, .pills, .lvl, .label, .eyebrow, .crumb, .breadcrumb, .foot, footer,
+  .muted, .src, .source, .count, .stat, .stats,
+  [class*="badge"], [class*="tag"], [class*="chip"], [class*="pill"], [class*="meta"], [class*="sub-"],
+  [class*="author"], [class*="freq"], [class*="sat"], [class*="cover"], [class*="mark"], [class*="bcard"],
+  [class*="card-"], .b, .b * {
+    font-size: max(12px, 1em) !important;
+  }
+
+  /* 4) أهداف اللمس 44px */
+  a, button, [role="button"], input, select, textarea,
+  .btn, .btn-sm, .btn-mini, .mini, .icon-btn, .iconbtn, .tab, .chip, .pill, .toggle, .lang, .lang-btn {
+    min-height: 44px !important;
+    min-width: 44px !important;
+  }
+  /* روابط النص جوه الفقرات والقوائم مش أزرار: الارتفاع بس */
+  a:not([class]):not([role]), p a, li a, td a, .txt a, .desc a, .card p a { min-width: 0 !important; }
+
+  /* 5) الهيدرات والأشرطة: تلفّ ولا تفيض */
+  header, .header, .topbar, .top-bar, .site-header, .mihna-top, .hero, .toolbar, nav {
+    max-width: 100%;
+    overflow-x: auto;
+    flex-wrap: wrap;
+  }
+  header > *, .header > *, .topbar > *, .site-header > * { max-width: 100%; }
+
+  /* 6) جولة ٢: حملة النص الصغير المتبقي (عناصر inline بدون كلاس + كلاسات المواقع) */
+  span, b, i, em, strong, small, cite, time, sup, sub, mark, abbr, code, kbd, s, u, q, dfn {
+    font-size: max(12px, 1em) !important;
+  }
+  .tsub, .nen, .lbl, .tpl, .tgroup, .plat, .cur, .brand-sub, .en, .ar, .origlbl,
+  .cnum, .lb, .empty, .themebtn, .langbtn, .no, .offi, .freq, .satname {
+    font-size: max(12px, 1em) !important;
+  }
+
+  /* 7) جولة ٢: أهداف اللمس — الحشو مش تكبير الخط */
+  a, button, [role="button"] { display: inline-flex; align-items: center; justify-content: center; }
+  a:not([class]), a.open, button.langbtn, button.tpl, button.btn, .themebtn {
+    min-height: 44px !important;
+    min-width: 44px !important;
+    padding-block: 8px;
+    padding-inline: 6px;
+  }
+  /* روابط النص جوه المتن: مساحة اللمس من السطر نفسه، مش بلوك ٤٤px */
+  p a, li a, td a, dd a, .prose a, .desc a, .txt a, .card p a, .hero p a {
+    min-height: 0 !important;
+    min-width: 0 !important;
+    padding-block: 0;
+    display: inline;
+  }
+}
+
+/* ===== إعلانات (نسخة نهائية 18 ديسمبر): مقاس الشبكة زي ما هو، متمركز، بدون قص ===== */
+html body .adsx,html body .adsx-slot,html body [data-adsx-slot],html body [class*="ad-slot"],html body [class*="adslot"]{
+  display:block!important;width:auto!important;max-width:100%!important;
+  height:auto!important;min-height:0!important;max-height:none!important;
+  margin:14px auto!important;padding:0!important;overflow:visible!important;
+  border-radius:14px;box-shadow:0 6px 18px rgba(15,42,29,.10);background:transparent;text-align:center;
+}
+html body .adsx iframe,html body .adsx-slot iframe,html body [data-adsx-slot] iframe,html body [class*="ad-slot"] iframe,html body [class*="adslot"] iframe{
+  max-width:100%!important;border:0!important;border-radius:12px!important;display:block!important;margin:0 auto!important;
+}
+html body .adsx img,html body .adsx-slot img,html body [data-adsx-slot] img{max-width:100%!important;height:auto!important;display:block!important;margin:0 auto!important;border-radius:12px!important}
+html body .adsx:empty,html body .adsx-slot:empty,html body [data-adsx-slot]:empty{display:none!important}
+body:has([data-adsx-slot="end-of-main"]) > .adsx[data-adsx-slot="before-main"],
+body:has([data-adsx-slot="end-of-main"]) > .adsx-top{display:none!important}
+#app:has(> .adsx-top),.app:has(> .adsx-top){display:flex!important;flex-direction:column!important}
+#app > .adsx-top,.app > .adsx-top,#app > .adsx[data-adsx-slot="before-main"],.app > .adsx[data-adsx-slot="before-main"]{order:9!important}
+</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الحلقة ٥٤: IFRIC 9 | المشتقات المدمجة: التقييم مرة واحدة، وإمتى يتفتح تاني؟ | محاسبة على القهوة</title>
+<meta name="description" content="عقد فيه بند سعر متغير، أو سند قابل للتحويل: هل المشتق المدمج بيتقيّم كل سنة ولا مرة واحدة؟ الحلقة بتفكك قاعدة تقييم البداية، والحالة الوحيدة اللي بتسمح بإعادة التقييم، وأول تطبيق بيقيّم بتاريخ التعاقد، وإيه اللي اتغير في المعيار الحالي.">
+<link rel="canonical" href="https://podcast.itqan-ifrs.com/episode-054.html">
+<meta property="og:title" content="الحلقة ٥٤: IFRIC 9 | المشتقات المدمجة: التقييم مرة واحدة، وإمتى يتفتح تاني؟ | محاسبة على القهوة">
+<meta property="og:description" content="عقد فيه بند سعر متغير، أو سند قابل للتحويل: هل المشتق المدمج بيتقيّم كل سنة ولا مرة واحدة؟ الحلقة بتفكك قاعدة تقييم البداية، والحالة الوحيدة اللي بتسمح بإعادة التقييم، وأول تطبيق بيقيّم بتاريخ التعاقد، وإيه اللي اتغير في المعيار الحالي.">
+<meta property="og:image" content="https://podcast.itqan-ifrs.com/cover-1400-v2.png">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=2">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=2">
+<link rel="alternate" type="application/rss+xml" title="محاسبة على القهوة — RSS" href="feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;800&family=Noto+Kufi+Arabic:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=14">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-1QWMDDZC1F"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-1QWMDDZC1F');</script>
+<style id="tap44">@media (max-width:640px){button,[role=button],.btn,.chip,.tab,.icon-btn,.iconbtn,.fav,.fav-btn,.qact,.cat-chip,.tag,.l,.q,.mini,.mini-wa,.tool,.tpl,.sw,.ico,.x,.copy,.lang,.lang-btn,.langsw,.cpb,.theme-btn,.prod-store,.link-more,.offer-meta,.btn-sm,.btn.sm,.btn.ghost,.btn.gold,.btn.primary,.btn.s,.on,.rm-b,.rm-x,.pb,.js-copyrss{min-height:44px;display:inline-flex;align-items:center;justify-content:center}button,.icon-btn,.iconbtn,.fav,.fav-btn,.x,.ico,.tool,.sw,.copy,.lang,.lang-btn,.theme-btn,.lang-toggle,.mini,.mini-wa,.qact,.rm-b,.rm-x{min-width:44px}}</style>
+</head>
+<body data-ep="ep054-ifric9">
+
+<header class="top">
+  <div class="head">
+    <img class="site-logo" src="logo-icon-192.png?v=2" alt="محاسبة على القهوة">
+    <div class="h-txt">
+      <h1><a href="index.html" style="color:inherit">محاسبة على القهوة</a></h1>
+      <p>بودكاست عربي مبسط لشرح المحاسبة ومعاييرها — تقديم السيد إبراهيم</p>
+      <div class="listen">
+        <a class="btn sm" href="https://open.spotify.com/show/41HWIZ8Ogdpdv58uLtiSYc" target="_blank" rel="noopener">سبوتيفاي</a>
+        <a class="btn sm" href="https://podcasts.apple.com/podcast/id6845849099" target="_blank" rel="noopener">آبل بودكاست</a>
+        <button class="btn sm js-copyrss" type="button">رابط RSS</button>
+        <details class="rssadd">
+          <summary class="btn sm">أضف للـRSS</summary>
+          <div class="menu" role="menu">
+            <a role="menuitem" href="https://overcast.fm/podcasterinfo?u=https%3A%2F%2Fpodcast.itqan-ifrs.com%2Ffeed.xml" target="_blank" rel="noopener">Overcast</a>
+            <a role="menuitem" href="https://pca.st/itunes/6845849099" target="_blank" rel="noopener">Pocket Casts</a>
+            <a role="menuitem" href="https://podcasts.apple.com/podcast/id6845849099" target="_blank" rel="noopener">Apple Podcasts</a>
+            <a role="menuitem" href="https://open.spotify.com/show/41HWIZ8Ogdpdv58uLtiSYc" target="_blank" rel="noopener">Spotify</a>
+            <button role="menuitem" type="button" class="js-copyrss">انسخ رابط RSS</button>
+          </div>
+        </details>
+        <button class="btn sm js-share" type="button" aria-label="مشاركة البودكاست">مشاركة</button>
+      </div>
+      <div class="plays-line">عدد مرات التشغيل: <b id="plays" dir="ltr">—</b></div>
+      <div class="badges">
+        <span class="badge">مجاني بالكامل</span>
+        <span class="badge">بدون اشتراك</span>
+        <span class="badge">حلقات مركزة</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <div class="card">
+    <div class="card-title">الحلقة ٥٤</div>
+    <div class="hero">
+      <img src="cover-600-v2.jpg" alt="">
+      <div>
+        <h2>IFRIC 9 | المشتقات المدمجة: التقييم مرة واحدة، وإمتى يتفتح تاني؟</h2>
+        <div class="meta">١٥:٣٥ دقيقة · ٢٦ ديسمبر ٢٠٢٦</div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px">
+          <button class="btn solid" data-play="ep054-ifric9">▶ تشغيل</button>
+          <button class="btn" id="shareBtn">مشاركة</button>
+          <a class="btn" href="audio/ep054-ifric9.mp3" download>تحميل MP3</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">وصف الحلقة</div>
+    <p class="lead">عقد فيه بند سعر متغير، أو سند قابل للتحويل: هل المشتق المدمج بيتقيّم كل سنة ولا مرة واحدة؟ الحلقة بتفكك قاعدة تقييم البداية، والحالة الوحيدة اللي بتسمح بإعادة التقييم، وأول تطبيق بيقيّم بتاريخ التعاقد، وإيه اللي اتغير في المعيار الحالي.</p>
+    <ul class="list-plain"><li>المشتق المدمج بند جوه عقد بيخلي جزء من التدفقات يتغير زي مشتق مستقل، والتحليل بيتحدد بتلات شروط: مش وثيق الصلة، ولو مستقل كان مشتق، والعقد كله مش مقاس بالقيمة العادلة.</li><li>التقييم بيتاخد مرة واحدة في تاريخ ما الكيان يدخل في العقد، وإعادة التقييم ممنوعة إلا لو الشروط اتغيرت بشكل بيعدل جوهريًا التدفقات النقدية.</li><li>تحرك السوق مش تغيير في الشروط: إعادة قياس المشتق المفصول شيء، وإعادة تقييم قرار الفصل شيء تاني.</li><li>أول تطبيق بيقيّم على أساس ظروف تاريخ التعاقد مش تاريخ التحول، والتفسير اتسحب ومتطلباته عايشة في المعيار الحالي.</li><li>المعيار الحالي لغى الفصل للأصل المالي الداخل في نطاقه، لكن الفصل لسه شغال لعقود الأساس غير المالي زي الإيجارات والتوريد.</li></ul>
+    <div class="tags" style="margin-top:12px"><span class="tag">IFRIC 9</span><span class="tag">المشتقات المدمجة</span><span class="tag">الأدوات المالية</span></div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">تنقل</div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap">
+      <a class="btn" href="index.html">كل الحلقات</a>
+      <a class="btn" href="episode-053.html">→ الحلقة السابقة</a>
+    </div>
+  </div>
+
+</div>
+<script src="player.js?v=22"></script>
+<script>
+document.querySelectorAll('.copy').forEach(function(b){
+  b.onclick=function(){
+    navigator.clipboard.writeText(b.getAttribute('data-v')).then(function(){var t=b.textContent;b.textContent='تم ✓';setTimeout(function(){b.textContent=t;},1200);});
+  };
+});
+Array.prototype.forEach.call(document.querySelectorAll('.js-copyrss'),function(b){
+  b.addEventListener('click',function(){
+    var u=location.origin+location.pathname.replace(/index\.html$/,'').replace(/episode-[0-9]+\.html$/,'')+'feed.xml';
+    var old=b.textContent, back;
+    function toast(){b.textContent='تم نسخ الرابط ✓';clearTimeout(back);back=setTimeout(function(){b.textContent=old;},1800);}
+    function manual(){
+      var h=document.querySelector('.feed-hint');
+      if(h)h.innerHTML='انسخ الرابط يدويًا: <span dir="ltr" style="color:var(--gold);word-break:break-all">'+u+'</span>';
+    }
+    toast();
+    function legacy(){
+      try{
+        var ta=document.createElement('textarea');ta.value=u;ta.setAttribute('readonly','');
+        ta.style.position='fixed';ta.style.top='-1000px';document.body.appendChild(ta);
+        ta.select();ta.setSelectionRange(0,99999);
+        var done=document.execCommand('copy');document.body.removeChild(ta);
+        if(!done)manual();
+      }catch(e){manual();}
+    }
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(u).catch(legacy);}else{legacy();}
+  });
+});
+var sh=document.getElementById('shareBtn');
+if(sh)sh.onclick=function(){
+  var d={title:document.title,text:'بودكاست محاسبة على القهوة — السيد إبراهيم',url:location.href};
+  if(navigator.share)navigator.share(d).catch(function(){});else navigator.clipboard.writeText(location.href);
+};
+fetch('https://abacus.jasoncameron.dev/hit/elsayed1334/accounting-podcast').then(function(r){return r.json();}).then(function(d){
+  var v=(d&&(d.value||d.count))||null; var el=document.getElementById('visits'); if(v&&el)el.textContent=v.toLocaleString('en-US');
+}).catch(function(){});
+</script>
+<script>
+/* مشاركة + أقسام الشهادات + يومية المحاسب */
+(function(){
+  Array.prototype.forEach.call(document.querySelectorAll('.js-share'),function(b){
+    b.addEventListener('click',function(){
+      var d={title:document.title,text:'بودكاست محاسبة على القهوة — السيد إبراهيم',url:location.href};
+      if(navigator.share){navigator.share(d).catch(function(){});return;}
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(location.href).then(function(){
+          var o=b.textContent;b.textContent='تم نسخ الرابط ✓';setTimeout(function(){b.textContent=o;},1600);
+        }).catch(function(){});
+      }
+    });
+  });
+  var rows=[].slice.call(document.querySelectorAll('.ep[data-ep-row]'));
+  var titleEl=document.getElementById('epsTitle');
+  var baseTitle=titleEl?titleEl.textContent:'';
+  var note=document.getElementById('certNote');
+  var btns=[].slice.call(document.querySelectorAll('.cert-btn'));
+  var INFO=window.CERT_INFO||{};
+  function apply(k){
+    var n=0;
+    rows.forEach(function(r){
+      var list=(r.getAttribute('data-cert')||'').split(/\s+/);
+      var ok=(k==='all')||list.indexOf(k)>-1;
+      r.style.display=ok?'':'none';
+      if(ok)n++;
+    });
+    btns.forEach(function(b){
+      var on=b.getAttribute('data-cert')===k;
+      b.setAttribute('aria-pressed',on?'true':'false');
+      if(on){b.classList.add('on');}else{b.classList.remove('on');}
+    });
+    if(titleEl){titleEl.textContent=(k==='all')?baseTitle:('حلقات '+k.toUpperCase()+' ('+n+')');}
+    if(note){
+      var info=INFO[k];
+      if(k!=='all'&&info&&n===0&&info.daily){
+        note.innerHTML='<div class="cert-note"><b>'+info.label+':</b> لسه مفيش حلقات '+info.label+' على البودكاست. حلقة اليوم من «'+info.siteLabel+'»:<br>'+
+          '<a href="'+info.daily.page+'">'+info.daily.title+'</a>'+
+          '<div class="cert-audio"><audio controls preload="none" src="'+info.daily.audio+'"></audio></div>'+
+          '<a class="btn sm" href="'+info.url+'" target="_blank" rel="noopener">موقع '+info.siteLabel+'</a></div>';
+        note.hidden=false;
+      } else { note.innerHTML=''; note.hidden=true; }
+    }
+    var card=document.getElementById('epsCard');
+    if(card){
+      var empty=(k!=='all'&&n===0);
+      card.style.display=empty?'none':'';
+      var target=empty?document.getElementById('certsCard'):card;
+      if(k!=='all'&&target&&target.scrollIntoView){target.scrollIntoView({behavior:'smooth',block:'start'});}
+    }
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){apply(b.getAttribute('data-cert'));});});
+
+  var box=document.getElementById('yawmiyaList');
+  if(box){
+    function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c];});}
+    function fix(u){u=String(u||'');if(!u){return '';}if(/^https?:/i.test(u)){return u;}return '/'+u.replace(/^\.?\//,'');}
+    fetch('yawmiya.json',{cache:'no-store'}).then(function(r){return r.ok?r.json():null;}).then(function(d){
+      var eps=d&&(Array.isArray(d)?d:(d.episodes||[]));
+      if(!eps||!eps.length){return;}
+      eps=eps.slice().sort(function(a,b){return String(b.date||'').localeCompare(String(a.date||''));});
+      box.innerHTML=eps.slice(0,6).map(function(e){
+        return '<div class="y-ep"><div class="y-h"><b>'+esc(e.title)+'</b><span class="y-m">'+esc(e.dateLabel||e.date||'')+((e.durationLabel||e.duration)?' · '+esc(e.durationLabel||e.duration):'')+'</span></div>'+
+          '<audio controls preload="none" src="'+esc(fix(e.audio))+'"></audio>'+
+          (e.page?'<a class="y-l" href="'+esc(fix(e.page))+'">تفاصيل الحلقة</a>':'')+'</div>';
+      }).join('');
+    }).catch(function(){});
+  }
+})();
+</script>
+<!--itqan-net-footer--><nav class="itqan-net" aria-label="مواقع شبكة إتقان" style="margin:28px 0 0;padding:16px 12px;border-top:1px solid rgba(128,128,128,.35);display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:center;align-items:center;font-size:13px;line-height:1.9;text-align:center"><a href="https://sites.itqan-ifrs.com/" style="display:inline-block;width:50%;box-sizing:border-box;padding:10px 12px;border:1px solid rgba(128,128,128,.35);border-radius:10px;color:inherit;text-decoration:none;font-weight:700;text-align:center">مواقع شبكة إتقان</a></nav>
+<script src="https://elsayed1334.github.io/ads/ads.js" defer></script>
+</body>
+</html>

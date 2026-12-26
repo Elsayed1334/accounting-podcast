@@ -47,16 +47,24 @@ def cert_counts():
     return c
 
 
-def daily_by_cert():
+def daily_list_by_cert():
+    """كل حلقات السلسلة اليومية لكل شهادة، الأحدث الأول."""
     p = os.path.join(HERE, "daily_episodes.json")
     out = {}
     try:
         d = json.load(open(p, encoding="utf-8"))
     except Exception:
         return out
-    for e in d.get("episodes", []):
-        out.setdefault(e["cert"], e)
+    eps = sorted(d.get("episodes", []), key=lambda e: str(e.get("pubDate", "")))
+    for e in eps:
+        out.setdefault(e["cert"], []).append(e)
+    for k in out:
+        out[k].reverse()
     return out
+
+
+def daily_by_cert():
+    return {k: v[0] for k, v in daily_list_by_cert().items() if v}
 
 HEAD = """<!DOCTYPE html>
 <html lang="ar" dir="rtl">
@@ -204,10 +212,16 @@ EXTRA_JS = """<script>
     if(titleEl){titleEl.textContent=(k==='all')?baseTitle:('حلقات '+k.toUpperCase()+' ('+n+')');}
     if(note){
       var info=INFO[k];
-      if(k!=='all'&&info&&n===0&&info.daily){
-        note.innerHTML='<div class="cert-note"><b>'+info.label+':</b> لسه مفيش حلقات '+info.label+' على البودكاست. حلقة اليوم من «'+info.siteLabel+'»:<br>'+
-          '<a href="'+info.daily.page+'">'+info.daily.title+'</a>'+
-          '<div class="cert-audio"><audio controls preload="none" src="'+info.daily.audio+'"></audio></div>'+
+      if(k!=='all'&&info&&info.episodes&&info.episodes.length){
+        var head=(n===0)
+          ? '<b>'+info.label+':</b> حلقات السلسلة اليومية — «'+info.siteLabel+'»<br>'
+          : '<b>'+info.label+':</b> حلقات السلسلة اليومية — «'+info.siteLabel+'»<br>';
+        var body=info.episodes.map(function(e){
+          return '<div class="cert-ep"><a href="'+e.page+'">'+e.title+'</a>'+
+            '<div class="cert-meta">'+(e.date?e.date+' · ':'')+(e.duration||'')+'</div>'+
+            '<div class="cert-audio"><audio controls preload="none" src="'+e.audio+'"></audio></div></div>';
+        }).join('');
+        note.innerHTML='<div class="cert-note">'+head+body+
           '<a class="btn sm" href="'+info.url+'" target="_blank" rel="noopener">موقع '+info.siteLabel+'</a></div>';
         note.hidden=false;
       } else { note.innerHTML=''; note.hidden=true; }
@@ -268,16 +282,22 @@ def build_index():
     rows = "".join(ep_row(e) for e in reversed(EPS))
     cc = cert_counts()
     dd = daily_by_cert()
+    dls = daily_list_by_cert()
+    def total(k):
+        return cc[k] + len(dls.get(k, []))
     cert_btns = "".join(
-        f'<button class="cert-btn" type="button" data-cert="{k}" aria-pressed="false">{lbl} <span class="cnt">{cc[k]}</span></button>'
+        f'<button class="cert-btn" type="button" data-cert="{k}" aria-pressed="false">{lbl} <span class="cnt">{total(k)}</span></button>'
         for k, lbl, _s, _u in CERTS)
     info = {}
     for k, lbl, site_label, url in CERTS:
         d = dd.get(k)
-        info[k] = {"label": lbl, "siteLabel": site_label, "url": url, "count": cc[k],
-                   "daily": ({"title": d["title"], "audio": "/" + d["audio"].lstrip("/"),
-                              "page": "daily/" + d["page"], "duration": d["durationLabel"]}
-                             if d else None)}
+        lst = []
+        for e in dls.get(k, []):
+            lst.append({"title": e["title"], "audio": "/" + e["audio"].lstrip("/"),
+                        "page": "daily/" + e["page"], "duration": e["durationLabel"],
+                        "date": e.get("dateLabel", "")})
+        info[k] = {"label": lbl, "siteLabel": site_label, "url": url, "count": total(k),
+                   "daily": lst[0] if lst else None, "episodes": lst}
     cert_info = json.dumps(info, ensure_ascii=False)
     body = head("محاسبة على القهوة — بودكاست محاسبة بالعربي",
                 POD["description"], ep=latest["id"])

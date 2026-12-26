@@ -216,3 +216,8 @@ footer.site{text-align:center;color:var(--dim);font-size:12.5px;padding:10px 0 0
   font:inherit;font-size:13px;padding:8px 10px;border-radius:8px;text-decoration:none;cursor:pointer;
 }
 .rssadd .menu a:hover,.rssadd .menu button:hover{background:rgba(201,162,39,.2)}
+
+/* قائمة حلقات السلسلة اليومية داخل قسم الشهادة */
+.cert-ep{margin:10px 0;padding:10px 0;border-top:1px solid rgba(201,162,39,.25)}
+.cert-ep:first-of-type{border-top:0}
+.cert-meta{font-size:12px;color:var(--dim);margin:2px 0 4px}

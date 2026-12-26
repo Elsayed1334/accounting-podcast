@@ -253,10 +253,16 @@ fetch('https://abacus.jasoncameron.dev/hit/elsayed1334/accounting-podcast').then
     if(titleEl){titleEl.textContent=(k==='all')?baseTitle:('حلقات '+k.toUpperCase()+' ('+n+')');}
     if(note){
       var info=INFO[k];
-      if(k!=='all'&&info&&n===0&&info.daily){
-        note.innerHTML='<div class="cert-note"><b>'+info.label+':</b> لسه مفيش حلقات '+info.label+' على البودكاست. حلقة اليوم من «'+info.siteLabel+'»:<br>'+
-          '<a href="'+info.daily.page+'">'+info.daily.title+'</a>'+
-          '<div class="cert-audio"><audio controls preload="none" src="'+info.daily.audio+'"></audio></div>'+
+      if(k!=='all'&&info&&info.episodes&&info.episodes.length){
+        var head=(n===0)
+          ? '<b>'+info.label+':</b> حلقات السلسلة اليومية — «'+info.siteLabel+'»<br>'
+          : '<b>'+info.label+':</b> حلقات السلسلة اليومية — «'+info.siteLabel+'»<br>';
+        var body=info.episodes.map(function(e){
+          return '<div class="cert-ep"><a href="'+e.page+'">'+e.title+'</a>'+
+            '<div class="cert-meta">'+(e.date?e.date+' · ':'')+(e.duration||'')+'</div>'+
+            '<div class="cert-audio"><audio controls preload="none" src="'+e.audio+'"></audio></div></div>';
+        }).join('');
+        note.innerHTML='<div class="cert-note">'+head+body+
           '<a class="btn sm" href="'+info.url+'" target="_blank" rel="noopener">موقع '+info.siteLabel+'</a></div>';
         note.hidden=false;
       } else { note.innerHTML=''; note.hidden=true; }

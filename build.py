@@ -22,6 +22,7 @@ CERTS = [
     ("cpa", "CPA", "إتقان CPA", "https://cpa.itqan-ifrs.com/"),
     ("cfa", "CFA", "إتقان CFA", "https://cfa.itqan-ifrs.com/"),
     ("fmva", "FMVA", "إتقان FMVA", "https://cfa.itqan-ifrs.com/"),
+    ("esaa", "ESAA", "إتقان ESAA", "https://esaa.itqan-ifrs.com/"),
 ]
 
 
@@ -42,6 +43,8 @@ def certs_of(e):
         out.append("cfa")
     if "fmva" in hay or "النمذجة المالية" in hay or "نمذجة" in hay:
         out.append("fmva")
+    if "esaa" in hay or "الجمعية المصرية" in hay:
+        out.append("esaa")
     return out
 
 

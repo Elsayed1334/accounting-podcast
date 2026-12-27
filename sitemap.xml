@@ -2,7 +2,139 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://podcast.itqan-ifrs.com/</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.itqan-ifrs.com/services.html</loc>
     <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.itqan-ifrs.com/daily/</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.itqan-ifrs.com/yawmiya/</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.itqan-ifrs.com/episode-001.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.itqan-ifrs.com/episode-002.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.itqan-ifrs.com/episode-003.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.itqan-ifrs.com/episode-004.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.itqan-ifrs.com/episode-005.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.itqan-ifrs.com/episode-006.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.itqan-ifrs.com/episode-007.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.itqan-ifrs.com/episode-008.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.itqan-ifrs.com/episode-009.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.itqan-ifrs.com/episode-010.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.itqan-ifrs.com/episode-011.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.itqan-ifrs.com/episode-012.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.itqan-ifrs.com/episode-013.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.itqan-ifrs.com/episode-014.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.itqan-ifrs.com/episode-015.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.itqan-ifrs.com/episode-016.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.itqan-ifrs.com/episode-017.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.itqan-ifrs.com/episode-018.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.itqan-ifrs.com/episode-019.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.itqan-ifrs.com/episode-020.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.itqan-ifrs.com/episode-021.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.itqan-ifrs.com/episode-022.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.itqan-ifrs.com/episode-023.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.itqan-ifrs.com/episode-024.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.itqan-ifrs.com/episode-025.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.itqan-ifrs.com/episode-026.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.itqan-ifrs.com/episode-027.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.itqan-ifrs.com/episode-028.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.itqan-ifrs.com/episode-029.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.itqan-ifrs.com/episode-030.html</loc>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://podcast.itqan-ifrs.com/episode-031.html</loc>
@@ -25,77 +157,37 @@
     <lastmod>2026-12-16</lastmod>
   </url>
   <url>
-    <loc>https://podcast.itqan-ifrs.com/index.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <loc>https://podcast.itqan-ifrs.com/episode-036.html</loc>
+    <lastmod>2026-12-16</lastmod>
   </url>
-  <url><loc>https://podcast.itqan-ifrs.com/episode-001.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://podcast.itqan-ifrs.com/episode-002.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://podcast.itqan-ifrs.com/episode-003.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://podcast.itqan-ifrs.com/episode-004.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://podcast.itqan-ifrs.com/episode-005.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://podcast.itqan-ifrs.com/episode-006.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://podcast.itqan-ifrs.com/episode-007.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://podcast.itqan-ifrs.com/episode-008.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://podcast.itqan-ifrs.com/episode-009.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://podcast.itqan-ifrs.com/episode-010.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://podcast.itqan-ifrs.com/episode-011.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://podcast.itqan-ifrs.com/episode-012.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://podcast.itqan-ifrs.com/episode-013.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://podcast.itqan-ifrs.com/episode-014.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://podcast.itqan-ifrs.com/episode-015.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://podcast.itqan-ifrs.com/episode-016.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://podcast.itqan-ifrs.com/episode-017.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://podcast.itqan-ifrs.com/episode-018.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://podcast.itqan-ifrs.com/episode-019.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://podcast.itqan-ifrs.com/episode-020.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://podcast.itqan-ifrs.com/episode-021.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://podcast.itqan-ifrs.com/episode-022.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://podcast.itqan-ifrs.com/episode-023.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://podcast.itqan-ifrs.com/episode-024.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://podcast.itqan-ifrs.com/episode-025.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://podcast.itqan-ifrs.com/episode-026.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://podcast.itqan-ifrs.com/episode-027.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://podcast.itqan-ifrs.com/episode-028.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://podcast.itqan-ifrs.com/episode-029.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://podcast.itqan-ifrs.com/episode-030.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://podcast.itqan-ifrs.com/episode-036.html</loc><lastmod>2026-12-16</lastmod></url>
-
   <url>
     <loc>https://podcast.itqan-ifrs.com/episode-037.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
-
   <url>
     <loc>https://podcast.itqan-ifrs.com/episode-038.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
-
   <url>
     <loc>https://podcast.itqan-ifrs.com/episode-039.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
-  <url><loc>https://podcast.itqan-ifrs.com/services.html</loc><lastmod>2026-12-14</lastmod></url>
-
   <url>
     <loc>https://podcast.itqan-ifrs.com/episode-040.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
-
   <url>
     <loc>https://podcast.itqan-ifrs.com/episode-041.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
-
   <url>
     <loc>https://podcast.itqan-ifrs.com/episode-042.html</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
-
   <url>
     <loc>https://podcast.itqan-ifrs.com/episode-043.html</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
-
   <url>
     <loc>https://podcast.itqan-ifrs.com/episode-044.html</loc>
     <lastmod>2026-12-20</lastmod>
@@ -135,5 +227,105 @@
   <url>
     <loc>https://podcast.itqan-ifrs.com/episode-053.html</loc>
     <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.itqan-ifrs.com/episode-054.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.itqan-ifrs.com/episode-055.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.itqan-ifrs.com/daily/cma-01.html</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.itqan-ifrs.com/daily/cia-01.html</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.itqan-ifrs.com/daily/cpa-01.html</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.itqan-ifrs.com/daily/ifrs-01.html</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.itqan-ifrs.com/daily/socpa-01.html</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.itqan-ifrs.com/daily/cma-02.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.itqan-ifrs.com/daily/cia-02.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.itqan-ifrs.com/daily/cpa-02.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.itqan-ifrs.com/daily/ifrs-02.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.itqan-ifrs.com/daily/socpa-02.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.itqan-ifrs.com/daily/cfa-01.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.itqan-ifrs.com/daily/fmva-01.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.itqan-ifrs.com/daily/esaa-01.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.itqan-ifrs.com/daily/cia-03.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.itqan-ifrs.com/daily/cpa-03.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.itqan-ifrs.com/yawmiya/yawmiya-008.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.itqan-ifrs.com/yawmiya/yawmiya-007.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.itqan-ifrs.com/yawmiya/yawmiya-006.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.itqan-ifrs.com/yawmiya/yawmiya-005.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.itqan-ifrs.com/yawmiya/yawmiya-004.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.itqan-ifrs.com/yawmiya/yawmiya-003.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.itqan-ifrs.com/yawmiya/yawmiya-002.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.itqan-ifrs.com/yawmiya/yawmiya-001.html</loc>
+    <lastmod>2026-12-26</lastmod>
   </url>
 </urlset>

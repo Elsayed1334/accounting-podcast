@@ -11,7 +11,17 @@
     <itunes:image href="https://podcast.itqan-ifrs.com/cover-1400-v2.png"/>
     <itunes:category text="Education"/>
     <itunes:explicit>false</itunes:explicit>
-    <lastBuildDate>Sun, 27 Dec 2026 08:00:00 +0300</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 10:00:00 +0300</lastBuildDate>
+    <item>
+      <title>ESAA اليومي — شهادة الجمعية المصرية: إيه هي، وإزاي تذاكرها صح</title>
+      <description>حلقة تأسيسية: الشهادة مستويين وخمس مواد في كل مستوى، والفرق بينها وبين الشهادات الدولية إن محتواها محلي، وجولة في مواد المستوى المتوسط الخمس، والفرق بين المتوسط والنهائي، وطريقة المذاكرة الصح، وخطة عشر أسابيع، وخمسة أخطاء بتضيع الوقت.</description>
+      <link>https://podcast.itqan-ifrs.com/daily/esaa-01.html</link>
+      <guid isPermaLink="false">itqan-daily-esaa-01</guid>
+      <pubDate>Sun, 27 Dec 2026 10:00:00 +0300</pubDate>
+      <enclosure url="https://podcast.itqan-ifrs.com/daily/daily/audio/esaa-01.mp3" length="10575248" type="audio/mpeg"/>
+      <itunes:duration>00:14:41</itunes:duration>
+      <category>إتقان ESAA</category>
+    </item>
     <item>
       <title>FMVA اليومي — الموديل المالي: التلات قوائم اللي لازم يتحركوا مع بعض</title>
       <description>من الافتراضات للقيمة النهائية: إزاي تبني موديل التلات قوائم بالترتيب الصح، وليه أي حركة في قائمة لازم تظهر في التانية، وإزاي تطلع التدفق النقدي الحر وتخصمه، وإيه اللي بيحسم القيمة النهائية، وحالة صغيرة بالأرقام، وتمانية أخطاء بترفض الموديل في المراجعة.</description>

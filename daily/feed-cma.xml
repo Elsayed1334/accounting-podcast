@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>إتقان CMA — الحلقة اليومية</title>
+    <link>https://podcast.itqan-ifrs.com/daily/</link>
+    <atom:link href="https://podcast.itqan-ifrs.com/daily/feed-cma.xml" rel="self" type="application/rss+xml"/>
+    <description>حلقة كل يوم في إتقان CMA: شرح كامل لموضوع واحد من مواضيع الموقع، بالعربي وبصوت واحد. السلسلة دي مستقلة عن باقي الشهادات.</description>
+    <language>ar</language>
+    <itunes:author>السيد إبراهيم</itunes:author>
+    <itunes:owner><itunes:name>إتقان</itunes:name><itunes:email>info@itqan-ifrs.com</itunes:email></itunes:owner>
+    <itunes:image href="https://podcast.itqan-ifrs.com/cover-1400-v2.png"/>
+    <itunes:category text="Education"/>
+    <itunes:explicit>false</itunes:explicit>
+    <lastBuildDate>Sat, 26 Dec 2026 08:00:00 +0300</lastBuildDate>
+    <item>
+      <title>CMA اليومي — تحليل التعادل: الرقم اللي محدش بيحسبه صح</title>
+      <description>نقطة التعادل بتحسب بالتكلفة الثابتة على هامش المساهمة للوحدة، وهامش الأمان بيقيس المسافة بينك وبين الخسارة، وهامش المساهمة هو أداة القرار مش صافي الربح.</description>
+      <link>https://podcast.itqan-ifrs.com/daily/cma-02.html</link>
+      <guid isPermaLink="false">itqan-daily-cma-02</guid>
+      <pubDate>Sat, 26 Dec 2026 08:00:00 +0300</pubDate>
+      <enclosure url="https://podcast.itqan-ifrs.com/daily/daily/audio/cma-02.mp3" length="3513409" type="audio/mpeg"/>
+      <itunes:duration>00:04:53</itunes:duration>
+      <category>إتقان CMA</category>
+    </item>
+    <item>
+      <title>CMA اليومي — الموازنة المرنة: ليه الموازنة الثابتة بتكدب لما الحجم يتغير</title>
+      <description>ليه الفرق بين الفعلي والموازنة مش دايماً سوء إدارة؟ الحلقة بتفصل فرق الحجم عن فرق الأداء باستخدام الموازنة المرنة، بمثال رقمي كامل.</description>
+      <link>https://podcast.itqan-ifrs.com/daily/cma-01.html</link>
+      <guid isPermaLink="false">itqan-daily-cma-01</guid>
+      <pubDate>Fri, 25 Dec 2026 08:00:00 +0300</pubDate>
+      <enclosure url="https://podcast.itqan-ifrs.com/daily/daily/audio/cma-01.mp3" length="3109717" type="audio/mpeg"/>
+      <itunes:duration>00:04:19</itunes:duration>
+      <category>إتقان CMA</category>
+    </item>
+  </channel>
+</rss>

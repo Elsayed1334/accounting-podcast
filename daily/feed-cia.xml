@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>إتقان CIA — الحلقة اليومية</title>
+    <link>https://podcast.itqan-ifrs.com/daily/</link>
+    <atom:link href="https://podcast.itqan-ifrs.com/daily/feed-cia.xml" rel="self" type="application/rss+xml"/>
+    <description>حلقة كل يوم في إتقان CIA: شرح كامل لموضوع واحد من مواضيع الموقع، بالعربي وبصوت واحد. السلسلة دي مستقلة عن باقي الشهادات.</description>
+    <language>ar</language>
+    <itunes:author>السيد إبراهيم</itunes:author>
+    <itunes:owner><itunes:name>إتقان</itunes:name><itunes:email>info@itqan-ifrs.com</itunes:email></itunes:owner>
+    <itunes:image href="https://podcast.itqan-ifrs.com/cover-1400-v2.png"/>
+    <itunes:category text="Education"/>
+    <itunes:explicit>false</itunes:explicit>
+    <lastBuildDate>Sun, 27 Dec 2026 12:00:00 +0300</lastBuildDate>
+    <item>
+      <title>CIA اليومي — الاستقلالية والموضوعية: الفرق اللي بيتسأل عنه دايمًا ونموذج الخطوط التلاتة</title>
+      <description>المراجع الداخلي بيكتب ملاحظة، فبيتطلب تعديل الصياغة، وبعدها بيتقفل عليه فرع، وبعدها ميزانيته بتتقل. الحلقة بتفكك الاستقلالية التنظيمية والموضوعية الفردية، وخط التقرير الوظيفي والموارد الكافية، ونموذج الخطوط التلاتة وإزاي بيمنع المراجعة الداخلية إنها تنتقل للخط الأول أو التاني، والضمانات الموثقة والتصعيد، وحالتين عمليتين.</description>
+      <link>https://podcast.itqan-ifrs.com/daily/cia-03.html</link>
+      <guid isPermaLink="false">itqan-daily-cia-03</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 +0300</pubDate>
+      <enclosure url="https://podcast.itqan-ifrs.com/daily/daily/audio/cia-03.mp3" length="11110340" type="audio/mpeg"/>
+      <itunes:duration>00:15:26</itunes:duration>
+      <category>إتقان CIA</category>
+    </item>
+    <item>
+      <title>CIA اليومي — تقييم المخاطر: الاحتمال والأثر ومصفوفة القرار</title>
+      <description>ترتيب المخاطر بالاحتمال والأثر، والموازنة بين الأهمية والقابلية للاختبار، والتركيز على المخاطر المتبقية، وتحديث المصفوفة وتوثيق كل تقدير بسببه.</description>
+      <link>https://podcast.itqan-ifrs.com/daily/cia-02.html</link>
+      <guid isPermaLink="false">itqan-daily-cia-02</guid>
+      <pubDate>Sat, 26 Dec 2026 10:00:00 +0300</pubDate>
+      <enclosure url="https://podcast.itqan-ifrs.com/daily/daily/audio/cia-02.mp3" length="3330970" type="audio/mpeg"/>
+      <itunes:duration>00:04:38</itunes:duration>
+      <category>إتقان CIA</category>
+    </item>
+    <item>
+      <title>CIA اليومي — مثلث الاحتيال: الضغط والفرصة والتبرير</title>
+      <description>الاحتيال مش بيحصل في فراغ. الحلقة بتشرح العناصر التلاتة لمثلث الاحتيال، وليه الرقابة الداخلية بتشتغل على الفرصة تحديداً، ودور الشك المهني والتصعيد.</description>
+      <link>https://podcast.itqan-ifrs.com/daily/cia-01.html</link>
+      <guid isPermaLink="false">itqan-daily-cia-01</guid>
+      <pubDate>Fri, 25 Dec 2026 10:00:00 +0300</pubDate>
+      <enclosure url="https://podcast.itqan-ifrs.com/daily/daily/audio/cia-01.mp3" length="2962386" type="audio/mpeg"/>
+      <itunes:duration>00:04:07</itunes:duration>
+      <category>إتقان CIA</category>
+    </item>
+  </channel>
+</rss>

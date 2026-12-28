@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>إتقان CFA — الحلقة اليومية</title>
+    <link>https://podcast.itqan-ifrs.com/daily/</link>
+    <atom:link href="https://podcast.itqan-ifrs.com/daily/feed-cfa.xml" rel="self" type="application/rss+xml"/>
+    <description>حلقة كل يوم في إتقان CFA: شرح كامل لموضوع واحد من مواضيع الموقع، بالعربي وبصوت واحد. السلسلة دي مستقلة عن باقي الشهادات.</description>
+    <language>ar</language>
+    <itunes:author>السيد إبراهيم</itunes:author>
+    <itunes:owner><itunes:name>إتقان</itunes:name><itunes:email>info@itqan-ifrs.com</itunes:email></itunes:owner>
+    <itunes:image href="https://podcast.itqan-ifrs.com/cover-1400-v2.png"/>
+    <itunes:category text="Education"/>
+    <itunes:explicit>false</itunes:explicit>
+    <lastBuildDate>Sun, 27 Dec 2026 06:00:00 +0300</lastBuildDate>
+    <item>
+      <title>CFA اليومي — المدة والتحدب: الرقم اللي بيقولك السعر هينزل كام</title>
+      <description>لو العائد ارتفع واحد بالمئة، السعر ينزل كام؟ الحلقة بتفكك المدة من أول معناها: مكولي والمعدلة ومدة المحفظة، والمعادلة اللي بتقدّر تغير السعر، وليه التحدب بيصحح التقدير، والمحركات التلاتة، ومقارنة عملية بين سند بكوبون وسند بدون كوبون، وقيمة النقطة الأساسية، وسبعة أخطاء شائعة.</description>
+      <link>https://podcast.itqan-ifrs.com/daily/cfa-01.html</link>
+      <guid isPermaLink="false">itqan-daily-cfa-01</guid>
+      <pubDate>Sun, 27 Dec 2026 06:00:00 +0300</pubDate>
+      <enclosure url="https://podcast.itqan-ifrs.com/daily/daily/audio/cfa-01.mp3" length="10821948" type="audio/mpeg"/>
+      <itunes:duration>00:15:02</itunes:duration>
+      <category>إتقان CFA</category>
+    </item>
+    <item>
+      <title>CFA اليومي — التقييم بالخصم: النمو الثابت والنمو المستدام والقيمة النهائية</title>
+      <description>قيمة السهم هي القيمة الحالية للتوزيعات المتوقعة، والنماذج بتختلف في شكل التوقع مش في المبدأ. الحلقة بتفكك نموذج النمو الثابت ومدخلاته التلاتة وفخ كل واحد، والنمو المستدام كبديل لرقم النمو المخترع، والنماذج متعددة المراحل والقيمة النهائية، وبناء معدل العائد المطلوب، واتساق المدخلات الاسمية والحقيقية، ومثال بالأرقام بالكلمات، وسبعة أخطاء شائعة.</description>
+      <link>https://podcast.itqan-ifrs.com/daily/cfa-02.html</link>
+      <guid isPermaLink="false">itqan-daily-cfa-02</guid>
+      <pubDate>Mon, 28 Dec 2026 10:00:00 +0300</pubDate>
+      <enclosure url="https://podcast.itqan-ifrs.com/daily/daily/audio/cfa-02.mp3" length="10175888" type="audio/mpeg"/>
+      <itunes:duration>00:14:08</itunes:duration>
+      <category>إتقان CFA</category>
+    </item>
+  </channel>
+</rss>

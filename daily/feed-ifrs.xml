@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>إتقان IFRS — الحلقة اليومية</title>
+    <link>https://podcast.itqan-ifrs.com/daily/</link>
+    <atom:link href="https://podcast.itqan-ifrs.com/daily/feed-ifrs.xml" rel="self" type="application/rss+xml"/>
+    <description>حلقة كل يوم في إتقان IFRS: شرح كامل لموضوع واحد من مواضيع الموقع، بالعربي وبصوت واحد. السلسلة دي مستقلة عن باقي الشهادات.</description>
+    <language>ar</language>
+    <itunes:author>السيد إبراهيم</itunes:author>
+    <itunes:owner><itunes:name>إتقان</itunes:name><itunes:email>info@itqan-ifrs.com</itunes:email></itunes:owner>
+    <itunes:image href="https://podcast.itqan-ifrs.com/cover-1400-v2.png"/>
+    <itunes:category text="Education"/>
+    <itunes:explicit>false</itunes:explicit>
+    <lastBuildDate>Sat, 26 Dec 2026 14:00:00 +0300</lastBuildDate>
+    <item>
+      <title>IFRS اليومي — IAS 7 قائمة التدفقات النقدية: التصنيف هو الحكاية</title>
+      <description>التصنيف بين تشغيلي واستثماري وتمويلي هو جوهر القائمة، والربح مش النقدية، والتصنيف الغلط بيحسّن الصورة بشكل مضلل.</description>
+      <link>https://podcast.itqan-ifrs.com/daily/ifrs-02.html</link>
+      <guid isPermaLink="false">itqan-daily-ifrs-02</guid>
+      <pubDate>Sat, 26 Dec 2026 14:00:00 +0300</pubDate>
+      <enclosure url="https://podcast.itqan-ifrs.com/daily/daily/audio/ifrs-02.mp3" length="3547578" type="audio/mpeg"/>
+      <itunes:duration>00:04:56</itunes:duration>
+      <category>إتقان IFRS</category>
+    </item>
+    <item>
+      <title>IFRS اليومي — IAS 2 المخزون: الأقل بين التكلفة وصافي القيمة القابلة للتحقق</title>
+      <description>إمتى تخفض قيمة المخزون وإمتى ترجع الخفض؟ الحلقة بتشرح مكونات التكلفة، وصافي القيمة القابلة للتحقق، بمثال رقمي كامل وحدود عكس الخفض.</description>
+      <link>https://podcast.itqan-ifrs.com/daily/ifrs-01.html</link>
+      <guid isPermaLink="false">itqan-daily-ifrs-01</guid>
+      <pubDate>Fri, 25 Dec 2026 14:00:00 +0300</pubDate>
+      <enclosure url="https://podcast.itqan-ifrs.com/daily/daily/audio/ifrs-01.mp3" length="3262376" type="audio/mpeg"/>
+      <itunes:duration>00:04:32</itunes:duration>
+      <category>إتقان IFRS</category>
+    </item>
+  </channel>
+</rss>

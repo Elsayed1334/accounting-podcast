@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>إتقان SOCPA — الحلقة اليومية</title>
+    <link>https://podcast.itqan-ifrs.com/daily/</link>
+    <atom:link href="https://podcast.itqan-ifrs.com/daily/feed-socpa.xml" rel="self" type="application/rss+xml"/>
+    <description>حلقة كل يوم في إتقان SOCPA: شرح كامل لموضوع واحد من مواضيع الموقع، بالعربي وبصوت واحد. السلسلة دي مستقلة عن باقي الشهادات.</description>
+    <language>ar</language>
+    <itunes:author>السيد إبراهيم</itunes:author>
+    <itunes:owner><itunes:name>إتقان</itunes:name><itunes:email>info@itqan-ifrs.com</itunes:email></itunes:owner>
+    <itunes:image href="https://podcast.itqan-ifrs.com/cover-1400-v2.png"/>
+    <itunes:category text="Education"/>
+    <itunes:explicit>false</itunes:explicit>
+    <lastBuildDate>Sat, 26 Dec 2026 16:00:00 +0300</lastBuildDate>
+    <item>
+      <title>SOCPA اليومي — الوعاء الزكوي: مش صافي الربح</title>
+      <description>الوعاء الزكوي بيتحسب من أصول وخصوم محددة، والحول والأنظمة بيحددوا الالتزام، والفرق بين الزكاة والضريبة جوهري، والتوثيق هو اللي يحمي الإقرار.</description>
+      <link>https://podcast.itqan-ifrs.com/daily/socpa-02.html</link>
+      <guid isPermaLink="false">itqan-daily-socpa-02</guid>
+      <pubDate>Sat, 26 Dec 2026 16:00:00 +0300</pubDate>
+      <enclosure url="https://podcast.itqan-ifrs.com/daily/daily/audio/socpa-02.mp3" length="3394291" type="audio/mpeg"/>
+      <itunes:duration>00:04:43</itunes:duration>
+      <category>إتقان SOCPA</category>
+    </item>
+    <item>
+      <title>SOCPA اليومي — الاستحقاق مقابل الأساس النقدي</title>
+      <description>نفس الدفعة، ومعالجة مختلفة تماماً. الحلقة بتشرح الفرق بين أساس الاستحقاق والأساس النقدي، بأمثلة على البيع بالأجل والمصروف المستحق والمقدم.</description>
+      <link>https://podcast.itqan-ifrs.com/daily/socpa-01.html</link>
+      <guid isPermaLink="false">itqan-daily-socpa-01</guid>
+      <pubDate>Fri, 25 Dec 2026 16:00:00 +0300</pubDate>
+      <enclosure url="https://podcast.itqan-ifrs.com/daily/daily/audio/socpa-01.mp3" length="3068966" type="audio/mpeg"/>
+      <itunes:duration>00:04:16</itunes:duration>
+      <category>إتقان SOCPA</category>
+    </item>
+  </channel>
+</rss>

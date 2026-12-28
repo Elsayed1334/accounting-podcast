@@ -35,9 +35,12 @@ def page(e):
 </main></body></html>
 """
 
-def feed():
+def feed(cert=None):
+    src = [e for e in EPS if cert is None or e["cert"] == cert]
+    if not src:
+        return None
     items = []
-    for e in sorted(EPS, key=lambda x: x["pubDate"], reverse=True):
+    for e in sorted(src, key=lambda x: x["pubDate"], reverse=True):
         items.append(f"""    <item>
       <title>{esc(e['title'])}</title>
       <description>{esc(e['description'])}</description>
@@ -48,14 +51,23 @@ def feed():
       <itunes:duration>{e['durationHMS']}</itunes:duration>
       <category>{esc(CERTS[e['cert']]['label'])}</category>
     </item>""")
-    last = max((e["pubDate"] for e in EPS), default="Thu, 01 Jan 2026 08:00:00 +0300")
+    last = max((e["pubDate"] for e in src), default="Thu, 01 Jan 2026 08:00:00 +0300")
+    if cert:
+        ch_title = CERTS[cert]["label"] + " — الحلقة اليومية"
+        ch_desc = ("حلقة كل يوم في " + CERTS[cert]["label"] + ": شرح كامل لموضوع واحد من مواضيع الموقع، "
+                   "بالعربي وبصوت واحد. السلسلة دي مستقلة عن باقي الشهادات.")
+        self_href = SITE + "feed-" + cert + ".xml"
+    else:
+        ch_title = "إتقان اليومي — الشهادات"
+        ch_desc = "حلقة قصيرة كل يوم لكل شهادة: IFRS و SOCPA و CMA و CIA و CPA و CFA و FMVA و ESAA. فكرة واحدة في الحلقة، من محتوى مواقع إتقان."
+        self_href = SITE + "feed.xml"
     return f"""<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>إتقان اليومي — الشهادات</title>
+    <title>{ch_title}</title>
     <link>{SITE}</link>
-    <atom:link href="{SITE}feed.xml" rel="self" type="application/rss+xml"/>
-    <description>حلقة قصيرة كل يوم لكل شهادة: IFRS و SOCPA و CMA و CIA و CPA و CFA و FMVA و ESAA. فكرة واحدة في الحلقة، من محتوى مواقع إتقان.</description>
+    <atom:link href="{self_href}" rel="self" type="application/rss+xml"/>
+    <description>{ch_desc}</description>
     <language>ar</language>
     <itunes:author>السيد إبراهيم</itunes:author>
     <itunes:owner><itunes:name>إتقان</itunes:name><itunes:email>info@itqan-ifrs.com</itunes:email></itunes:owner>
@@ -89,7 +101,8 @@ def index():
 <h1 style="font-size:1.6rem">إتقان اليومي — الشهادات</h1>
 <p>حلقة قصيرة كل يوم لكل شهادة. فكرة واحدة في الحلقة، من محتوى مواقع إتقان.</p>
 <p>{' · '.join(f'<a href="{c["site"]}">{esc(c["label"])}</a>' for c in CERTS.values())}</p>
-<p><a href="feed.xml">فيد RSS</a> · <a href="https://podcast.itqan-ifrs.com/">محاسبة على القهوة</a></p>
+<p><a href="feed.xml">فيد RSS لكل الشهادات</a> · <a href="https://podcast.itqan-ifrs.com/">محاسبة على القهوة</a></p>
+<p style="color:#666;font-size:.9rem">فيد مستقل لكل شهادة: {chr(32).join('<a href="feed-'+c+'.xml">'+esc(CERTS[c]["label"])+'</a>' for c in CERTS)}</p>
 <ul style="list-style:none;padding:0">
 {chr(10).join(rows)}
 </ul>
@@ -99,6 +112,10 @@ def index():
 def main():
     os.makedirs(os.path.join(HERE, "daily"), exist_ok=True)
     open(os.path.join(HERE, "daily", "feed.xml"), "w", encoding="utf-8").write(feed())
+    for cert in CERTS:
+        f = feed(cert)
+        if f:
+            open(os.path.join(HERE, "daily", "feed-" + cert + ".xml"), "w", encoding="utf-8").write(f)
     open(os.path.join(HERE, "daily", "index.html"), "w", encoding="utf-8").write(index())
     for e in EPS:
         open(os.path.join(HERE, "daily", e["page"]), "w", encoding="utf-8").write(page(e))

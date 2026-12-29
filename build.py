@@ -45,6 +45,9 @@ def certs_of(e):
         out.append("fmva")
     if "esaa" in hay or "الجمعية المصرية" in hay:
         out.append("esaa")
+    if not out:
+        # السلسلة الرئيسية هي سلسلة المعايير: أي حلقة ما اتطابقتش على شهادة تنتمي لـIFRS
+        out.append("ifrs")
     return out
 
 

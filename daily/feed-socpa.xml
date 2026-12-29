@@ -11,7 +11,17 @@
     <itunes:image href="https://podcast.itqan-ifrs.com/cover-1400-v2.png"/>
     <itunes:category text="Education"/>
     <itunes:explicit>false</itunes:explicit>
-    <lastBuildDate>Sat, 26 Dec 2026 16:00:00 +0300</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 10:00:00 +0300</lastBuildDate>
+    <item>
+      <title>SOCPA اليومي — ضريبة القيمة المضافة: المحصلة مش إيراد، والمدفوعة مش مصروف</title>
+      <description>بعتت بمية وخدت مية وخمسة عشر: الإيراد مية ولا مية وخمسة عشر؟ الحلقة بتفكك المخرجات والمدخلات والصافي، وتوقيت الاستحقاق، والمدخلات المحجوبة اللي بتتحول تكلفة، والمطابقة بين الإقرار والدفاتر، ومكان التوريد والاحتساب العكسي، والأنشطة المختلطة وتوزيع المدخلات، وحالة عملية، وتسعة أخطاء شائعة.</description>
+      <link>https://podcast.itqan-ifrs.com/daily/socpa-03.html</link>
+      <guid isPermaLink="false">itqan-daily-socpa-03</guid>
+      <pubDate>Tue, 29 Dec 2026 10:00:00 +0300</pubDate>
+      <enclosure url="https://podcast.itqan-ifrs.com/daily/daily/audio/socpa-03.mp3" length="9408828" type="audio/mpeg"/>
+      <itunes:duration>00:13:04</itunes:duration>
+      <category>إتقان SOCPA</category>
+    </item>
     <item>
       <title>SOCPA اليومي — الوعاء الزكوي: مش صافي الربح</title>
       <description>الوعاء الزكوي بيتحسب من أصول وخصوم محددة، والحول والأنظمة بيحددوا الالتزام، والفرق بين الزكاة والضريبة جوهري، والتوثيق هو اللي يحمي الإقرار.</description>

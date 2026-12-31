@@ -257,11 +257,11 @@
     <lastmod>2026-12-30</lastmod>
   </url>
   <url>
-    <loc>https://podcast.itqan-ifrs.com/daily/cma-01.html</loc>
+    <loc>https://podcast.itqan-ifrs.com/daily/cia-01.html</loc>
     <lastmod>2026-12-25</lastmod>
   </url>
   <url>
-    <loc>https://podcast.itqan-ifrs.com/daily/cia-01.html</loc>
+    <loc>https://podcast.itqan-ifrs.com/daily/cma-01.html</loc>
     <lastmod>2026-12-25</lastmod>
   </url>
   <url>
@@ -277,11 +277,11 @@
     <lastmod>2026-12-25</lastmod>
   </url>
   <url>
-    <loc>https://podcast.itqan-ifrs.com/daily/cma-02.html</loc>
+    <loc>https://podcast.itqan-ifrs.com/daily/cia-02.html</loc>
     <lastmod>2026-12-26</lastmod>
   </url>
   <url>
-    <loc>https://podcast.itqan-ifrs.com/daily/cia-02.html</loc>
+    <loc>https://podcast.itqan-ifrs.com/daily/cma-02.html</loc>
     <lastmod>2026-12-26</lastmod>
   </url>
   <url>
@@ -301,7 +301,11 @@
     <lastmod>2026-12-27</lastmod>
   </url>
   <url>
-    <loc>https://podcast.itqan-ifrs.com/daily/fmva-01.html</loc>
+    <loc>https://podcast.itqan-ifrs.com/daily/cia-03.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.itqan-ifrs.com/daily/cpa-03.html</loc>
     <lastmod>2026-12-27</lastmod>
   </url>
   <url>
@@ -309,11 +313,7 @@
     <lastmod>2026-12-27</lastmod>
   </url>
   <url>
-    <loc>https://podcast.itqan-ifrs.com/daily/cia-03.html</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
-    <loc>https://podcast.itqan-ifrs.com/daily/cpa-03.html</loc>
+    <loc>https://podcast.itqan-ifrs.com/daily/fmva-01.html</loc>
     <lastmod>2026-12-27</lastmod>
   </url>
   <url>
@@ -331,6 +331,10 @@
   <url>
     <loc>https://podcast.itqan-ifrs.com/daily/socpa-03.html</loc>
     <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.itqan-ifrs.com/daily/cpa-04.html</loc>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://podcast.itqan-ifrs.com/yawmiya/yawmiya-007.html</loc>
